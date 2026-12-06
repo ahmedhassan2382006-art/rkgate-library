@@ -1,0 +1,1329 @@
+{
+ "section": "الشعر",
+ "generated": "2026-12-06",
+ "books": [
+  {
+   "slug": "mhyar-aldylmy",
+   "title": "ديوان مهيار الديلمي",
+   "poet": "مهيار الديلمي",
+   "poems": 314,
+   "verses": 21835,
+   "bytes": 3144449,
+   "url": "books/mhyar-aldylmy.html"
+  },
+  {
+   "slug": "albhtry",
+   "title": "ديوان البحتري",
+   "poet": "البحتري",
+   "poems": 311,
+   "verses": 10988,
+   "bytes": 2073844,
+   "url": "books/albhtry.html"
+  },
+  {
+   "slug": "khlyl-mtran",
+   "title": "ديوان الخليل",
+   "poet": "خليل مطران",
+   "poems": 295,
+   "verses": 12425,
+   "bytes": 2399127,
+   "url": "books/khlyl-mtran.html"
+  },
+  {
+   "slug": "abn-alrwmy",
+   "title": "ديوان ابن الرومي",
+   "poet": "ابن الرومي",
+   "poems": 258,
+   "verses": 22096,
+   "bytes": 3331889,
+   "url": "books/abn-alrwmy.html"
+  },
+  {
+   "slug": "alshryf-alrdy",
+   "title": "ديوان الشريف الرضي",
+   "poet": "الشريف الرضي",
+   "poems": 252,
+   "verses": 14623,
+   "bytes": 2362146,
+   "url": "books/alshryf-alrdy.html"
+  },
+  {
+   "slug": "alshryf-almrtda",
+   "title": "ديوان الشريف المرتضى",
+   "poet": "الشريف المرتضى",
+   "poems": 218,
+   "verses": 11133,
+   "bytes": 1737743,
+   "url": "books/alshryf-almrtda.html"
+  },
+  {
+   "slug": "jbran-khlyl-jbran",
+   "title": "ديوان جبران",
+   "poet": "جبران خليل جبران",
+   "poems": 194,
+   "verses": 10419,
+   "bytes": 1413667,
+   "url": "books/jbran-khlyl-jbran.html"
+  },
+  {
+   "slug": "bd-alghfar-alakhrs",
+   "title": "ديوان عبد الغفار الأخرس",
+   "poet": "عبد الغفار الأخرس",
+   "poems": 172,
+   "verses": 10518,
+   "bytes": 1533127,
+   "url": "books/bd-alghfar-alakhrs.html"
+  },
+  {
+   "slug": "abn-nbata-almsry",
+   "title": "ديوان ابن نباتة المصري",
+   "poet": "ابن نباتة المصري",
+   "poems": 165,
+   "verses": 8039,
+   "bytes": 1162263,
+   "url": "books/abn-nbata-almsry.html"
+  },
+  {
+   "slug": "alsry-alrfa",
+   "title": "ديوان السري الرفاء",
+   "poet": "السري الرفاء",
+   "poems": 123,
+   "verses": 4538,
+   "bytes": 788250,
+   "url": "books/alsry-alrfa.html"
+  },
+  {
+   "slug": "alfrzdq",
+   "title": "ديوان الفرزدق",
+   "poet": "الفرزدق",
+   "poems": 118,
+   "verses": 4461,
+   "bytes": 879437,
+   "url": "books/alfrzdq.html"
+  },
+  {
+   "slug": "sfy-aldyn-alhly",
+   "title": "ديوان صفي الدين الحلي",
+   "poet": "صفي الدين الحلي",
+   "poems": 117,
+   "verses": 5227,
+   "bytes": 868476,
+   "url": "books/sfy-aldyn-alhly.html"
+  },
+  {
+   "slug": "almtnby",
+   "title": "ديوان المتنبي",
+   "poet": "المتنبي",
+   "poems": 110,
+   "verses": 4313,
+   "bytes": 798814,
+   "url": "books/almtnby.html"
+  },
+  {
+   "slug": "ahmd-mhrm",
+   "title": "ديوان أحمد محرم",
+   "poet": "أحمد محرم",
+   "poems": 107,
+   "verses": 6020,
+   "bytes": 855105,
+   "url": "books/ahmd-mhrm.html"
+  },
+  {
+   "slug": "bshar-bn-brd",
+   "title": "ديوان بشار بن برد",
+   "poet": "بشار بن برد",
+   "poems": 107,
+   "verses": 4293,
+   "bytes": 725634,
+   "url": "books/bshar-bn-brd.html"
+  },
+  {
+   "slug": "abw-tmam",
+   "title": "ديوان أبو تمام",
+   "poet": "أبو تمام",
+   "poems": 105,
+   "verses": 4635,
+   "bytes": 816611,
+   "url": "books/abw-tmam.html"
+  },
+  {
+   "slug": "abn-hyws",
+   "title": "ديوان ابن حيوس",
+   "poet": "ابن حيوس",
+   "poems": 104,
+   "verses": 7763,
+   "bytes": 1416415,
+   "url": "books/abn-hyws.html"
+  },
+  {
+   "slug": "alabywrdy",
+   "title": "ديوان الأبيوردي",
+   "poet": "الأبيوردي",
+   "poems": 102,
+   "verses": 4305,
+   "bytes": 826240,
+   "url": "books/alabywrdy.html"
+  },
+  {
+   "slug": "hydr-bn-slyman-alhly",
+   "title": "ديوان حيدر بن سليمان الحلي",
+   "poet": "حيدر بن سليمان الحلي",
+   "poems": 101,
+   "verses": 6964,
+   "bytes": 1013444,
+   "url": "books/hydr-bn-slyman-alhly.html"
+  },
+  {
+   "slug": "aylya-abw-mady",
+   "title": "ديوان إيليا أبو ماضي",
+   "poet": "إيليا أبو ماضي",
+   "poems": 99,
+   "verses": 4839,
+   "bytes": 681239,
+   "url": "books/aylya-abw-mady.html"
+  },
+  {
+   "slug": "abn-shykhan-alsalmy",
+   "title": "ديوان ابن شيخان السالمي",
+   "poet": "ابن شيخان السالمي",
+   "poems": 95,
+   "verses": 4440,
+   "bytes": 720550,
+   "url": "books/abn-shykhan-alsalmy.html"
+  },
+  {
+   "slug": "mhmwd-samy-albarwdy",
+   "title": "ديوان محمود سامي البارودي",
+   "poet": "محمود سامي البارودي",
+   "poems": 94,
+   "verses": 3542,
+   "bytes": 692044,
+   "url": "books/mhmwd-samy-albarwdy.html"
+  },
+  {
+   "slug": "jryr",
+   "title": "ديوان جرير",
+   "poet": "جرير",
+   "poems": 92,
+   "verses": 4871,
+   "bytes": 858852,
+   "url": "books/jryr.html"
+  },
+  {
+   "slug": "ahmd-shwqy",
+   "title": "الشوقيات",
+   "poet": "أحمد شوقي",
+   "poems": 89,
+   "verses": 6415,
+   "bytes": 1006774,
+   "url": "books/ahmd-shwqy.html"
+  },
+  {
+   "slug": "abn-darj-alqstly",
+   "title": "ديوان ابن دارج القسطلي",
+   "poet": "ابن دارج القسطلي",
+   "poems": 87,
+   "verses": 4787,
+   "bytes": 677221,
+   "url": "books/abn-darj-alqstly.html"
+  },
+  {
+   "slug": "bd-aljbar-bn-hmdys",
+   "title": "ديوان عبد الجبار بن حمديس",
+   "poet": "عبد الجبار بن حمديس",
+   "poems": 86,
+   "verses": 4438,
+   "bytes": 687548,
+   "url": "books/bd-aljbar-bn-hmdys.html"
+  },
+  {
+   "slug": "albry",
+   "title": "ديوان البرعي",
+   "poet": "البرعي",
+   "poems": 76,
+   "verses": 3547,
+   "bytes": 564140,
+   "url": "books/albry.html"
+  },
+  {
+   "slug": "bdr-shakr-alsyab",
+   "title": "ديوان بدر شاكر السياب",
+   "poet": "بدر شاكر السياب",
+   "poems": 73,
+   "verses": 3543,
+   "bytes": 543068,
+   "url": "books/bdr-shakr-alsyab.html"
+  },
+  {
+   "slug": "alyas-abw-shbka",
+   "title": "ديوان إلياس أبو شبكة",
+   "poet": "إلياس أبو شبكة",
+   "poems": 66,
+   "verses": 2647,
+   "bytes": 451265,
+   "url": "books/alyas-abw-shbka.html"
+  },
+  {
+   "slug": "shkyb-arslan",
+   "title": "ديوان شكيب أرسلان",
+   "poet": "شكيب أرسلان",
+   "poems": 62,
+   "verses": 2850,
+   "bytes": 535966,
+   "url": "books/shkyb-arslan.html"
+  },
+  {
+   "slug": "abn-shhab",
+   "title": "ديوان ابن شهاب",
+   "poet": "ابن شهاب",
+   "poems": 59,
+   "verses": 3027,
+   "bytes": 439191,
+   "url": "books/abn-shhab.html"
+  },
+  {
+   "slug": "mhmd-hsn-abw-almhasn",
+   "title": "ديوان محمد حسن أبو المحاسن",
+   "poet": "محمد حسن أبو المحاسن",
+   "poems": 59,
+   "verses": 2833,
+   "bytes": 395872,
+   "url": "books/mhmd-hsn-abw-almhasn.html"
+  },
+  {
+   "slug": "lsan-aldyn-alkhtyb",
+   "title": "ديوان لسان الدين الخطيب",
+   "poet": "لسان الدين الخطيب",
+   "poems": 59,
+   "verses": 2945,
+   "bytes": 437250,
+   "url": "books/lsan-aldyn-alkhtyb.html"
+  },
+  {
+   "slug": "ly-mhmwd-th",
+   "title": "ديوان علي محمود طه",
+   "poet": "علي محمود طه",
+   "poems": 58,
+   "verses": 3024,
+   "bytes": 422669,
+   "url": "books/ly-mhmwd-th.html"
+  },
+  {
+   "slug": "sbt-abn-altawydhy",
+   "title": "ديوان سبط ابن التعاويذي",
+   "poet": "سبط ابن التعاويذي",
+   "poems": 55,
+   "verses": 2625,
+   "bytes": 477910,
+   "url": "books/sbt-abn-altawydhy.html"
+  },
+  {
+   "slug": "abn-mtwq",
+   "title": "ديوان ابن معتوق",
+   "poet": "ابن معتوق",
+   "poems": 54,
+   "verses": 4510,
+   "bytes": 814444,
+   "url": "books/abn-mtwq.html"
+  },
+  {
+   "slug": "abn-alkhyat",
+   "title": "ديوان ابن الخياط",
+   "poet": "ابن الخياط",
+   "poems": 51,
+   "verses": 2575,
+   "bytes": 467673,
+   "url": "books/abn-alkhyat.html"
+  },
+  {
+   "slug": "abn-han-alandlsy",
+   "title": "ديوان ابن هانئ الأندلسي",
+   "poet": "ابن هانئ الأندلسي",
+   "poems": 50,
+   "verses": 4620,
+   "bytes": 746010,
+   "url": "books/abn-han-alandlsy.html"
+  },
+  {
+   "slug": "bd-alghny-alnablsy",
+   "title": "ديوان عبد الغني النابلسي",
+   "poet": "عبد الغني النابلسي",
+   "poems": 49,
+   "verses": 2500,
+   "bytes": 343452,
+   "url": "books/bd-alghny-alnablsy.html"
+  },
+  {
+   "slug": "mhyy-aldyn-bn-rby",
+   "title": "ديوان محيي الدين  بن عربي",
+   "poet": "محيي الدين  بن عربي",
+   "poems": 49,
+   "verses": 1936,
+   "bytes": 300906,
+   "url": "books/mhyy-aldyn-bn-rby.html"
+  },
+  {
+   "slug": "abrahym-bn-qys",
+   "title": "ديوان إبراهيم بن قيس",
+   "poet": "إبراهيم بن قيس",
+   "poems": 48,
+   "verses": 2686,
+   "bytes": 395029,
+   "url": "books/abrahym-bn-qys.html"
+  },
+  {
+   "slug": "ly-bn-mhmd-althamy",
+   "title": "ديوان علي بن محمد التهامي",
+   "poet": "علي بن محمد التهامي",
+   "poems": 48,
+   "verses": 2301,
+   "bytes": 344034,
+   "url": "books/ly-bn-mhmd-althamy.html"
+  },
+  {
+   "slug": "ly-aljarm",
+   "title": "ديوان علي الجارم",
+   "poet": "علي الجارم",
+   "poems": 47,
+   "verses": 3012,
+   "bytes": 521884,
+   "url": "books/ly-aljarm.html"
+  },
+  {
+   "slug": "mhmd-bn-thymyn",
+   "title": "ديوان محمد بن عثيمين",
+   "poet": "محمد بن عثيمين",
+   "poems": 47,
+   "verses": 2120,
+   "bytes": 407661,
+   "url": "books/mhmd-bn-thymyn.html"
+  },
+  {
+   "slug": "dhw-alrma",
+   "title": "ديوان ذو الرمة",
+   "poet": "ذو الرمة",
+   "poems": 46,
+   "verses": 3702,
+   "bytes": 705078,
+   "url": "books/dhw-alrma.html"
+  },
+  {
+   "slug": "alasha",
+   "title": "ديوان الأعشى",
+   "poet": "الأعشى",
+   "poems": 44,
+   "verses": 1996,
+   "bytes": 344279,
+   "url": "books/alasha.html"
+  },
+  {
+   "slug": "abw-alqasm-alshaby",
+   "title": "ديوان أبو القاسم الشابي",
+   "poet": "أبو القاسم الشابي",
+   "poems": 44,
+   "verses": 1592,
+   "bytes": 295613,
+   "url": "books/abw-alqasm-alshaby.html"
+  },
+  {
+   "slug": "bd-allh-alkhfajy",
+   "title": "ديوان عبد الله الخفاجي",
+   "poet": "عبد الله الخفاجي",
+   "poems": 44,
+   "verses": 2061,
+   "bytes": 367443,
+   "url": "books/bd-allh-alkhfajy.html"
+  },
+  {
+   "slug": "abn-mswm-almdny",
+   "title": "ديوان ابن معصوم المدني",
+   "poet": "ابن معصوم المدني",
+   "poems": 41,
+   "verses": 2224,
+   "bytes": 343088,
+   "url": "books/abn-mswm-almdny.html"
+  },
+  {
+   "slug": "ahmd-fars-alshdyaq",
+   "title": "ديوان أحمد فارس الشدياق",
+   "poet": "أحمد فارس الشدياق",
+   "poems": 40,
+   "verses": 2228,
+   "bytes": 308142,
+   "url": "books/ahmd-fars-alshdyaq.html"
+  },
+  {
+   "slug": "mrwf-alrsafy",
+   "title": "ديوان معروف الرصافي",
+   "poet": "معروف الرصافي",
+   "poems": 37,
+   "verses": 2664,
+   "bytes": 386953,
+   "url": "books/mrwf-alrsafy.html"
+  },
+  {
+   "slug": "abn-mshrf",
+   "title": "ديوان ابن مشرف",
+   "poet": "ابن مشرف",
+   "poems": 36,
+   "verses": 1846,
+   "bytes": 271313,
+   "url": "books/abn-mshrf.html"
+  },
+  {
+   "slug": "zky-mbark",
+   "title": "ديوان زكي مبارك",
+   "poet": "زكي مبارك",
+   "poems": 35,
+   "verses": 2153,
+   "bytes": 305849,
+   "url": "books/zky-mbark.html"
+  },
+  {
+   "slug": "alakhtl",
+   "title": "ديوان الأخطل",
+   "poet": "الأخطل",
+   "poems": 35,
+   "verses": 1490,
+   "bytes": 259050,
+   "url": "books/alakhtl.html"
+  },
+  {
+   "slug": "mad-aldyn-alasbhany",
+   "title": "ديوان عماد الدين الأصبهاني",
+   "poet": "عماد الدين الأصبهاني",
+   "poems": 34,
+   "verses": 2158,
+   "bytes": 296494,
+   "url": "books/mad-aldyn-alasbhany.html"
+  },
+  {
+   "slug": "abn-almtz",
+   "title": "ديوان ابن المعتز",
+   "poet": "ابن المعتز",
+   "poems": 32,
+   "verses": 1348,
+   "bytes": 218599,
+   "url": "books/abn-almtz.html"
+  },
+  {
+   "slug": "alhbl",
+   "title": "ديوان الهبل",
+   "poet": "الهبل",
+   "poems": 32,
+   "verses": 1420,
+   "bytes": 209844,
+   "url": "books/alhbl.html"
+  },
+  {
+   "slug": "abn-zydwn",
+   "title": "ديوان ابن زيدون",
+   "poet": "ابن زيدون",
+   "poems": 31,
+   "verses": 1593,
+   "bytes": 287414,
+   "url": "books/abn-zydwn.html"
+  },
+  {
+   "slug": "kthyr-za",
+   "title": "ديوان كثير عزة",
+   "poet": "كثير عزة",
+   "poems": 31,
+   "verses": 1163,
+   "bytes": 212106,
+   "url": "books/kthyr-za.html"
+  },
+  {
+   "slug": "sry-alghwany",
+   "title": "ديوان صريع الغواني",
+   "poet": "صريع الغواني",
+   "poems": 30,
+   "verses": 1333,
+   "bytes": 247803,
+   "url": "books/sry-alghwany.html"
+  },
+  {
+   "slug": "mstfa-sadq-alrafy",
+   "title": "ديوان مصطفى صادق الرافعي",
+   "poet": "مصطفى صادق الرافعي",
+   "poems": 30,
+   "verses": 948,
+   "bytes": 152155,
+   "url": "books/mstfa-sadq-alrafy.html"
+  },
+  {
+   "slug": "abwalla-almry",
+   "title": "ديوان أبوالعلاء المعري",
+   "poet": "أبوالعلاء المعري",
+   "poems": 29,
+   "verses": 1120,
+   "bytes": 190016,
+   "url": "books/abwalla-almry.html"
+  },
+  {
+   "slug": "albwsyry",
+   "title": "ديوان البوصيري",
+   "poet": "البوصيري",
+   "poems": 27,
+   "verses": 3605,
+   "bytes": 604296,
+   "url": "books/albwsyry.html"
+  },
+  {
+   "slug": "abw-alhda-alsyady",
+   "title": "ديوان أبو الهدى الصيادي",
+   "poet": "أبو الهدى الصيادي",
+   "poems": 27,
+   "verses": 1762,
+   "bytes": 243139,
+   "url": "books/abw-alhda-alsyady.html"
+  },
+  {
+   "slug": "abn-zmrk",
+   "title": "ديوان ابن زمرك",
+   "poet": "ابن زمرك",
+   "poems": 27,
+   "verses": 2085,
+   "bytes": 298177,
+   "url": "books/abn-zmrk.html"
+  },
+  {
+   "slug": "abn-mqbl",
+   "title": "ديوان ابن مقبل",
+   "poet": "ابن مقبل",
+   "poems": 27,
+   "verses": 1061,
+   "bytes": 207911,
+   "url": "books/abn-mqbl.html"
+  },
+  {
+   "slug": "abw-fras-alhmdany",
+   "title": "ديوان أبو فراس الحمداني",
+   "poet": "أبو فراس الحمداني",
+   "poems": 26,
+   "verses": 1448,
+   "bytes": 256262,
+   "url": "books/abw-fras-alhmdany.html"
+  },
+  {
+   "slug": "khlyl-alkhwry",
+   "title": "ديوان خليل الخوري",
+   "poet": "خليل الخوري",
+   "poems": 26,
+   "verses": 848,
+   "bytes": 158879,
+   "url": "books/khlyl-alkhwry.html"
+  },
+  {
+   "slug": "abw-nwas",
+   "title": "ديوان أبو نواس",
+   "poet": "أبو نواس",
+   "poems": 25,
+   "verses": 781,
+   "bytes": 138972,
+   "url": "books/abw-nwas.html"
+  },
+  {
+   "slug": "abrahym-najy",
+   "title": "ديوان إبراهيم ناجي",
+   "poet": "إبراهيم ناجي",
+   "poems": 24,
+   "verses": 1591,
+   "bytes": 225501,
+   "url": "books/abrahym-najy.html"
+  },
+  {
+   "slug": "amyn-tqy-aldyn",
+   "title": "ديوان أمين تقي الدين",
+   "poet": "أمين تقي الدين",
+   "poems": 24,
+   "verses": 1258,
+   "bytes": 173654,
+   "url": "books/amyn-tqy-aldyn.html"
+  },
+  {
+   "slug": "abw-mslm-albhlany-almany",
+   "title": "ديوان أبو مسلم البهلاني العماني",
+   "poet": "أبو مسلم البهلاني العماني",
+   "poems": 23,
+   "verses": 2557,
+   "bytes": 361173,
+   "url": "books/abw-mslm-albhlany-almany.html"
+  },
+  {
+   "slug": "alray-alnmyry",
+   "title": "ديوان الراعي النميري",
+   "poet": "الراعي النميري",
+   "poems": 23,
+   "verses": 1051,
+   "bytes": 196546,
+   "url": "books/alray-alnmyry.html"
+  },
+  {
+   "slug": "bha-aldyn-zhyr",
+   "title": "ديوان بهاء الدين زهير",
+   "poet": "بهاء الدين زهير",
+   "poems": 23,
+   "verses": 844,
+   "bytes": 147447,
+   "url": "books/bha-aldyn-zhyr.html"
+  },
+  {
+   "slug": "wdy-ql",
+   "title": "ديوان وديع عقل",
+   "poet": "وديع عقل",
+   "poems": 23,
+   "verses": 1052,
+   "bytes": 150321,
+   "url": "books/wdy-ql.html"
+  },
+  {
+   "slug": "abn-shl-alandlsy",
+   "title": "ديوان ابن سهل الأندلسي",
+   "poet": "ابن سهل الأندلسي",
+   "poems": 23,
+   "verses": 1024,
+   "bytes": 172639,
+   "url": "books/abn-shl-alandlsy.html"
+  },
+  {
+   "slug": "mr-abn-aby-rbya",
+   "title": "ديوان عمر ابن أبي ربيعة",
+   "poet": "عمر ابن أبي ربيعة",
+   "poems": 22,
+   "verses": 737,
+   "bytes": 139859,
+   "url": "books/mr-abn-aby-rbya.html"
+  },
+  {
+   "slug": "abrahym-bn-bd-alqadr-alr-y-ahy",
+   "title": "ديوان إبراهيم بن عبد القادر الرِّيَاحي",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "poems": 21,
+   "verses": 796,
+   "bytes": 133947,
+   "url": "books/abrahym-bn-bd-alqadr-alr-y-ahy.html"
+  },
+  {
+   "slug": "mhmd-aqbal",
+   "title": "ديوان محمد إقبال",
+   "poet": "محمد إقبال",
+   "poems": 21,
+   "verses": 1084,
+   "bytes": 145398,
+   "url": "books/mhmd-aqbal.html"
+  },
+  {
+   "slug": "rshyd-aywb",
+   "title": "ديوان رشيد أيوب",
+   "poet": "رشيد أيوب",
+   "poems": 21,
+   "verses": 813,
+   "bytes": 135140,
+   "url": "books/rshyd-aywb.html"
+  },
+  {
+   "slug": "abn-alqysrany",
+   "title": "ديوان ابن القيسراني",
+   "poet": "ابن القيسراني",
+   "poems": 21,
+   "verses": 870,
+   "bytes": 127338,
+   "url": "books/abn-alqysrany.html"
+  },
+  {
+   "slug": "alnabgha-aldhbyany",
+   "title": "ديوان النابغة الذبياني",
+   "poet": "النابغة الذبياني",
+   "poems": 20,
+   "verses": 730,
+   "bytes": 136951,
+   "url": "books/alnabgha-aldhbyany.html"
+  },
+  {
+   "slug": "rfaa-althtawy",
+   "title": "ديوان رفاعة الطهطاوي",
+   "poet": "رفاعة الطهطاوي",
+   "poems": 20,
+   "verses": 1130,
+   "bytes": 160171,
+   "url": "books/rfaa-althtawy.html"
+  },
+  {
+   "slug": "altrmah",
+   "title": "ديوان الطرماح",
+   "poet": "الطرماح",
+   "poems": 20,
+   "verses": 1255,
+   "bytes": 226443,
+   "url": "books/altrmah.html"
+  },
+  {
+   "slug": "kshajm",
+   "title": "ديوان كشاجم",
+   "poet": "كشاجم",
+   "poems": 20,
+   "verses": 955,
+   "bytes": 149774,
+   "url": "books/kshajm.html"
+  },
+  {
+   "slug": "abrahym-alyazjy",
+   "title": "ديوان إبراهيم اليازجي",
+   "poet": "إبراهيم اليازجي",
+   "poems": 20,
+   "verses": 881,
+   "bytes": 128881,
+   "url": "books/abrahym-alyazjy.html"
+  },
+  {
+   "slug": "abrahym-bd-alqadr-almazny",
+   "title": "ديوان إبراهيم عبد القادر المازني",
+   "poet": "إبراهيم عبد القادر المازني",
+   "poems": 18,
+   "verses": 982,
+   "bytes": 142526,
+   "url": "books/abrahym-bd-alqadr-almazny.html"
+  },
+  {
+   "slug": "lbyd-bn-rbya-alamry",
+   "title": "ديوان لبيد  بن ربيعة العامري",
+   "poet": "لبيد  بن ربيعة العامري",
+   "poems": 18,
+   "verses": 805,
+   "bytes": 146339,
+   "url": "books/lbyd-bn-rbya-alamry.html"
+  },
+  {
+   "slug": "alshab-alzryf",
+   "title": "ديوان الشاب الظريف",
+   "poet": "الشاب الظريف",
+   "poems": 18,
+   "verses": 565,
+   "bytes": 106139,
+   "url": "books/alshab-alzryf.html"
+  },
+  {
+   "slug": "abn-alfard",
+   "title": "ديوان ابن الفارض",
+   "poet": "ابن الفارض",
+   "poems": 17,
+   "verses": 2400,
+   "bytes": 412597,
+   "url": "books/abn-alfard.html"
+  },
+  {
+   "slug": "ly-bn-aljhm",
+   "title": "ديوان علي بن الجهم",
+   "poet": "علي بن الجهم",
+   "poems": 17,
+   "verses": 1182,
+   "bytes": 207002,
+   "url": "books/ly-bn-aljhm.html"
+  },
+  {
+   "slug": "alnabgha-alshybany",
+   "title": "ديوان النابغة الشيباني",
+   "poet": "النابغة الشيباني",
+   "poems": 17,
+   "verses": 1373,
+   "bytes": 213859,
+   "url": "books/alnabgha-alshybany.html"
+  },
+  {
+   "slug": "bshr-bn-a-by-khaz-m",
+   "title": "ديوان بشرُ بنُ أَبي خازِم",
+   "poet": "بشرُ بنُ أَبي خازِم",
+   "poems": 17,
+   "verses": 479,
+   "bytes": 90629,
+   "url": "books/bshr-bn-a-by-khaz-m.html"
+  },
+  {
+   "slug": "asama-bn-mnqdh",
+   "title": "ديوان أسامة بن منقذ",
+   "poet": "أسامة بن منقذ",
+   "poems": 16,
+   "verses": 1150,
+   "bytes": 188702,
+   "url": "books/asama-bn-mnqdh.html"
+  },
+  {
+   "slug": "abn-nyn",
+   "title": "ديوان ابن عنين",
+   "poet": "ابن عنين",
+   "poems": 16,
+   "verses": 707,
+   "bytes": 115125,
+   "url": "books/abn-nyn.html"
+  },
+  {
+   "slug": "asha-altymwrya",
+   "title": "ديوان عائشة التيمورية",
+   "poet": "عائشة التيمورية",
+   "poems": 15,
+   "verses": 507,
+   "bytes": 88635,
+   "url": "books/asha-altymwrya.html"
+  },
+  {
+   "slug": "alkh-bz-a-rzy",
+   "title": "ديوان الخُبز أَرزي",
+   "poet": "الخُبز أَرزي",
+   "poems": 15,
+   "verses": 557,
+   "bytes": 90100,
+   "url": "books/alkh-bz-a-rzy.html"
+  },
+  {
+   "slug": "abrahym-mrzwq",
+   "title": "ديوان إبراهيم مرزوق",
+   "poet": "إبراهيم مرزوق",
+   "poems": 14,
+   "verses": 575,
+   "bytes": 83341,
+   "url": "books/abrahym-mrzwq.html"
+  },
+  {
+   "slug": "abn-alnbyh",
+   "title": "ديوان ابن النبيه",
+   "poet": "ابن النبيه",
+   "poems": 14,
+   "verses": 492,
+   "bytes": 74424,
+   "url": "books/abn-alnbyh.html"
+  },
+  {
+   "slug": "hafz-abrahym",
+   "title": "ديوان حافظ إبراهيم",
+   "poet": "حافظ إبراهيم",
+   "poems": 13,
+   "verses": 506,
+   "bytes": 90624,
+   "url": "books/hafz-abrahym.html"
+  },
+  {
+   "slug": "alwawa-aldmshqy",
+   "title": "ديوان الوأواء الدمشقي",
+   "poet": "الوأواء الدمشقي",
+   "poems": 13,
+   "verses": 407,
+   "bytes": 76064,
+   "url": "books/alwawa-aldmshqy.html"
+  },
+  {
+   "slug": "bdy-alzman-alhmdhany",
+   "title": "ديوان بديع الزمان الهمذاني",
+   "poet": "بديع الزمان الهمذاني",
+   "poems": 13,
+   "verses": 614,
+   "bytes": 89667,
+   "url": "books/bdy-alzman-alhmdhany.html"
+  },
+  {
+   "slug": "abn-dryd",
+   "title": "ديوان ابن دريد",
+   "poet": "ابن دريد",
+   "poems": 12,
+   "verses": 653,
+   "bytes": 116027,
+   "url": "books/abn-dryd.html"
+  },
+  {
+   "slug": "hsan-bn-thabt",
+   "title": "ديوان حسان بن ثابت",
+   "poet": "حسان بن ثابت",
+   "poems": 12,
+   "verses": 399,
+   "bytes": 71971,
+   "url": "books/hsan-bn-thabt.html"
+  },
+  {
+   "slug": "rwa-bn-adhyna",
+   "title": "ديوان عروة بن أذينة",
+   "poet": "عروة بن أذينة",
+   "poems": 11,
+   "verses": 558,
+   "bytes": 94483,
+   "url": "books/rwa-bn-adhyna.html"
+  },
+  {
+   "slug": "kb-bn-zhyr",
+   "title": "ديوان كعب بن زهير",
+   "poet": "كعب بن زهير",
+   "poems": 11,
+   "verses": 407,
+   "bytes": 74058,
+   "url": "books/kb-bn-zhyr.html"
+  },
+  {
+   "slug": "abrahym-almndhr",
+   "title": "ديوان إبراهيم المنذر",
+   "poet": "إبراهيم المنذر",
+   "poems": 11,
+   "verses": 447,
+   "bytes": 68756,
+   "url": "books/abrahym-almndhr.html"
+  },
+  {
+   "slug": "albakhrzy",
+   "title": "ديوان الباخرزي",
+   "poet": "الباخرزي",
+   "poems": 11,
+   "verses": 519,
+   "bytes": 88554,
+   "url": "books/albakhrzy.html"
+  },
+  {
+   "slug": "mstfa-ltfy-almnflwty",
+   "title": "ديوان مصطفى لطفي المنفلوطي",
+   "poet": "مصطفى لطفي المنفلوطي",
+   "poems": 11,
+   "verses": 427,
+   "bytes": 71740,
+   "url": "books/mstfa-ltfy-almnflwty.html"
+  },
+  {
+   "slug": "alhtya",
+   "title": "ديوان الحطيئة",
+   "poet": "الحطيئة",
+   "poems": 11,
+   "verses": 326,
+   "bytes": 59360,
+   "url": "books/alhtya.html"
+  },
+  {
+   "slug": "abw-ashaq-alalbyry",
+   "title": "ديوان أبو إسحاق الألبيري",
+   "poet": "أبو إسحاق الألبيري",
+   "poems": 10,
+   "verses": 500,
+   "bytes": 74190,
+   "url": "books/abw-ashaq-alalbyry.html"
+  },
+  {
+   "slug": "alshmakh-bn-drar",
+   "title": "ديوان الشماخ بن ضرار",
+   "poet": "الشماخ بن ضرار",
+   "poems": 10,
+   "verses": 423,
+   "bytes": 74703,
+   "url": "books/alshmakh-bn-drar.html"
+  },
+  {
+   "slug": "zhyr-bn-aby-slma",
+   "title": "ديوان زهير بن أبي سلمى",
+   "poet": "زهير بن أبي سلمى",
+   "poems": 9,
+   "verses": 403,
+   "bytes": 78080,
+   "url": "books/zhyr-bn-aby-slma.html"
+  },
+  {
+   "slug": "bd-allh-fkry",
+   "title": "ديوان عبد الله فكري",
+   "poet": "عبد الله فكري",
+   "poems": 9,
+   "verses": 521,
+   "bytes": 78412,
+   "url": "books/bd-allh-fkry.html"
+  },
+  {
+   "slug": "nwr-aldyn-alsalmy",
+   "title": "ديوان نور الدين السالمي",
+   "poet": "نور الدين السالمي",
+   "poems": 9,
+   "verses": 461,
+   "bytes": 62024,
+   "url": "books/nwr-aldyn-alsalmy.html"
+  },
+  {
+   "slug": "abn-alzqaq-alblnsy",
+   "title": "ديوان ابن الزقاق البلنسي",
+   "poet": "ابن الزقاق البلنسي",
+   "poems": 9,
+   "verses": 502,
+   "bytes": 75938,
+   "url": "books/abn-alzqaq-alblnsy.html"
+  },
+  {
+   "slug": "abw-alfdl-bn-alahnf",
+   "title": "ديوان أبو الفضل بن الأحنف",
+   "poet": "أبو الفضل بن الأحنف",
+   "poems": 9,
+   "verses": 261,
+   "bytes": 48831,
+   "url": "books/abw-alfdl-bn-alahnf.html"
+  },
+  {
+   "slug": "alrsafy-alblnsy",
+   "title": "ديوان الرصافي البلنسي",
+   "poet": "الرصافي البلنسي",
+   "poems": 8,
+   "verses": 289,
+   "bytes": 51355,
+   "url": "books/alrsafy-alblnsy.html"
+  },
+  {
+   "slug": "mhmd-abw-alla",
+   "title": "ديوان محمد أبو العلا",
+   "poet": "محمد أبو العلا",
+   "poems": 8,
+   "verses": 287,
+   "bytes": 45553,
+   "url": "books/mhmd-abw-alla.html"
+  },
+  {
+   "slug": "mstfa-whby-altl-rar",
+   "title": "ديوان مصطفى وهبي التل (عرار)",
+   "poet": "مصطفى وهبي التل (عرار)",
+   "poems": 7,
+   "verses": 398,
+   "bytes": 57732,
+   "url": "books/mstfa-whby-altl-rar.html"
+  },
+  {
+   "slug": "amr-alqys",
+   "title": "ديوان امرؤ القيس",
+   "poet": "امرؤ القيس",
+   "poems": 7,
+   "verses": 380,
+   "bytes": 71486,
+   "url": "books/amr-alqys.html"
+  },
+  {
+   "slug": "abrahym-alamly",
+   "title": "ديوان إبراهيم العاملي",
+   "poet": "إبراهيم العاملي",
+   "poems": 7,
+   "verses": 397,
+   "bytes": 60565,
+   "url": "books/abrahym-alamly.html"
+  },
+  {
+   "slug": "bd-alqadr-aljylany",
+   "title": "ديوان عبد القادر الجيلاني",
+   "poet": "عبد القادر الجيلاني",
+   "poems": 7,
+   "verses": 236,
+   "bytes": 53417,
+   "url": "books/bd-alqadr-aljylany.html"
+  },
+  {
+   "slug": "alsyd-alhmyry",
+   "title": "ديوان السيد الحميري",
+   "poet": "السيد الحميري",
+   "poems": 7,
+   "verses": 443,
+   "bytes": 63866,
+   "url": "books/alsyd-alhmyry.html"
+  },
+  {
+   "slug": "ntra-bn-shdad",
+   "title": "ديوان عنترة  بن شداد",
+   "poet": "عنترة  بن شداد",
+   "poems": 7,
+   "verses": 263,
+   "bytes": 47540,
+   "url": "books/ntra-bn-shdad.html"
+  },
+  {
+   "slug": "aws-bn-hjr",
+   "title": "ديوان أوس بن حجر",
+   "poet": "أوس بن حجر",
+   "poems": 7,
+   "verses": 280,
+   "bytes": 52995,
+   "url": "books/aws-bn-hjr.html"
+  },
+  {
+   "slug": "abw-altahya",
+   "title": "ديوان أبو العتاهية",
+   "poet": "أبو العتاهية",
+   "poems": 7,
+   "verses": 189,
+   "bytes": 38515,
+   "url": "books/abw-altahya.html"
+  },
+  {
+   "slug": "jmyl-bthyna",
+   "title": "ديوان جميل بثينة",
+   "poet": "جميل بثينة",
+   "poems": 7,
+   "verses": 200,
+   "bytes": 37039,
+   "url": "books/jmyl-bthyna.html"
+  },
+  {
+   "slug": "wrda-alyazjy",
+   "title": "ديوان وردة اليازجي",
+   "poet": "وردة اليازجي",
+   "poems": 7,
+   "verses": 195,
+   "bytes": 35461,
+   "url": "books/wrda-alyazjy.html"
+  },
+  {
+   "slug": "abrahym-alaswd",
+   "title": "ديوان ابراهيم الأسود",
+   "poet": "ابراهيم الأسود",
+   "poems": 6,
+   "verses": 394,
+   "bytes": 59852,
+   "url": "books/abrahym-alaswd.html"
+  },
+  {
+   "slug": "alhdad-alqysy",
+   "title": "ديوان الحداد القيسي",
+   "poet": "الحداد القيسي",
+   "poems": 6,
+   "verses": 361,
+   "bytes": 62681,
+   "url": "books/alhdad-alqysy.html"
+  },
+  {
+   "slug": "hdba-bn-alkhshrm",
+   "title": "ديوان هدبة بن الخشرم",
+   "poet": "هدبة بن الخشرم",
+   "poems": 6,
+   "verses": 253,
+   "bytes": 50606,
+   "url": "books/hdba-bn-alkhshrm.html"
+  },
+  {
+   "slug": "khlf-alahmr",
+   "title": "ديوان خلف الأحمر",
+   "poet": "خلف الأحمر",
+   "poems": 6,
+   "verses": 270,
+   "bytes": 48252,
+   "url": "books/khlf-alahmr.html"
+  },
+  {
+   "slug": "abrahym-atymsh",
+   "title": "ديوان إبراهيم أطيمش",
+   "poet": "إبراهيم أطيمش",
+   "poems": 6,
+   "verses": 294,
+   "bytes": 44335,
+   "url": "books/abrahym-atymsh.html"
+  },
+  {
+   "slug": "abzwn-almany",
+   "title": "ديوان أبزون العماني",
+   "poet": "أبزون العماني",
+   "poems": 6,
+   "verses": 272,
+   "bytes": 45101,
+   "url": "books/abzwn-almany.html"
+  },
+  {
+   "slug": "abrahym-alasta",
+   "title": "ديوان إبراهيم الأسطى",
+   "poet": "إبراهيم الأسطى",
+   "poems": 6,
+   "verses": 276,
+   "bytes": 38913,
+   "url": "books/abrahym-alasta.html"
+  },
+  {
+   "slug": "hatm-altay",
+   "title": "ديوان حاتم الطائي",
+   "poet": "حاتم الطائي",
+   "poems": 6,
+   "verses": 180,
+   "bytes": 34346,
+   "url": "books/hatm-altay.html"
+  },
+  {
+   "slug": "fyf-aldyn-altlmsany",
+   "title": "ديوان عفيف الدين التلمساني",
+   "poet": "عفيف الدين التلمساني",
+   "poems": 6,
+   "verses": 117,
+   "bytes": 28651,
+   "url": "books/fyf-aldyn-altlmsany.html"
+  },
+  {
+   "slug": "wlym-shksbyr",
+   "title": "ديوان وليم شكسبير",
+   "poet": "وليم شكسبير",
+   "poems": 5,
+   "verses": 348,
+   "bytes": 170486,
+   "url": "books/wlym-shksbyr.html"
+  },
+  {
+   "slug": "tfyl-alghnwy",
+   "title": "ديوان طفيل الغنوي",
+   "poet": "طفيل الغنوي",
+   "poems": 5,
+   "verses": 237,
+   "bytes": 46061,
+   "url": "books/tfyl-alghnwy.html"
+  },
+  {
+   "slug": "abn-khfaja",
+   "title": "ديوان ابن خفاجة",
+   "poet": "ابن خفاجة",
+   "poems": 5,
+   "verses": 262,
+   "bytes": 47503,
+   "url": "books/abn-khfaja.html"
+  },
+  {
+   "slug": "alahws",
+   "title": "ديوان الأحوص",
+   "poet": "الأحوص",
+   "poems": 5,
+   "verses": 168,
+   "bytes": 35685,
+   "url": "books/alahws.html"
+  },
+  {
+   "slug": "abw-alshys-mhmd",
+   "title": "ديوان أبو الشيص محمد",
+   "poet": "أبو الشيص محمد",
+   "poems": 5,
+   "verses": 211,
+   "bytes": 36725,
+   "url": "books/abw-alshys-mhmd.html"
+  },
+  {
+   "slug": "syd-qtb",
+   "title": "ديوان سيد قطب",
+   "poet": "سيد قطب",
+   "poems": 5,
+   "verses": 200,
+   "bytes": 32337,
+   "url": "books/syd-qtb.html"
+  },
+  {
+   "slug": "mrwan-abn-aby-hfsa",
+   "title": "ديوان مروان ابن أبي حفصة",
+   "poet": "مروان ابن أبي حفصة",
+   "poems": 5,
+   "verses": 284,
+   "bytes": 51081,
+   "url": "books/mrwan-abn-aby-hfsa.html"
+  },
+  {
+   "slug": "abn-shhyd",
+   "title": "ديوان ابن شهيد",
+   "poet": "ابن شهيد",
+   "poems": 5,
+   "verses": 213,
+   "bytes": 31710,
+   "url": "books/abn-shhyd.html"
+  },
+  {
+   "slug": "almhlhl-bn-rbya-alzyr",
+   "title": "ديوان المهلهل بن ربيعة - الزير",
+   "poet": "المهلهل بن ربيعة - الزير",
+   "poems": 5,
+   "verses": 176,
+   "bytes": 34042,
+   "url": "books/almhlhl-bn-rbya-alzyr.html"
+  }
+ ]
+}
