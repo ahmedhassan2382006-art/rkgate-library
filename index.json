@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-06",
- "total_books": 174,
+ "total_books": 195,
  "sections": [
   {
    "title": "الشعر",
@@ -9,14 +9,14 @@
      "name": "مهيار الديلمي",
      "books": [
       {
-       "slug": "mhyar-aldylmy",
        "title": "ديوان مهيار الديلمي",
        "author": "مهيار الديلمي",
        "chapters": 314,
        "units": "قصيدة",
        "verses": 21835,
-       "bytes": 3144449,
-       "url": "books/mhyar-aldylmy.html"
+       "html": "books/mhyar-aldylmy.html",
+       "txt": "15. الشعر/ديوان مهيار الديلمي.txt",
+       "bytes_txt": 2211096
       }
      ]
     },
@@ -24,14 +24,14 @@
      "name": "البحتري",
      "books": [
       {
-       "slug": "albhtry",
        "title": "ديوان البحتري",
        "author": "البحتري",
        "chapters": 311,
        "units": "قصيدة",
        "verses": 10988,
-       "bytes": 2073844,
-       "url": "books/albhtry.html"
+       "html": "books/albhtry.html",
+       "txt": "15. الشعر/ديوان البحتري.txt",
+       "bytes_txt": 1576287
       }
      ]
     },
@@ -39,14 +39,14 @@
      "name": "خليل مطران",
      "books": [
       {
-       "slug": "khlyl-mtran",
        "title": "ديوان الخليل",
        "author": "خليل مطران",
        "chapters": 295,
        "units": "قصيدة",
        "verses": 12425,
-       "bytes": 2399127,
-       "url": "books/khlyl-mtran.html"
+       "html": "books/khlyl-mtran.html",
+       "txt": "15. الشعر/ديوان الخليل.txt",
+       "bytes_txt": 1839256
       }
      ]
     },
@@ -54,14 +54,14 @@
      "name": "ابن الرومي",
      "books": [
       {
-       "slug": "abn-alrwmy",
        "title": "ديوان ابن الرومي",
        "author": "ابن الرومي",
        "chapters": 258,
        "units": "قصيدة",
        "verses": 22096,
-       "bytes": 3331889,
-       "url": "books/abn-alrwmy.html"
+       "html": "books/abn-alrwmy.html",
+       "txt": "15. الشعر/ديوان ابن الرومي.txt",
+       "bytes_txt": 2397051
       }
      ]
     },
@@ -69,14 +69,14 @@
      "name": "الشريف الرضي",
      "books": [
       {
-       "slug": "alshryf-alrdy",
        "title": "ديوان الشريف الرضي",
        "author": "الشريف الرضي",
        "chapters": 252,
        "units": "قصيدة",
        "verses": 14623,
-       "bytes": 2362146,
-       "url": "books/alshryf-alrdy.html"
+       "html": "books/alshryf-alrdy.html",
+       "txt": "15. الشعر/ديوان الشريف الرضي.txt",
+       "bytes_txt": 1726841
       }
      ]
     },
@@ -84,14 +84,14 @@
      "name": "الشريف المرتضى",
      "books": [
       {
-       "slug": "alshryf-almrtda",
        "title": "ديوان الشريف المرتضى",
        "author": "الشريف المرتضى",
        "chapters": 218,
        "units": "قصيدة",
        "verses": 11133,
-       "bytes": 1737743,
-       "url": "books/alshryf-almrtda.html"
+       "html": "books/alshryf-almrtda.html",
+       "txt": "15. الشعر/ديوان الشريف المرتضى.txt",
+       "bytes_txt": 1249017
       }
      ]
     },
@@ -99,14 +99,14 @@
      "name": "جبران خليل جبران",
      "books": [
       {
-       "slug": "jbran-khlyl-jbran",
        "title": "ديوان جبران",
        "author": "جبران خليل جبران",
        "chapters": 194,
        "units": "قصيدة",
        "verses": 10419,
-       "bytes": 1413667,
-       "url": "books/jbran-khlyl-jbran.html"
+       "html": "books/jbran-khlyl-jbran.html",
+       "txt": "15. الشعر/ديوان جبران.txt",
+       "bytes_txt": 960019
       }
      ]
     },
@@ -114,14 +114,14 @@
      "name": "عبد الغفار الأخرس",
      "books": [
       {
-       "slug": "bd-alghfar-alakhrs",
        "title": "ديوان عبد الغفار الأخرس",
        "author": "عبد الغفار الأخرس",
        "chapters": 172,
        "units": "قصيدة",
        "verses": 10518,
-       "bytes": 1533127,
-       "url": "books/bd-alghfar-alakhrs.html"
+       "html": "books/bd-alghfar-alakhrs.html",
+       "txt": "15. الشعر/ديوان عبد الغفار الأخرس.txt",
+       "bytes_txt": 1077617
       }
      ]
     },
@@ -129,14 +129,14 @@
      "name": "ابن نباتة المصري",
      "books": [
       {
-       "slug": "abn-nbata-almsry",
        "title": "ديوان ابن نباتة المصري",
        "author": "ابن نباتة المصري",
        "chapters": 165,
        "units": "قصيدة",
        "verses": 8039,
-       "bytes": 1162263,
-       "url": "books/abn-nbata-almsry.html"
+       "html": "books/abn-nbata-almsry.html",
+       "txt": "15. الشعر/ديوان ابن نباتة المصري.txt",
+       "bytes_txt": 808308
       }
      ]
     },
@@ -144,14 +144,14 @@
      "name": "السري الرفاء",
      "books": [
       {
-       "slug": "alsry-alrfa",
        "title": "ديوان السري الرفاء",
        "author": "السري الرفاء",
        "chapters": 123,
        "units": "قصيدة",
        "verses": 4538,
-       "bytes": 788250,
-       "url": "books/alsry-alrfa.html"
+       "html": "books/alsry-alrfa.html",
+       "txt": "15. الشعر/ديوان السري الرفاء.txt",
+       "bytes_txt": 580154
       }
      ]
     },
@@ -159,14 +159,14 @@
      "name": "الفرزدق",
      "books": [
       {
-       "slug": "alfrzdq",
        "title": "ديوان الفرزدق",
        "author": "الفرزدق",
        "chapters": 118,
        "units": "قصيدة",
        "verses": 4461,
-       "bytes": 879437,
-       "url": "books/alfrzdq.html"
+       "html": "books/alfrzdq.html",
+       "txt": "15. الشعر/ديوان الفرزدق.txt",
+       "bytes_txt": 677169
       }
      ]
     },
@@ -174,14 +174,14 @@
      "name": "صفي الدين الحلي",
      "books": [
       {
-       "slug": "sfy-aldyn-alhly",
        "title": "ديوان صفي الدين الحلي",
        "author": "صفي الدين الحلي",
        "chapters": 117,
        "units": "قصيدة",
        "verses": 5227,
-       "bytes": 868476,
-       "url": "books/sfy-aldyn-alhly.html"
+       "html": "books/sfy-aldyn-alhly.html",
+       "txt": "15. الشعر/ديوان صفي الدين الحلي.txt",
+       "bytes_txt": 634515
       }
      ]
     },
@@ -189,14 +189,14 @@
      "name": "المتنبي",
      "books": [
       {
-       "slug": "almtnby",
        "title": "ديوان المتنبي",
        "author": "المتنبي",
        "chapters": 110,
        "units": "قصيدة",
        "verses": 4313,
-       "bytes": 798814,
-       "url": "books/almtnby.html"
+       "html": "books/almtnby.html",
+       "txt": "15. الشعر/ديوان المتنبي.txt",
+       "bytes_txt": 604111
       }
      ]
     },
@@ -204,14 +204,14 @@
      "name": "أحمد محرم",
      "books": [
       {
-       "slug": "ahmd-mhrm",
        "title": "ديوان أحمد محرم",
        "author": "أحمد محرم",
        "chapters": 107,
        "units": "قصيدة",
        "verses": 6020,
-       "bytes": 855105,
-       "url": "books/ahmd-mhrm.html"
+       "html": "books/ahmd-mhrm.html",
+       "txt": "15. الشعر/ديوان أحمد محرم.txt",
+       "bytes_txt": 592568
       }
      ]
     },
@@ -219,14 +219,14 @@
      "name": "بشار بن برد",
      "books": [
       {
-       "slug": "bshar-bn-brd",
        "title": "ديوان بشار بن برد",
        "author": "بشار بن برد",
        "chapters": 107,
        "units": "قصيدة",
        "verses": 4293,
-       "bytes": 725634,
-       "url": "books/bshar-bn-brd.html"
+       "html": "books/bshar-bn-brd.html",
+       "txt": "15. الشعر/ديوان بشار بن برد.txt",
+       "bytes_txt": 530736
       }
      ]
     },
@@ -234,14 +234,14 @@
      "name": "أبو تمام",
      "books": [
       {
-       "slug": "abw-tmam",
        "title": "ديوان أبو تمام",
        "author": "أبو تمام",
        "chapters": 105,
        "units": "قصيدة",
        "verses": 4635,
-       "bytes": 816611,
-       "url": "books/abw-tmam.html"
+       "html": "books/abw-tmam.html",
+       "txt": "15. الشعر/ديوان أبو تمام.txt",
+       "bytes_txt": 608434
       }
      ]
     },
@@ -249,14 +249,14 @@
      "name": "ابن حيوس",
      "books": [
       {
-       "slug": "abn-hyws",
        "title": "ديوان ابن حيوس",
        "author": "ابن حيوس",
        "chapters": 104,
        "units": "قصيدة",
        "verses": 7763,
-       "bytes": 1416415,
-       "url": "books/abn-hyws.html"
+       "html": "books/abn-hyws.html",
+       "txt": "15. الشعر/ديوان ابن حيوس.txt",
+       "bytes_txt": 1082378
       }
      ]
     },
@@ -264,14 +264,14 @@
      "name": "الأبيوردي",
      "books": [
       {
-       "slug": "alabywrdy",
        "title": "ديوان الأبيوردي",
        "author": "الأبيوردي",
        "chapters": 102,
        "units": "قصيدة",
        "verses": 4305,
-       "bytes": 826240,
-       "url": "books/alabywrdy.html"
+       "html": "books/alabywrdy.html",
+       "txt": "15. الشعر/ديوان الأبيوردي.txt",
+       "bytes_txt": 630719
       }
      ]
     },
@@ -279,14 +279,14 @@
      "name": "حيدر بن سليمان الحلي",
      "books": [
       {
-       "slug": "hydr-bn-slyman-alhly",
        "title": "ديوان حيدر بن سليمان الحلي",
        "author": "حيدر بن سليمان الحلي",
        "chapters": 101,
        "units": "قصيدة",
        "verses": 6964,
-       "bytes": 1013444,
-       "url": "books/hydr-bn-slyman-alhly.html"
+       "html": "books/hydr-bn-slyman-alhly.html",
+       "txt": "15. الشعر/ديوان حيدر بن سليمان الحلي.txt",
+       "bytes_txt": 713800
       }
      ]
     },
@@ -294,14 +294,14 @@
      "name": "إيليا أبو ماضي",
      "books": [
       {
-       "slug": "aylya-abw-mady",
        "title": "ديوان إيليا أبو ماضي",
        "author": "إيليا أبو ماضي",
        "chapters": 99,
        "units": "قصيدة",
        "verses": 4839,
-       "bytes": 681239,
-       "url": "books/aylya-abw-mady.html"
+       "html": "books/aylya-abw-mady.html",
+       "txt": "15. الشعر/ديوان إيليا أبو ماضي.txt",
+       "bytes_txt": 469761
       }
      ]
     },
@@ -309,14 +309,14 @@
      "name": "ابن شيخان السالمي",
      "books": [
       {
-       "slug": "abn-shykhan-alsalmy",
        "title": "ديوان ابن شيخان السالمي",
        "author": "ابن شيخان السالمي",
        "chapters": 95,
        "units": "قصيدة",
        "verses": 4440,
-       "bytes": 720550,
-       "url": "books/abn-shykhan-alsalmy.html"
+       "html": "books/abn-shykhan-alsalmy.html",
+       "txt": "15. الشعر/ديوان ابن شيخان السالمي.txt",
+       "bytes_txt": 522895
       }
      ]
     },
@@ -324,14 +324,14 @@
      "name": "محمود سامي البارودي",
      "books": [
       {
-       "slug": "mhmwd-samy-albarwdy",
        "title": "ديوان محمود سامي البارودي",
        "author": "محمود سامي البارودي",
        "chapters": 94,
        "units": "قصيدة",
        "verses": 3542,
-       "bytes": 692044,
-       "url": "books/mhmwd-samy-albarwdy.html"
+       "html": "books/mhmwd-samy-albarwdy.html",
+       "txt": "15. الشعر/ديوان محمود سامي البارودي.txt",
+       "bytes_txt": 528939
       }
      ]
     },
@@ -339,14 +339,14 @@
      "name": "جرير",
      "books": [
       {
-       "slug": "jryr",
        "title": "ديوان جرير",
        "author": "جرير",
        "chapters": 92,
        "units": "قصيدة",
        "verses": 4871,
-       "bytes": 858852,
-       "url": "books/jryr.html"
+       "html": "books/jryr.html",
+       "txt": "15. الشعر/ديوان جرير.txt",
+       "bytes_txt": 643372
       }
      ]
     },
@@ -354,14 +354,14 @@
      "name": "أحمد شوقي",
      "books": [
       {
-       "slug": "ahmd-shwqy",
        "title": "الشوقيات",
        "author": "أحمد شوقي",
        "chapters": 89,
        "units": "قصيدة",
        "verses": 6415,
-       "bytes": 1006774,
-       "url": "books/ahmd-shwqy.html"
+       "html": "books/ahmd-shwqy.html",
+       "txt": "15. الشعر/الشوقيات.txt",
+       "bytes_txt": 731404
       }
      ]
     },
@@ -369,14 +369,14 @@
      "name": "ابن دارج القسطلي",
      "books": [
       {
-       "slug": "abn-darj-alqstly",
        "title": "ديوان ابن دارج القسطلي",
        "author": "ابن دارج القسطلي",
        "chapters": 87,
        "units": "قصيدة",
        "verses": 4787,
-       "bytes": 677221,
-       "url": "books/abn-darj-alqstly.html"
+       "html": "books/abn-darj-alqstly.html",
+       "txt": "15. الشعر/ديوان ابن دارج القسطلي.txt",
+       "bytes_txt": 467459
       }
      ]
     },
@@ -384,14 +384,14 @@
      "name": "عبد الجبار بن حمديس",
      "books": [
       {
-       "slug": "bd-aljbar-bn-hmdys",
        "title": "ديوان عبد الجبار بن حمديس",
        "author": "عبد الجبار بن حمديس",
        "chapters": 86,
        "units": "قصيدة",
        "verses": 4438,
-       "bytes": 687548,
-       "url": "books/bd-aljbar-bn-hmdys.html"
+       "html": "books/bd-aljbar-bn-hmdys.html",
+       "txt": "15. الشعر/ديوان عبد الجبار بن حمديس.txt",
+       "bytes_txt": 491022
       }
      ]
     },
@@ -399,14 +399,14 @@
      "name": "البرعي",
      "books": [
       {
-       "slug": "albry",
        "title": "ديوان البرعي",
        "author": "البرعي",
        "chapters": 76,
        "units": "قصيدة",
        "verses": 3547,
-       "bytes": 564140,
-       "url": "books/albry.html"
+       "html": "books/albry.html",
+       "txt": "15. الشعر/ديوان البرعي.txt",
+       "bytes_txt": 405466
       }
      ]
     },
@@ -414,14 +414,14 @@
      "name": "بدر شاكر السياب",
      "books": [
       {
-       "slug": "bdr-shakr-alsyab",
        "title": "ديوان بدر شاكر السياب",
        "author": "بدر شاكر السياب",
        "chapters": 73,
        "units": "قصيدة",
        "verses": 3543,
-       "bytes": 543068,
-       "url": "books/bdr-shakr-alsyab.html"
+       "html": "books/bdr-shakr-alsyab.html",
+       "txt": "15. الشعر/ديوان بدر شاكر السياب.txt",
+       "bytes_txt": 386185
       }
      ]
     },
@@ -429,14 +429,14 @@
      "name": "إلياس أبو شبكة",
      "books": [
       {
-       "slug": "alyas-abw-shbka",
        "title": "ديوان إلياس أبو شبكة",
        "author": "إلياس أبو شبكة",
        "chapters": 66,
        "units": "قصيدة",
        "verses": 2647,
-       "bytes": 451265,
-       "url": "books/alyas-abw-shbka.html"
+       "html": "books/alyas-abw-shbka.html",
+       "txt": "15. الشعر/ديوان إلياس أبو شبكة.txt",
+       "bytes_txt": 329969
       }
      ]
     },
@@ -444,14 +444,14 @@
      "name": "شكيب أرسلان",
      "books": [
       {
-       "slug": "shkyb-arslan",
        "title": "ديوان شكيب أرسلان",
        "author": "شكيب أرسلان",
        "chapters": 62,
        "units": "قصيدة",
        "verses": 2850,
-       "bytes": 535966,
-       "url": "books/shkyb-arslan.html"
+       "html": "books/shkyb-arslan.html",
+       "txt": "15. الشعر/ديوان شكيب أرسلان.txt",
+       "bytes_txt": 406898
       }
      ]
     },
@@ -459,14 +459,14 @@
      "name": "ابن شهاب",
      "books": [
       {
-       "slug": "abn-shhab",
        "title": "ديوان ابن شهاب",
        "author": "ابن شهاب",
        "chapters": 59,
        "units": "قصيدة",
        "verses": 3027,
-       "bytes": 439191,
-       "url": "books/abn-shhab.html"
+       "html": "books/abn-shhab.html",
+       "txt": "15. الشعر/ديوان ابن شهاب.txt",
+       "bytes_txt": 304800
       }
      ]
     },
@@ -474,14 +474,14 @@
      "name": "محمد حسن أبو المحاسن",
      "books": [
       {
-       "slug": "mhmd-hsn-abw-almhasn",
        "title": "ديوان محمد حسن أبو المحاسن",
        "author": "محمد حسن أبو المحاسن",
        "chapters": 59,
        "units": "قصيدة",
        "verses": 2833,
-       "bytes": 395872,
-       "url": "books/mhmd-hsn-abw-almhasn.html"
+       "html": "books/mhmd-hsn-abw-almhasn.html",
+       "txt": "15. الشعر/ديوان محمد حسن أبو المحاسن.txt",
+       "bytes_txt": 269345
       }
      ]
     },
@@ -489,14 +489,14 @@
      "name": "لسان الدين الخطيب",
      "books": [
       {
-       "slug": "lsan-aldyn-alkhtyb",
        "title": "ديوان لسان الدين الخطيب",
        "author": "لسان الدين الخطيب",
        "chapters": 59,
        "units": "قصيدة",
        "verses": 2945,
-       "bytes": 437250,
-       "url": "books/lsan-aldyn-alkhtyb.html"
+       "html": "books/lsan-aldyn-alkhtyb.html",
+       "txt": "15. الشعر/ديوان لسان الدين الخطيب.txt",
+       "bytes_txt": 306038
       }
      ]
     },
@@ -504,14 +504,14 @@
      "name": "علي محمود طه",
      "books": [
       {
-       "slug": "ly-mhmwd-th",
        "title": "ديوان علي محمود طه",
        "author": "علي محمود طه",
        "chapters": 58,
        "units": "قصيدة",
        "verses": 3024,
-       "bytes": 422669,
-       "url": "books/ly-mhmwd-th.html"
+       "html": "books/ly-mhmwd-th.html",
+       "txt": "15. الشعر/ديوان علي محمود طه.txt",
+       "bytes_txt": 290004
       }
      ]
     },
@@ -519,14 +519,14 @@
      "name": "سبط ابن التعاويذي",
      "books": [
       {
-       "slug": "sbt-abn-altawydhy",
        "title": "ديوان سبط ابن التعاويذي",
        "author": "سبط ابن التعاويذي",
        "chapters": 55,
        "units": "قصيدة",
        "verses": 2625,
-       "bytes": 477910,
-       "url": "books/sbt-abn-altawydhy.html"
+       "html": "books/sbt-abn-altawydhy.html",
+       "txt": "15. الشعر/ديوان سبط ابن التعاويذي.txt",
+       "bytes_txt": 359209
       }
      ]
     },
@@ -534,14 +534,14 @@
      "name": "ابن معتوق",
      "books": [
       {
-       "slug": "abn-mtwq",
        "title": "ديوان ابن معتوق",
        "author": "ابن معتوق",
        "chapters": 54,
        "units": "قصيدة",
        "verses": 4510,
-       "bytes": 814444,
-       "url": "books/abn-mtwq.html"
+       "html": "books/abn-mtwq.html",
+       "txt": "15. الشعر/ديوان ابن معتوق.txt",
+       "bytes_txt": 620573
       }
      ]
     },
@@ -549,14 +549,14 @@
      "name": "ابن الخياط",
      "books": [
       {
-       "slug": "abn-alkhyat",
        "title": "ديوان ابن الخياط",
        "author": "ابن الخياط",
        "chapters": 51,
        "units": "قصيدة",
        "verses": 2575,
-       "bytes": 467673,
-       "url": "books/abn-alkhyat.html"
+       "html": "books/abn-alkhyat.html",
+       "txt": "15. الشعر/ديوان ابن الخياط.txt",
+       "bytes_txt": 351852
       }
      ]
     },
@@ -564,14 +564,14 @@
      "name": "ابن هانئ الأندلسي",
      "books": [
       {
-       "slug": "abn-han-alandlsy",
        "title": "ديوان ابن هانئ الأندلسي",
        "author": "ابن هانئ الأندلسي",
        "chapters": 50,
        "units": "قصيدة",
        "verses": 4620,
-       "bytes": 746010,
-       "url": "books/abn-han-alandlsy.html"
+       "html": "books/abn-han-alandlsy.html",
+       "txt": "15. الشعر/ديوان ابن هانئ الأندلسي.txt",
+       "bytes_txt": 549006
       }
      ]
     },
@@ -579,14 +579,14 @@
      "name": "عبد الغني النابلسي",
      "books": [
       {
-       "slug": "bd-alghny-alnablsy",
        "title": "ديوان عبد الغني النابلسي",
        "author": "عبد الغني النابلسي",
        "chapters": 49,
        "units": "قصيدة",
        "verses": 2500,
-       "bytes": 343452,
-       "url": "books/bd-alghny-alnablsy.html"
+       "html": "books/bd-alghny-alnablsy.html",
+       "txt": "15. الشعر/ديوان عبد الغني النابلسي.txt",
+       "bytes_txt": 232006
       }
      ]
     },
@@ -594,14 +594,14 @@
      "name": "محيي الدين  بن عربي",
      "books": [
       {
-       "slug": "mhyy-aldyn-bn-rby",
        "title": "ديوان محيي الدين  بن عربي",
        "author": "محيي الدين  بن عربي",
        "chapters": 49,
        "units": "قصيدة",
        "verses": 1936,
-       "bytes": 300906,
-       "url": "books/mhyy-aldyn-bn-rby.html"
+       "html": "books/mhyy-aldyn-bn-rby.html",
+       "txt": "15. الشعر/ديوان محيي الدين بن عربي.txt",
+       "bytes_txt": 211584
       }
      ]
     },
@@ -609,14 +609,14 @@
      "name": "إبراهيم بن قيس",
      "books": [
       {
-       "slug": "abrahym-bn-qys",
        "title": "ديوان إبراهيم بن قيس",
        "author": "إبراهيم بن قيس",
        "chapters": 48,
        "units": "قصيدة",
        "verses": 2686,
-       "bytes": 395029,
-       "url": "books/abrahym-bn-qys.html"
+       "html": "books/abrahym-bn-qys.html",
+       "txt": "15. الشعر/ديوان إبراهيم بن قيس.txt",
+       "bytes_txt": 276195
       }
      ]
     },
@@ -624,14 +624,14 @@
      "name": "علي بن محمد التهامي",
      "books": [
       {
-       "slug": "ly-bn-mhmd-althamy",
        "title": "ديوان علي بن محمد التهامي",
        "author": "علي بن محمد التهامي",
        "chapters": 48,
        "units": "قصيدة",
        "verses": 2301,
-       "bytes": 344034,
-       "url": "books/ly-bn-mhmd-althamy.html"
+       "html": "books/ly-bn-mhmd-althamy.html",
+       "txt": "15. الشعر/ديوان علي بن محمد التهامي.txt",
+       "bytes_txt": 240499
       }
      ]
     },
@@ -639,14 +639,14 @@
      "name": "علي الجارم",
      "books": [
       {
-       "slug": "ly-aljarm",
        "title": "ديوان علي الجارم",
        "author": "علي الجارم",
        "chapters": 47,
        "units": "قصيدة",
        "verses": 3012,
-       "bytes": 521884,
-       "url": "books/ly-aljarm.html"
+       "html": "books/ly-aljarm.html",
+       "txt": "15. الشعر/ديوان علي الجارم.txt",
+       "bytes_txt": 389467
       }
      ]
     },
@@ -654,14 +654,14 @@
      "name": "محمد بن عثيمين",
      "books": [
       {
-       "slug": "mhmd-bn-thymyn",
        "title": "ديوان محمد بن عثيمين",
        "author": "محمد بن عثيمين",
        "chapters": 47,
        "units": "قصيدة",
        "verses": 2120,
-       "bytes": 407661,
-       "url": "books/mhmd-bn-thymyn.html"
+       "html": "books/mhmd-bn-thymyn.html",
+       "txt": "15. الشعر/ديوان محمد بن عثيمين.txt",
+       "bytes_txt": 310620
       }
      ]
     },
@@ -669,14 +669,14 @@
      "name": "ذو الرمة",
      "books": [
       {
-       "slug": "dhw-alrma",
        "title": "ديوان ذو الرمة",
        "author": "ذو الرمة",
        "chapters": 46,
        "units": "قصيدة",
        "verses": 3702,
-       "bytes": 705078,
-       "url": "books/dhw-alrma.html"
+       "html": "books/dhw-alrma.html",
+       "txt": "15. الشعر/ديوان ذو الرمة.txt",
+       "bytes_txt": 544664
       }
      ]
     },
@@ -684,14 +684,14 @@
      "name": "الأعشى",
      "books": [
       {
-       "slug": "alasha",
        "title": "ديوان الأعشى",
        "author": "الأعشى",
        "chapters": 44,
        "units": "قصيدة",
        "verses": 1996,
-       "bytes": 344279,
-       "url": "books/alasha.html"
+       "html": "books/alasha.html",
+       "txt": "15. الشعر/ديوان الأعشى.txt",
+       "bytes_txt": 253309
       }
      ]
     },
@@ -699,14 +699,14 @@
      "name": "أبو القاسم الشابي",
      "books": [
       {
-       "slug": "abw-alqasm-alshaby",
        "title": "ديوان أبو القاسم الشابي",
        "author": "أبو القاسم الشابي",
        "chapters": 44,
        "units": "قصيدة",
        "verses": 1592,
-       "bytes": 295613,
-       "url": "books/abw-alqasm-alshaby.html"
+       "html": "books/abw-alqasm-alshaby.html",
+       "txt": "15. الشعر/ديوان أبو القاسم الشابي.txt",
+       "bytes_txt": 221800
       }
      ]
     },
@@ -714,14 +714,14 @@
      "name": "عبد الله الخفاجي",
      "books": [
       {
-       "slug": "bd-allh-alkhfajy",
        "title": "ديوان عبد الله الخفاجي",
        "author": "عبد الله الخفاجي",
        "chapters": 44,
        "units": "قصيدة",
        "verses": 2061,
-       "bytes": 367443,
-       "url": "books/bd-allh-alkhfajy.html"
+       "html": "books/bd-allh-alkhfajy.html",
+       "txt": "15. الشعر/ديوان عبد الله الخفاجي.txt",
+       "bytes_txt": 273403
       }
      ]
     },
@@ -729,14 +729,14 @@
      "name": "ابن معصوم المدني",
      "books": [
       {
-       "slug": "abn-mswm-almdny",
        "title": "ديوان ابن معصوم المدني",
        "author": "ابن معصوم المدني",
        "chapters": 41,
        "units": "قصيدة",
        "verses": 2224,
-       "bytes": 343088,
-       "url": "books/abn-mswm-almdny.html"
+       "html": "books/abn-mswm-almdny.html",
+       "txt": "15. الشعر/ديوان ابن معصوم المدني.txt",
+       "bytes_txt": 243711
       }
      ]
     },
@@ -744,14 +744,14 @@
      "name": "أحمد فارس الشدياق",
      "books": [
       {
-       "slug": "ahmd-fars-alshdyaq",
        "title": "ديوان أحمد فارس الشدياق",
        "author": "أحمد فارس الشدياق",
        "chapters": 40,
        "units": "قصيدة",
        "verses": 2228,
-       "bytes": 308142,
-       "url": "books/ahmd-fars-alshdyaq.html"
+       "html": "books/ahmd-fars-alshdyaq.html",
+       "txt": "15. الشعر/ديوان أحمد فارس الشدياق.txt",
+       "bytes_txt": 209143
       }
      ]
     },
@@ -759,14 +759,14 @@
      "name": "معروف الرصافي",
      "books": [
       {
-       "slug": "mrwf-alrsafy",
        "title": "ديوان معروف الرصافي",
        "author": "معروف الرصافي",
        "chapters": 37,
        "units": "قصيدة",
        "verses": 2664,
-       "bytes": 386953,
-       "url": "books/mrwf-alrsafy.html"
+       "html": "books/mrwf-alrsafy.html",
+       "txt": "15. الشعر/ديوان معروف الرصافي.txt",
+       "bytes_txt": 270923
       }
      ]
     },
@@ -774,14 +774,14 @@
      "name": "ابن مشرف",
      "books": [
       {
-       "slug": "abn-mshrf",
        "title": "ديوان ابن مشرف",
        "author": "ابن مشرف",
        "chapters": 36,
        "units": "قصيدة",
        "verses": 1846,
-       "bytes": 271313,
-       "url": "books/abn-mshrf.html"
+       "html": "books/abn-mshrf.html",
+       "txt": "15. الشعر/ديوان ابن مشرف.txt",
+       "bytes_txt": 188223
       }
      ]
     },
@@ -789,14 +789,14 @@
      "name": "زكي مبارك",
      "books": [
       {
-       "slug": "zky-mbark",
        "title": "ديوان زكي مبارك",
        "author": "زكي مبارك",
        "chapters": 35,
        "units": "قصيدة",
        "verses": 2153,
-       "bytes": 305849,
-       "url": "books/zky-mbark.html"
+       "html": "books/zky-mbark.html",
+       "txt": "15. الشعر/ديوان زكي مبارك.txt",
+       "bytes_txt": 210731
       }
      ]
     },
@@ -804,14 +804,14 @@
      "name": "الأخطل",
      "books": [
       {
-       "slug": "alakhtl",
        "title": "ديوان الأخطل",
        "author": "الأخطل",
        "chapters": 35,
        "units": "قصيدة",
        "verses": 1490,
-       "bytes": 259050,
-       "url": "books/alakhtl.html"
+       "html": "books/alakhtl.html",
+       "txt": "15. الشعر/ديوان الأخطل.txt",
+       "bytes_txt": 189929
       }
      ]
     },
@@ -819,14 +819,14 @@
      "name": "عماد الدين الأصبهاني",
      "books": [
       {
-       "slug": "mad-aldyn-alasbhany",
        "title": "ديوان عماد الدين الأصبهاني",
        "author": "عماد الدين الأصبهاني",
        "chapters": 34,
        "units": "قصيدة",
        "verses": 2158,
-       "bytes": 296494,
-       "url": "books/mad-aldyn-alasbhany.html"
+       "html": "books/mad-aldyn-alasbhany.html",
+       "txt": "15. الشعر/ديوان عماد الدين الأصبهاني.txt",
+       "bytes_txt": 201311
       }
      ]
     },
@@ -834,14 +834,14 @@
      "name": "ابن المعتز",
      "books": [
       {
-       "slug": "abn-almtz",
        "title": "ديوان ابن المعتز",
        "author": "ابن المعتز",
        "chapters": 32,
        "units": "قصيدة",
        "verses": 1348,
-       "bytes": 218599,
-       "url": "books/abn-almtz.html"
+       "html": "books/abn-almtz.html",
+       "txt": "15. الشعر/ديوان ابن المعتز.txt",
+       "bytes_txt": 155768
       }
      ]
     },
@@ -849,14 +849,14 @@
      "name": "الهبل",
      "books": [
       {
-       "slug": "alhbl",
        "title": "ديوان الهبل",
        "author": "الهبل",
        "chapters": 32,
        "units": "قصيدة",
        "verses": 1420,
-       "bytes": 209844,
-       "url": "books/alhbl.html"
+       "html": "books/alhbl.html",
+       "txt": "15. الشعر/ديوان الهبل.txt",
+       "bytes_txt": 144587
       }
      ]
     },
@@ -864,14 +864,14 @@
      "name": "ابن زيدون",
      "books": [
       {
-       "slug": "abn-zydwn",
        "title": "ديوان ابن زيدون",
        "author": "ابن زيدون",
        "chapters": 31,
        "units": "قصيدة",
        "verses": 1593,
-       "bytes": 287414,
-       "url": "books/abn-zydwn.html"
+       "html": "books/abn-zydwn.html",
+       "txt": "15. الشعر/ديوان ابن زيدون.txt",
+       "bytes_txt": 215010
       }
      ]
     },
@@ -879,14 +879,14 @@
      "name": "كثير عزة",
      "books": [
       {
-       "slug": "kthyr-za",
        "title": "ديوان كثير عزة",
        "author": "كثير عزة",
        "chapters": 31,
        "units": "قصيدة",
        "verses": 1163,
-       "bytes": 212106,
-       "url": "books/kthyr-za.html"
+       "html": "books/kthyr-za.html",
+       "txt": "15. الشعر/ديوان كثير عزة.txt",
+       "bytes_txt": 156646
       }
      ]
     },
@@ -894,14 +894,14 @@
      "name": "صريع الغواني",
      "books": [
       {
-       "slug": "sry-alghwany",
        "title": "ديوان صريع الغواني",
        "author": "صريع الغواني",
        "chapters": 30,
        "units": "قصيدة",
        "verses": 1333,
-       "bytes": 247803,
-       "url": "books/sry-alghwany.html"
+       "html": "books/sry-alghwany.html",
+       "txt": "15. الشعر/ديوان صريع الغواني.txt",
+       "bytes_txt": 185756
       }
      ]
     },
@@ -909,14 +909,14 @@
      "name": "مصطفى صادق الرافعي",
      "books": [
       {
-       "slug": "mstfa-sadq-alrafy",
        "title": "ديوان مصطفى صادق الرافعي",
        "author": "مصطفى صادق الرافعي",
        "chapters": 30,
        "units": "قصيدة",
        "verses": 948,
-       "bytes": 152155,
-       "url": "books/mstfa-sadq-alrafy.html"
+       "html": "books/mstfa-sadq-alrafy.html",
+       "txt": "15. الشعر/ديوان مصطفى صادق الرافعي.txt",
+       "bytes_txt": 105895
       }
      ]
     },
@@ -924,14 +924,14 @@
      "name": "أبوالعلاء المعري",
      "books": [
       {
-       "slug": "abwalla-almry",
        "title": "ديوان أبوالعلاء المعري",
        "author": "أبوالعلاء المعري",
        "chapters": 29,
        "units": "قصيدة",
        "verses": 1120,
-       "bytes": 190016,
-       "url": "books/abwalla-almry.html"
+       "html": "books/abwalla-almry.html",
+       "txt": "15. الشعر/ديوان أبوالعلاء المعري.txt",
+       "bytes_txt": 136885
       }
      ]
     },
@@ -939,14 +939,14 @@
      "name": "البوصيري",
      "books": [
       {
-       "slug": "albwsyry",
        "title": "ديوان البوصيري",
        "author": "البوصيري",
        "chapters": 27,
        "units": "قصيدة",
        "verses": 3605,
-       "bytes": 604296,
-       "url": "books/albwsyry.html"
+       "html": "books/albwsyry.html",
+       "txt": "15. الشعر/ديوان البوصيري.txt",
+       "bytes_txt": 452132
       }
      ]
     },
@@ -954,14 +954,14 @@
      "name": "أبو الهدى الصيادي",
      "books": [
       {
-       "slug": "abw-alhda-alsyady",
        "title": "ديوان أبو الهدى الصيادي",
        "author": "أبو الهدى الصيادي",
        "chapters": 27,
        "units": "قصيدة",
        "verses": 1762,
-       "bytes": 243139,
-       "url": "books/abw-alhda-alsyady.html"
+       "html": "books/abw-alhda-alsyady.html",
+       "txt": "15. الشعر/ديوان أبو الهدى الصيادي.txt",
+       "bytes_txt": 165085
       }
      ]
     },
@@ -969,14 +969,14 @@
      "name": "ابن زمرك",
      "books": [
       {
-       "slug": "abn-zmrk",
        "title": "ديوان ابن زمرك",
        "author": "ابن زمرك",
        "chapters": 27,
        "units": "قصيدة",
        "verses": 2085,
-       "bytes": 298177,
-       "url": "books/abn-zmrk.html"
+       "html": "books/abn-zmrk.html",
+       "txt": "15. الشعر/ديوان ابن زمرك.txt",
+       "bytes_txt": 207209
       }
      ]
     },
@@ -984,14 +984,14 @@
      "name": "ابن مقبل",
      "books": [
       {
-       "slug": "abn-mqbl",
        "title": "ديوان ابن مقبل",
        "author": "ابن مقبل",
        "chapters": 27,
        "units": "قصيدة",
        "verses": 1061,
-       "bytes": 207911,
-       "url": "books/abn-mqbl.html"
+       "html": "books/abn-mqbl.html",
+       "txt": "15. الشعر/ديوان ابن مقبل.txt",
+       "bytes_txt": 157178
       }
      ]
     },
@@ -999,14 +999,14 @@
      "name": "أبو فراس الحمداني",
      "books": [
       {
-       "slug": "abw-fras-alhmdany",
        "title": "ديوان أبو فراس الحمداني",
        "author": "أبو فراس الحمداني",
        "chapters": 26,
        "units": "قصيدة",
        "verses": 1448,
-       "bytes": 256262,
-       "url": "books/abw-fras-alhmdany.html"
+       "html": "books/abw-fras-alhmdany.html",
+       "txt": "15. الشعر/ديوان أبو فراس الحمداني.txt",
+       "bytes_txt": 190345
       }
      ]
     },
@@ -1014,14 +1014,14 @@
      "name": "خليل الخوري",
      "books": [
       {
-       "slug": "khlyl-alkhwry",
        "title": "ديوان خليل الخوري",
        "author": "خليل الخوري",
        "chapters": 26,
        "units": "قصيدة",
        "verses": 848,
-       "bytes": 158879,
-       "url": "books/khlyl-alkhwry.html"
+       "html": "books/khlyl-alkhwry.html",
+       "txt": "15. الشعر/ديوان خليل الخوري.txt",
+       "bytes_txt": 117050
       }
      ]
     },
@@ -1029,14 +1029,14 @@
      "name": "أبو نواس",
      "books": [
       {
-       "slug": "abw-nwas",
        "title": "ديوان أبو نواس",
        "author": "أبو نواس",
        "chapters": 25,
        "units": "قصيدة",
        "verses": 781,
-       "bytes": 138972,
-       "url": "books/abw-nwas.html"
+       "html": "books/abw-nwas.html",
+       "txt": "15. الشعر/ديوان أبو نواس.txt",
+       "bytes_txt": 100131
       }
      ]
     },
@@ -1044,14 +1044,14 @@
      "name": "إبراهيم ناجي",
      "books": [
       {
-       "slug": "abrahym-najy",
        "title": "ديوان إبراهيم ناجي",
        "author": "إبراهيم ناجي",
        "chapters": 24,
        "units": "قصيدة",
        "verses": 1591,
-       "bytes": 225501,
-       "url": "books/abrahym-najy.html"
+       "html": "books/abrahym-najy.html",
+       "txt": "15. الشعر/ديوان إبراهيم ناجي.txt",
+       "bytes_txt": 155480
       }
      ]
     },
@@ -1059,14 +1059,14 @@
      "name": "أمين تقي الدين",
      "books": [
       {
-       "slug": "amyn-tqy-aldyn",
        "title": "ديوان أمين تقي الدين",
        "author": "أمين تقي الدين",
        "chapters": 24,
        "units": "قصيدة",
        "verses": 1258,
-       "bytes": 173654,
-       "url": "books/amyn-tqy-aldyn.html"
+       "html": "books/amyn-tqy-aldyn.html",
+       "txt": "15. الشعر/ديوان أمين تقي الدين.txt",
+       "bytes_txt": 116206
       }
      ]
     },
@@ -1074,14 +1074,14 @@
      "name": "أبو مسلم البهلاني العماني",
      "books": [
       {
-       "slug": "abw-mslm-albhlany-almany",
        "title": "ديوان أبو مسلم البهلاني العماني",
        "author": "أبو مسلم البهلاني العماني",
        "chapters": 23,
        "units": "قصيدة",
        "verses": 2557,
-       "bytes": 361173,
-       "url": "books/abw-mslm-albhlany-almany.html"
+       "html": "books/abw-mslm-albhlany-almany.html",
+       "txt": "15. الشعر/ديوان أبو مسلم البهلاني العماني.txt",
+       "bytes_txt": 252105
       }
      ]
     },
@@ -1089,14 +1089,14 @@
      "name": "الراعي النميري",
      "books": [
       {
-       "slug": "alray-alnmyry",
        "title": "ديوان الراعي النميري",
        "author": "الراعي النميري",
        "chapters": 23,
        "units": "قصيدة",
        "verses": 1051,
-       "bytes": 196546,
-       "url": "books/alray-alnmyry.html"
+       "html": "books/alray-alnmyry.html",
+       "txt": "15. الشعر/ديوان الراعي النميري.txt",
+       "bytes_txt": 147169
       }
      ]
     },
@@ -1104,14 +1104,14 @@
      "name": "بهاء الدين زهير",
      "books": [
       {
-       "slug": "bha-aldyn-zhyr",
        "title": "ديوان بهاء الدين زهير",
        "author": "بهاء الدين زهير",
        "chapters": 23,
        "units": "قصيدة",
        "verses": 844,
-       "bytes": 147447,
-       "url": "books/bha-aldyn-zhyr.html"
+       "html": "books/bha-aldyn-zhyr.html",
+       "txt": "15. الشعر/ديوان بهاء الدين زهير.txt",
+       "bytes_txt": 106459
       }
      ]
     },
@@ -1119,14 +1119,14 @@
      "name": "وديع عقل",
      "books": [
       {
-       "slug": "wdy-ql",
        "title": "ديوان وديع عقل",
        "author": "وديع عقل",
        "chapters": 23,
        "units": "قصيدة",
        "verses": 1052,
-       "bytes": 150321,
-       "url": "books/wdy-ql.html"
+       "html": "books/wdy-ql.html",
+       "txt": "15. الشعر/ديوان وديع عقل.txt",
+       "bytes_txt": 101395
       }
      ]
     },
@@ -1134,14 +1134,14 @@
      "name": "ابن سهل الأندلسي",
      "books": [
       {
-       "slug": "abn-shl-alandlsy",
        "title": "ديوان ابن سهل الأندلسي",
        "author": "ابن سهل الأندلسي",
        "chapters": 23,
        "units": "قصيدة",
        "verses": 1024,
-       "bytes": 172639,
-       "url": "books/abn-shl-alandlsy.html"
+       "html": "books/abn-shl-alandlsy.html",
+       "txt": "15. الشعر/ديوان ابن سهل الأندلسي.txt",
+       "bytes_txt": 124472
       }
      ]
     },
@@ -1149,14 +1149,14 @@
      "name": "عمر ابن أبي ربيعة",
      "books": [
       {
-       "slug": "mr-abn-aby-rbya",
        "title": "ديوان عمر ابن أبي ربيعة",
        "author": "عمر ابن أبي ربيعة",
        "chapters": 22,
        "units": "قصيدة",
        "verses": 737,
-       "bytes": 139859,
-       "url": "books/mr-abn-aby-rbya.html"
+       "html": "books/mr-abn-aby-rbya.html",
+       "txt": "15. الشعر/ديوان عمر ابن أبي ربيعة.txt",
+       "bytes_txt": 103348
       }
      ]
     },
@@ -1164,14 +1164,14 @@
      "name": "إبراهيم بن عبد القادر الرِّيَاحي",
      "books": [
       {
-       "slug": "abrahym-bn-bd-alqadr-alr-y-ahy",
        "title": "ديوان إبراهيم بن عبد القادر الرِّيَاحي",
        "author": "إبراهيم بن عبد القادر الرِّيَاحي",
        "chapters": 21,
        "units": "قصيدة",
        "verses": 796,
-       "bytes": 133947,
-       "url": "books/abrahym-bn-bd-alqadr-alr-y-ahy.html"
+       "html": "books/abrahym-bn-bd-alqadr-alr-y-ahy.html",
+       "txt": "15. الشعر/ديوان إبراهيم بن عبد القادر الرِّيَاحي.txt",
+       "bytes_txt": 95160
       }
      ]
     },
@@ -1179,14 +1179,14 @@
      "name": "محمد إقبال",
      "books": [
       {
-       "slug": "mhmd-aqbal",
        "title": "ديوان محمد إقبال",
        "author": "محمد إقبال",
        "chapters": 21,
        "units": "قصيدة",
        "verses": 1084,
-       "bytes": 145398,
-       "url": "books/mhmd-aqbal.html"
+       "html": "books/mhmd-aqbal.html",
+       "txt": "15. الشعر/ديوان محمد إقبال.txt",
+       "bytes_txt": 95615
       }
      ]
     },
@@ -1194,14 +1194,14 @@
      "name": "رشيد أيوب",
      "books": [
       {
-       "slug": "rshyd-aywb",
        "title": "ديوان رشيد أيوب",
        "author": "رشيد أيوب",
        "chapters": 21,
        "units": "قصيدة",
        "verses": 813,
-       "bytes": 135140,
-       "url": "books/rshyd-aywb.html"
+       "html": "books/rshyd-aywb.html",
+       "txt": "15. الشعر/ديوان رشيد أيوب.txt",
+       "bytes_txt": 95911
       }
      ]
     },
@@ -1209,14 +1209,14 @@
      "name": "ابن القيسراني",
      "books": [
       {
-       "slug": "abn-alqysrany",
        "title": "ديوان ابن القيسراني",
        "author": "ابن القيسراني",
        "chapters": 21,
        "units": "قصيدة",
        "verses": 870,
-       "bytes": 127338,
-       "url": "books/abn-alqysrany.html"
+       "html": "books/abn-alqysrany.html",
+       "txt": "15. الشعر/ديوان ابن القيسراني.txt",
+       "bytes_txt": 86017
       }
      ]
     },
@@ -1224,14 +1224,14 @@
      "name": "النابغة الذبياني",
      "books": [
       {
-       "slug": "alnabgha-aldhbyany",
        "title": "ديوان النابغة الذبياني",
        "author": "النابغة الذبياني",
        "chapters": 20,
        "units": "قصيدة",
        "verses": 730,
-       "bytes": 136951,
-       "url": "books/alnabgha-aldhbyany.html"
+       "html": "books/alnabgha-aldhbyany.html",
+       "txt": "15. الشعر/ديوان النابغة الذبياني.txt",
+       "bytes_txt": 101044
       }
      ]
     },
@@ -1239,14 +1239,14 @@
      "name": "رفاعة الطهطاوي",
      "books": [
       {
-       "slug": "rfaa-althtawy",
        "title": "ديوان رفاعة الطهطاوي",
        "author": "رفاعة الطهطاوي",
        "chapters": 20,
        "units": "قصيدة",
        "verses": 1130,
-       "bytes": 160171,
-       "url": "books/rfaa-althtawy.html"
+       "html": "books/rfaa-althtawy.html",
+       "txt": "15. الشعر/ديوان رفاعة الطهطاوي.txt",
+       "bytes_txt": 108598
       }
      ]
     },
@@ -1254,14 +1254,14 @@
      "name": "الطرماح",
      "books": [
       {
-       "slug": "altrmah",
        "title": "ديوان الطرماح",
        "author": "الطرماح",
        "chapters": 20,
        "units": "قصيدة",
        "verses": 1255,
-       "bytes": 226443,
-       "url": "books/altrmah.html"
+       "html": "books/altrmah.html",
+       "txt": "15. الشعر/ديوان الطرماح.txt",
+       "bytes_txt": 169534
       }
      ]
     },
@@ -1269,14 +1269,14 @@
      "name": "كشاجم",
      "books": [
       {
-       "slug": "kshajm",
        "title": "ديوان كشاجم",
        "author": "كشاجم",
        "chapters": 20,
        "units": "قصيدة",
        "verses": 955,
-       "bytes": 149774,
-       "url": "books/kshajm.html"
+       "html": "books/kshajm.html",
+       "txt": "15. الشعر/ديوان كشاجم.txt",
+       "bytes_txt": 105119
       }
      ]
     },
@@ -1284,14 +1284,14 @@
      "name": "إبراهيم اليازجي",
      "books": [
       {
-       "slug": "abrahym-alyazjy",
        "title": "ديوان إبراهيم اليازجي",
        "author": "إبراهيم اليازجي",
        "chapters": 20,
        "units": "قصيدة",
        "verses": 881,
-       "bytes": 128881,
-       "url": "books/abrahym-alyazjy.html"
+       "html": "books/abrahym-alyazjy.html",
+       "txt": "15. الشعر/ديوان إبراهيم اليازجي.txt",
+       "bytes_txt": 87244
       }
      ]
     },
@@ -1299,14 +1299,14 @@
      "name": "إبراهيم عبد القادر المازني",
      "books": [
       {
-       "slug": "abrahym-bd-alqadr-almazny",
        "title": "ديوان إبراهيم عبد القادر المازني",
        "author": "إبراهيم عبد القادر المازني",
        "chapters": 18,
        "units": "قصيدة",
        "verses": 982,
-       "bytes": 142526,
-       "url": "books/abrahym-bd-alqadr-almazny.html"
+       "html": "books/abrahym-bd-alqadr-almazny.html",
+       "txt": "15. الشعر/ديوان إبراهيم عبد القادر المازني.txt",
+       "bytes_txt": 97145
       }
      ]
     },
@@ -1314,14 +1314,14 @@
      "name": "لبيد  بن ربيعة العامري",
      "books": [
       {
-       "slug": "lbyd-bn-rbya-alamry",
        "title": "ديوان لبيد  بن ربيعة العامري",
        "author": "لبيد  بن ربيعة العامري",
        "chapters": 18,
        "units": "قصيدة",
        "verses": 805,
-       "bytes": 146339,
-       "url": "books/lbyd-bn-rbya-alamry.html"
+       "html": "books/lbyd-bn-rbya-alamry.html",
+       "txt": "15. الشعر/ديوان لبيد بن ربيعة العامري.txt",
+       "bytes_txt": 107695
       }
      ]
     },
@@ -1329,14 +1329,14 @@
      "name": "الشاب الظريف",
      "books": [
       {
-       "slug": "alshab-alzryf",
        "title": "ديوان الشاب الظريف",
        "author": "الشاب الظريف",
        "chapters": 18,
        "units": "قصيدة",
        "verses": 565,
-       "bytes": 106139,
-       "url": "books/alshab-alzryf.html"
+       "html": "books/alshab-alzryf.html",
+       "txt": "15. الشعر/ديوان الشاب الظريف.txt",
+       "bytes_txt": 77241
       }
      ]
     },
@@ -1344,14 +1344,14 @@
      "name": "ابن الفارض",
      "books": [
       {
-       "slug": "abn-alfard",
        "title": "ديوان ابن الفارض",
        "author": "ابن الفارض",
        "chapters": 17,
        "units": "قصيدة",
        "verses": 2400,
-       "bytes": 412597,
-       "url": "books/abn-alfard.html"
+       "html": "books/abn-alfard.html",
+       "txt": "15. الشعر/ديوان ابن الفارض.txt",
+       "bytes_txt": 310549
       }
      ]
     },
@@ -1359,14 +1359,14 @@
      "name": "علي بن الجهم",
      "books": [
       {
-       "slug": "ly-bn-aljhm",
        "title": "ديوان علي بن الجهم",
        "author": "علي بن الجهم",
        "chapters": 17,
        "units": "قصيدة",
        "verses": 1182,
-       "bytes": 207002,
-       "url": "books/ly-bn-aljhm.html"
+       "html": "books/ly-bn-aljhm.html",
+       "txt": "15. الشعر/ديوان علي بن الجهم.txt",
+       "bytes_txt": 153602
       }
      ]
     },
@@ -1374,14 +1374,14 @@
      "name": "النابغة الشيباني",
      "books": [
       {
-       "slug": "alnabgha-alshybany",
        "title": "ديوان النابغة الشيباني",
        "author": "النابغة الشيباني",
        "chapters": 17,
        "units": "قصيدة",
        "verses": 1373,
-       "bytes": 213859,
-       "url": "books/alnabgha-alshybany.html"
+       "html": "books/alnabgha-alshybany.html",
+       "txt": "15. الشعر/ديوان النابغة الشيباني.txt",
+       "bytes_txt": 152967
       }
      ]
     },
@@ -1389,14 +1389,14 @@
      "name": "بشرُ بنُ أَبي خازِم",
      "books": [
       {
-       "slug": "bshr-bn-a-by-khaz-m",
        "title": "ديوان بشرُ بنُ أَبي خازِم",
        "author": "بشرُ بنُ أَبي خازِم",
        "chapters": 17,
        "units": "قصيدة",
        "verses": 479,
-       "bytes": 90629,
-       "url": "books/bshr-bn-a-by-khaz-m.html"
+       "html": "books/bshr-bn-a-by-khaz-m.html",
+       "txt": "15. الشعر/ديوان بشرُ بنُ أَبي خازِم.txt",
+       "bytes_txt": 65588
       }
      ]
     },
@@ -1404,14 +1404,14 @@
      "name": "أسامة بن منقذ",
      "books": [
       {
-       "slug": "asama-bn-mnqdh",
        "title": "ديوان أسامة بن منقذ",
        "author": "أسامة بن منقذ",
        "chapters": 16,
        "units": "قصيدة",
        "verses": 1150,
-       "bytes": 188702,
-       "url": "books/asama-bn-mnqdh.html"
+       "html": "books/asama-bn-mnqdh.html",
+       "txt": "15. الشعر/ديوان أسامة بن منقذ.txt",
+       "bytes_txt": 136895
       }
      ]
     },
@@ -1419,14 +1419,14 @@
      "name": "ابن عنين",
      "books": [
       {
-       "slug": "abn-nyn",
        "title": "ديوان ابن عنين",
        "author": "ابن عنين",
        "chapters": 16,
        "units": "قصيدة",
        "verses": 707,
-       "bytes": 115125,
-       "url": "books/abn-nyn.html"
+       "html": "books/abn-nyn.html",
+       "txt": "15. الشعر/ديوان ابن عنين.txt",
+       "bytes_txt": 81110
       }
      ]
     },
@@ -1434,14 +1434,14 @@
      "name": "عائشة التيمورية",
      "books": [
       {
-       "slug": "asha-altymwrya",
        "title": "ديوان عائشة التيمورية",
        "author": "عائشة التيمورية",
        "chapters": 15,
        "units": "قصيدة",
        "verses": 507,
-       "bytes": 88635,
-       "url": "books/asha-altymwrya.html"
+       "html": "books/asha-altymwrya.html",
+       "txt": "15. الشعر/ديوان عائشة التيمورية.txt",
+       "bytes_txt": 62736
       }
      ]
     },
@@ -1449,14 +1449,14 @@
      "name": "الخُبز أَرزي",
      "books": [
       {
-       "slug": "alkh-bz-a-rzy",
        "title": "ديوان الخُبز أَرزي",
        "author": "الخُبز أَرزي",
        "chapters": 15,
        "units": "قصيدة",
        "verses": 557,
-       "bytes": 90100,
-       "url": "books/alkh-bz-a-rzy.html"
+       "html": "books/alkh-bz-a-rzy.html",
+       "txt": "15. الشعر/ديوان الخُبز أَرزي.txt",
+       "bytes_txt": 62341
       }
      ]
     },
@@ -1464,14 +1464,14 @@
      "name": "إبراهيم مرزوق",
      "books": [
       {
-       "slug": "abrahym-mrzwq",
        "title": "ديوان إبراهيم مرزوق",
        "author": "إبراهيم مرزوق",
        "chapters": 14,
        "units": "قصيدة",
        "verses": 575,
-       "bytes": 83341,
-       "url": "books/abrahym-mrzwq.html"
+       "html": "books/abrahym-mrzwq.html",
+       "txt": "15. الشعر/ديوان إبراهيم مرزوق.txt",
+       "bytes_txt": 55044
       }
      ]
     },
@@ -1479,14 +1479,14 @@
      "name": "ابن النبيه",
      "books": [
       {
-       "slug": "abn-alnbyh",
        "title": "ديوان ابن النبيه",
        "author": "ابن النبيه",
        "chapters": 14,
        "units": "قصيدة",
        "verses": 492,
-       "bytes": 74424,
-       "url": "books/abn-alnbyh.html"
+       "html": "books/abn-alnbyh.html",
+       "txt": "15. الشعر/ديوان ابن النبيه.txt",
+       "bytes_txt": 49474
       }
      ]
     },
@@ -1494,14 +1494,14 @@
      "name": "حافظ إبراهيم",
      "books": [
       {
-       "slug": "hafz-abrahym",
        "title": "ديوان حافظ إبراهيم",
        "author": "حافظ إبراهيم",
        "chapters": 13,
        "units": "قصيدة",
        "verses": 506,
-       "bytes": 90624,
-       "url": "books/hafz-abrahym.html"
+       "html": "books/hafz-abrahym.html",
+       "txt": "15. الشعر/ديوان حافظ إبراهيم.txt",
+       "bytes_txt": 65047
       }
      ]
     },
@@ -1509,14 +1509,14 @@
      "name": "الوأواء الدمشقي",
      "books": [
       {
-       "slug": "alwawa-aldmshqy",
        "title": "ديوان الوأواء الدمشقي",
        "author": "الوأواء الدمشقي",
        "chapters": 13,
        "units": "قصيدة",
        "verses": 407,
-       "bytes": 76064,
-       "url": "books/alwawa-aldmshqy.html"
+       "html": "books/alwawa-aldmshqy.html",
+       "txt": "15. الشعر/ديوان الوأواء الدمشقي.txt",
+       "bytes_txt": 54413
       }
      ]
     },
@@ -1524,14 +1524,14 @@
      "name": "بديع الزمان الهمذاني",
      "books": [
       {
-       "slug": "bdy-alzman-alhmdhany",
        "title": "ديوان بديع الزمان الهمذاني",
        "author": "بديع الزمان الهمذاني",
        "chapters": 13,
        "units": "قصيدة",
        "verses": 614,
-       "bytes": 89667,
-       "url": "books/bdy-alzman-alhmdhany.html"
+       "html": "books/bdy-alzman-alhmdhany.html",
+       "txt": "15. الشعر/ديوان بديع الزمان الهمذاني.txt",
+       "bytes_txt": 59930
       }
      ]
     },
@@ -1539,14 +1539,14 @@
      "name": "ابن دريد",
      "books": [
       {
-       "slug": "abn-dryd",
        "title": "ديوان ابن دريد",
        "author": "ابن دريد",
        "chapters": 12,
        "units": "قصيدة",
        "verses": 653,
-       "bytes": 116027,
-       "url": "books/abn-dryd.html"
+       "html": "books/abn-dryd.html",
+       "txt": "15. الشعر/ديوان ابن دريد.txt",
+       "bytes_txt": 84735
       }
      ]
     },
@@ -1554,14 +1554,14 @@
      "name": "حسان بن ثابت",
      "books": [
       {
-       "slug": "hsan-bn-thabt",
        "title": "ديوان حسان بن ثابت",
        "author": "حسان بن ثابت",
        "chapters": 12,
        "units": "قصيدة",
        "verses": 399,
-       "bytes": 71971,
-       "url": "books/hsan-bn-thabt.html"
+       "html": "books/hsan-bn-thabt.html",
+       "txt": "15. الشعر/ديوان حسان بن ثابت.txt",
+       "bytes_txt": 50959
       }
      ]
     },
@@ -1569,14 +1569,14 @@
      "name": "عروة بن أذينة",
      "books": [
       {
-       "slug": "rwa-bn-adhyna",
        "title": "ديوان عروة بن أذينة",
        "author": "عروة بن أذينة",
        "chapters": 11,
        "units": "قصيدة",
        "verses": 558,
-       "bytes": 94483,
-       "url": "books/rwa-bn-adhyna.html"
+       "html": "books/rwa-bn-adhyna.html",
+       "txt": "15. الشعر/ديوان عروة بن أذينة.txt",
+       "bytes_txt": 67281
       }
      ]
     },
@@ -1584,14 +1584,14 @@
      "name": "كعب بن زهير",
      "books": [
       {
-       "slug": "kb-bn-zhyr",
        "title": "ديوان كعب بن زهير",
        "author": "كعب بن زهير",
        "chapters": 11,
        "units": "قصيدة",
        "verses": 407,
-       "bytes": 74058,
-       "url": "books/kb-bn-zhyr.html"
+       "html": "books/kb-bn-zhyr.html",
+       "txt": "15. الشعر/ديوان كعب بن زهير.txt",
+       "bytes_txt": 52820
       }
      ]
     },
@@ -1599,14 +1599,14 @@
      "name": "إبراهيم المنذر",
      "books": [
       {
-       "slug": "abrahym-almndhr",
        "title": "ديوان إبراهيم المنذر",
        "author": "إبراهيم المنذر",
        "chapters": 11,
        "units": "قصيدة",
        "verses": 447,
-       "bytes": 68756,
-       "url": "books/abrahym-almndhr.html"
+       "html": "books/abrahym-almndhr.html",
+       "txt": "15. الشعر/ديوان إبراهيم المنذر.txt",
+       "bytes_txt": 46082
       }
      ]
     },
@@ -1614,14 +1614,14 @@
      "name": "الباخرزي",
      "books": [
       {
-       "slug": "albakhrzy",
        "title": "ديوان الباخرزي",
        "author": "الباخرزي",
        "chapters": 11,
        "units": "قصيدة",
        "verses": 519,
-       "bytes": 88554,
-       "url": "books/albakhrzy.html"
+       "html": "books/albakhrzy.html",
+       "txt": "15. الشعر/ديوان الباخرزي.txt",
+       "bytes_txt": 62927
       }
      ]
     },
@@ -1629,14 +1629,14 @@
      "name": "مصطفى لطفي المنفلوطي",
      "books": [
       {
-       "slug": "mstfa-ltfy-almnflwty",
        "title": "ديوان مصطفى لطفي المنفلوطي",
        "author": "مصطفى لطفي المنفلوطي",
        "chapters": 11,
        "units": "قصيدة",
        "verses": 427,
-       "bytes": 71740,
-       "url": "books/mstfa-ltfy-almnflwty.html"
+       "html": "books/mstfa-ltfy-almnflwty.html",
+       "txt": "15. الشعر/ديوان مصطفى لطفي المنفلوطي.txt",
+       "bytes_txt": 49775
       }
      ]
     },
@@ -1644,14 +1644,14 @@
      "name": "الحطيئة",
      "books": [
       {
-       "slug": "alhtya",
        "title": "ديوان الحطيئة",
        "author": "الحطيئة",
        "chapters": 11,
        "units": "قصيدة",
        "verses": 326,
-       "bytes": 59360,
-       "url": "books/alhtya.html"
+       "html": "books/alhtya.html",
+       "txt": "15. الشعر/ديوان الحطيئة.txt",
+       "bytes_txt": 41395
       }
      ]
     },
@@ -1659,14 +1659,14 @@
      "name": "أبو إسحاق الألبيري",
      "books": [
       {
-       "slug": "abw-ashaq-alalbyry",
        "title": "ديوان أبو إسحاق الألبيري",
        "author": "أبو إسحاق الألبيري",
        "chapters": 10,
        "units": "قصيدة",
        "verses": 500,
-       "bytes": 74190,
-       "url": "books/abw-ashaq-alalbyry.html"
+       "html": "books/abw-ashaq-alalbyry.html",
+       "txt": "15. الشعر/ديوان أبو إسحاق الألبيري.txt",
+       "bytes_txt": 49567
       }
      ]
     },
@@ -1674,14 +1674,14 @@
      "name": "الشماخ بن ضرار",
      "books": [
       {
-       "slug": "alshmakh-bn-drar",
        "title": "ديوان الشماخ بن ضرار",
        "author": "الشماخ بن ضرار",
        "chapters": 10,
        "units": "قصيدة",
        "verses": 423,
-       "bytes": 74703,
-       "url": "books/alshmakh-bn-drar.html"
+       "html": "books/alshmakh-bn-drar.html",
+       "txt": "15. الشعر/ديوان الشماخ بن ضرار.txt",
+       "bytes_txt": 53025
       }
      ]
     },
@@ -1689,14 +1689,14 @@
      "name": "زهير بن أبي سلمى",
      "books": [
       {
-       "slug": "zhyr-bn-aby-slma",
        "title": "ديوان زهير بن أبي سلمى",
        "author": "زهير بن أبي سلمى",
        "chapters": 9,
        "units": "قصيدة",
        "verses": 403,
-       "bytes": 78080,
-       "url": "books/zhyr-bn-aby-slma.html"
+       "html": "books/zhyr-bn-aby-slma.html",
+       "txt": "15. الشعر/ديوان زهير بن أبي سلمى.txt",
+       "bytes_txt": 57392
       }
      ]
     },
@@ -1704,14 +1704,14 @@
      "name": "عبد الله فكري",
      "books": [
       {
-       "slug": "bd-allh-fkry",
        "title": "ديوان عبد الله فكري",
        "author": "عبد الله فكري",
        "chapters": 9,
        "units": "قصيدة",
        "verses": 521,
-       "bytes": 78412,
-       "url": "books/bd-allh-fkry.html"
+       "html": "books/bd-allh-fkry.html",
+       "txt": "15. الشعر/ديوان عبد الله فكري.txt",
+       "bytes_txt": 53158
       }
      ]
     },
@@ -1719,14 +1719,14 @@
      "name": "نور الدين السالمي",
      "books": [
       {
-       "slug": "nwr-aldyn-alsalmy",
        "title": "ديوان نور الدين السالمي",
        "author": "نور الدين السالمي",
        "chapters": 9,
        "units": "قصيدة",
        "verses": 461,
-       "bytes": 62024,
-       "url": "books/nwr-aldyn-alsalmy.html"
+       "html": "books/nwr-aldyn-alsalmy.html",
+       "txt": "15. الشعر/ديوان نور الدين السالمي.txt",
+       "bytes_txt": 39160
       }
      ]
     },
@@ -1734,14 +1734,14 @@
      "name": "ابن الزقاق البلنسي",
      "books": [
       {
-       "slug": "abn-alzqaq-alblnsy",
        "title": "ديوان ابن الزقاق البلنسي",
        "author": "ابن الزقاق البلنسي",
        "chapters": 9,
        "units": "قصيدة",
        "verses": 502,
-       "bytes": 75938,
-       "url": "books/abn-alzqaq-alblnsy.html"
+       "html": "books/abn-alzqaq-alblnsy.html",
+       "txt": "15. الشعر/ديوان ابن الزقاق البلنسي.txt",
+       "bytes_txt": 51417
       }
      ]
     },
@@ -1749,14 +1749,14 @@
      "name": "أبو الفضل بن الأحنف",
      "books": [
       {
-       "slug": "abw-alfdl-bn-alahnf",
        "title": "ديوان أبو الفضل بن الأحنف",
        "author": "أبو الفضل بن الأحنف",
        "chapters": 9,
        "units": "قصيدة",
        "verses": 261,
-       "bytes": 48831,
-       "url": "books/abw-alfdl-bn-alahnf.html"
+       "html": "books/abw-alfdl-bn-alahnf.html",
+       "txt": "15. الشعر/ديوان أبو الفضل بن الأحنف.txt",
+       "bytes_txt": 33781
       }
      ]
     },
@@ -1764,14 +1764,14 @@
      "name": "الرصافي البلنسي",
      "books": [
       {
-       "slug": "alrsafy-alblnsy",
        "title": "ديوان الرصافي البلنسي",
        "author": "الرصافي البلنسي",
        "chapters": 8,
        "units": "قصيدة",
        "verses": 289,
-       "bytes": 51355,
-       "url": "books/alrsafy-alblnsy.html"
+       "html": "books/alrsafy-alblnsy.html",
+       "txt": "15. الشعر/ديوان الرصافي البلنسي.txt",
+       "bytes_txt": 35435
       }
      ]
     },
@@ -1779,14 +1779,14 @@
      "name": "محمد أبو العلا",
      "books": [
       {
-       "slug": "mhmd-abw-alla",
        "title": "ديوان محمد أبو العلا",
        "author": "محمد أبو العلا",
        "chapters": 8,
        "units": "قصيدة",
        "verses": 287,
-       "bytes": 45553,
-       "url": "books/mhmd-abw-alla.html"
+       "html": "books/mhmd-abw-alla.html",
+       "txt": "15. الشعر/ديوان محمد أبو العلا.txt",
+       "bytes_txt": 29792
       }
      ]
     },
@@ -1794,14 +1794,14 @@
      "name": "مصطفى وهبي التل (عرار)",
      "books": [
       {
-       "slug": "mstfa-whby-altl-rar",
        "title": "ديوان مصطفى وهبي التل (عرار)",
        "author": "مصطفى وهبي التل (عرار)",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 398,
-       "bytes": 57732,
-       "url": "books/mstfa-whby-altl-rar.html"
+       "html": "books/mstfa-whby-altl-rar.html",
+       "txt": "15. الشعر/ديوان مصطفى وهبي التل (عرار).txt",
+       "bytes_txt": 37816
       }
      ]
     },
@@ -1809,14 +1809,14 @@
      "name": "امرؤ القيس",
      "books": [
       {
-       "slug": "amr-alqys",
        "title": "ديوان امرؤ القيس",
        "author": "امرؤ القيس",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 380,
-       "bytes": 71486,
-       "url": "books/amr-alqys.html"
+       "html": "books/amr-alqys.html",
+       "txt": "15. الشعر/ديوان امرؤ القيس.txt",
+       "bytes_txt": 52183
       }
      ]
     },
@@ -1824,14 +1824,14 @@
      "name": "إبراهيم العاملي",
      "books": [
       {
-       "slug": "abrahym-alamly",
        "title": "ديوان إبراهيم العاملي",
        "author": "إبراهيم العاملي",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 397,
-       "bytes": 60565,
-       "url": "books/abrahym-alamly.html"
+       "html": "books/abrahym-alamly.html",
+       "txt": "15. الشعر/ديوان إبراهيم العاملي.txt",
+       "bytes_txt": 40587
       }
      ]
     },
@@ -1839,14 +1839,14 @@
      "name": "عبد القادر الجيلاني",
      "books": [
       {
-       "slug": "bd-alqadr-aljylany",
        "title": "ديوان عبد القادر الجيلاني",
        "author": "عبد القادر الجيلاني",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 236,
-       "bytes": 53417,
-       "url": "books/bd-alqadr-aljylany.html"
+       "html": "books/bd-alqadr-aljylany.html",
+       "txt": "15. الشعر/ديوان عبد القادر الجيلاني.txt",
+       "bytes_txt": 39634
       }
      ]
     },
@@ -1854,14 +1854,14 @@
      "name": "السيد الحميري",
      "books": [
       {
-       "slug": "alsyd-alhmyry",
        "title": "ديوان السيد الحميري",
        "author": "السيد الحميري",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 443,
-       "bytes": 63866,
-       "url": "books/alsyd-alhmyry.html"
+       "html": "books/alsyd-alhmyry.html",
+       "txt": "15. الشعر/ديوان السيد الحميري.txt",
+       "bytes_txt": 42109
       }
      ]
     },
@@ -1869,14 +1869,14 @@
      "name": "عنترة  بن شداد",
      "books": [
       {
-       "slug": "ntra-bn-shdad",
        "title": "ديوان عنترة  بن شداد",
        "author": "عنترة  بن شداد",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 263,
-       "bytes": 47540,
-       "url": "books/ntra-bn-shdad.html"
+       "html": "books/ntra-bn-shdad.html",
+       "txt": "15. الشعر/ديوان عنترة بن شداد.txt",
+       "bytes_txt": 32830
       }
      ]
     },
@@ -1884,14 +1884,14 @@
      "name": "أوس بن حجر",
      "books": [
       {
-       "slug": "aws-bn-hjr",
        "title": "ديوان أوس بن حجر",
        "author": "أوس بن حجر",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 280,
-       "bytes": 52995,
-       "url": "books/aws-bn-hjr.html"
+       "html": "books/aws-bn-hjr.html",
+       "txt": "15. الشعر/ديوان أوس بن حجر.txt",
+       "bytes_txt": 37674
       }
      ]
     },
@@ -1899,14 +1899,14 @@
      "name": "أبو العتاهية",
      "books": [
       {
-       "slug": "abw-altahya",
        "title": "ديوان أبو العتاهية",
        "author": "أبو العتاهية",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 189,
-       "bytes": 38515,
-       "url": "books/abw-altahya.html"
+       "html": "books/abw-altahya.html",
+       "txt": "15. الشعر/ديوان أبو العتاهية.txt",
+       "bytes_txt": 26753
       }
      ]
     },
@@ -1914,14 +1914,14 @@
      "name": "جميل بثينة",
      "books": [
       {
-       "slug": "jmyl-bthyna",
        "title": "ديوان جميل بثينة",
        "author": "جميل بثينة",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 200,
-       "bytes": 37039,
-       "url": "books/jmyl-bthyna.html"
+       "html": "books/jmyl-bthyna.html",
+       "txt": "15. الشعر/ديوان جميل بثينة.txt",
+       "bytes_txt": 24927
       }
      ]
     },
@@ -1929,14 +1929,14 @@
      "name": "وردة اليازجي",
      "books": [
       {
-       "slug": "wrda-alyazjy",
        "title": "ديوان وردة اليازجي",
        "author": "وردة اليازجي",
        "chapters": 7,
        "units": "قصيدة",
        "verses": 195,
-       "bytes": 35461,
-       "url": "books/wrda-alyazjy.html"
+       "html": "books/wrda-alyazjy.html",
+       "txt": "15. الشعر/ديوان وردة اليازجي.txt",
+       "bytes_txt": 23522
       }
      ]
     },
@@ -1944,14 +1944,14 @@
      "name": "ابراهيم الأسود",
      "books": [
       {
-       "slug": "abrahym-alaswd",
        "title": "ديوان ابراهيم الأسود",
        "author": "ابراهيم الأسود",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 394,
-       "bytes": 59852,
-       "url": "books/abrahym-alaswd.html"
+       "html": "books/abrahym-alaswd.html",
+       "txt": "15. الشعر/ديوان ابراهيم الأسود.txt",
+       "bytes_txt": 40168
       }
      ]
     },
@@ -1959,14 +1959,14 @@
      "name": "الحداد القيسي",
      "books": [
       {
-       "slug": "alhdad-alqysy",
        "title": "ديوان الحداد القيسي",
        "author": "الحداد القيسي",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 361,
-       "bytes": 62681,
-       "url": "books/alhdad-alqysy.html"
+       "html": "books/alhdad-alqysy.html",
+       "txt": "15. الشعر/ديوان الحداد القيسي.txt",
+       "bytes_txt": 44253
       }
      ]
     },
@@ -1974,14 +1974,14 @@
      "name": "هدبة بن الخشرم",
      "books": [
       {
-       "slug": "hdba-bn-alkhshrm",
        "title": "ديوان هدبة بن الخشرم",
        "author": "هدبة بن الخشرم",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 253,
-       "bytes": 50606,
-       "url": "books/hdba-bn-alkhshrm.html"
+       "html": "books/hdba-bn-alkhshrm.html",
+       "txt": "15. الشعر/ديوان هدبة بن الخشرم.txt",
+       "bytes_txt": 36565
       }
      ]
     },
@@ -1989,14 +1989,14 @@
      "name": "خلف الأحمر",
      "books": [
       {
-       "slug": "khlf-alahmr",
        "title": "ديوان خلف الأحمر",
        "author": "خلف الأحمر",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 270,
-       "bytes": 48252,
-       "url": "books/khlf-alahmr.html"
+       "html": "books/khlf-alahmr.html",
+       "txt": "15. الشعر/ديوان خلف الأحمر.txt",
+       "bytes_txt": 33505
       }
      ]
     },
@@ -2004,14 +2004,14 @@
      "name": "إبراهيم أطيمش",
      "books": [
       {
-       "slug": "abrahym-atymsh",
        "title": "ديوان إبراهيم أطيمش",
        "author": "إبراهيم أطيمش",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 294,
-       "bytes": 44335,
-       "url": "books/abrahym-atymsh.html"
+       "html": "books/abrahym-atymsh.html",
+       "txt": "15. الشعر/ديوان إبراهيم أطيمش.txt",
+       "bytes_txt": 28691
       }
      ]
     },
@@ -2019,14 +2019,14 @@
      "name": "أبزون العماني",
      "books": [
       {
-       "slug": "abzwn-almany",
        "title": "ديوان أبزون العماني",
        "author": "أبزون العماني",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 272,
-       "bytes": 45101,
-       "url": "books/abzwn-almany.html"
+       "html": "books/abzwn-almany.html",
+       "txt": "15. الشعر/ديوان أبزون العماني.txt",
+       "bytes_txt": 30287
       }
      ]
     },
@@ -2034,14 +2034,14 @@
      "name": "إبراهيم الأسطى",
      "books": [
       {
-       "slug": "abrahym-alasta",
        "title": "ديوان إبراهيم الأسطى",
        "author": "إبراهيم الأسطى",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 276,
-       "bytes": 38913,
-       "url": "books/abrahym-alasta.html"
+       "html": "books/abrahym-alasta.html",
+       "txt": "15. الشعر/ديوان إبراهيم الأسطى.txt",
+       "bytes_txt": 24007
       }
      ]
     },
@@ -2049,14 +2049,14 @@
      "name": "حاتم الطائي",
      "books": [
       {
-       "slug": "hatm-altay",
        "title": "ديوان حاتم الطائي",
        "author": "حاتم الطائي",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 180,
-       "bytes": 34346,
-       "url": "books/hatm-altay.html"
+       "html": "books/hatm-altay.html",
+       "txt": "15. الشعر/ديوان حاتم الطائي.txt",
+       "bytes_txt": 23285
       }
      ]
     },
@@ -2064,14 +2064,14 @@
      "name": "عفيف الدين التلمساني",
      "books": [
       {
-       "slug": "fyf-aldyn-altlmsany",
        "title": "ديوان عفيف الدين التلمساني",
        "author": "عفيف الدين التلمساني",
        "chapters": 6,
        "units": "قصيدة",
        "verses": 117,
-       "bytes": 28651,
-       "url": "books/fyf-aldyn-altlmsany.html"
+       "html": "books/fyf-aldyn-altlmsany.html",
+       "txt": "15. الشعر/ديوان عفيف الدين التلمساني.txt",
+       "bytes_txt": 19829
       }
      ]
     },
@@ -2079,14 +2079,14 @@
      "name": "وليم شكسبير",
      "books": [
       {
-       "slug": "wlym-shksbyr",
        "title": "ديوان وليم شكسبير",
        "author": "وليم شكسبير",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 348,
-       "bytes": 170486,
-       "url": "books/wlym-shksbyr.html"
+       "html": "books/wlym-shksbyr.html",
+       "txt": "15. الشعر/ديوان وليم شكسبير.txt",
+       "bytes_txt": 152947
       }
      ]
     },
@@ -2094,14 +2094,14 @@
      "name": "طفيل الغنوي",
      "books": [
       {
-       "slug": "tfyl-alghnwy",
        "title": "ديوان طفيل الغنوي",
        "author": "طفيل الغنوي",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 237,
-       "bytes": 46061,
-       "url": "books/tfyl-alghnwy.html"
+       "html": "books/tfyl-alghnwy.html",
+       "txt": "15. الشعر/ديوان طفيل الغنوي.txt",
+       "bytes_txt": 32810
       }
      ]
     },
@@ -2109,14 +2109,14 @@
      "name": "ابن خفاجة",
      "books": [
       {
-       "slug": "abn-khfaja",
        "title": "ديوان ابن خفاجة",
        "author": "ابن خفاجة",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 262,
-       "bytes": 47503,
-       "url": "books/abn-khfaja.html"
+       "html": "books/abn-khfaja.html",
+       "txt": "15. الشعر/ديوان ابن خفاجة.txt",
+       "bytes_txt": 33277
       }
      ]
     },
@@ -2124,14 +2124,14 @@
      "name": "الأحوص",
      "books": [
       {
-       "slug": "alahws",
        "title": "ديوان الأحوص",
        "author": "الأحوص",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 168,
-       "bytes": 35685,
-       "url": "books/alahws.html"
+       "html": "books/alahws.html",
+       "txt": "15. الشعر/ديوان الأحوص.txt",
+       "bytes_txt": 25158
       }
      ]
     },
@@ -2139,14 +2139,14 @@
      "name": "أبو الشيص محمد",
      "books": [
       {
-       "slug": "abw-alshys-mhmd",
        "title": "ديوان أبو الشيص محمد",
        "author": "أبو الشيص محمد",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 211,
-       "bytes": 36725,
-       "url": "books/abw-alshys-mhmd.html"
+       "html": "books/abw-alshys-mhmd.html",
+       "txt": "15. الشعر/ديوان أبو الشيص محمد.txt",
+       "bytes_txt": 24513
       }
      ]
     },
@@ -2154,14 +2154,14 @@
      "name": "سيد قطب",
      "books": [
       {
-       "slug": "syd-qtb",
        "title": "ديوان سيد قطب",
        "author": "سيد قطب",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 200,
-       "bytes": 32337,
-       "url": "books/syd-qtb.html"
+       "html": "books/syd-qtb.html",
+       "txt": "15. الشعر/ديوان سيد قطب.txt",
+       "bytes_txt": 20692
       }
      ]
     },
@@ -2169,14 +2169,14 @@
      "name": "مروان ابن أبي حفصة",
      "books": [
       {
-       "slug": "mrwan-abn-aby-hfsa",
        "title": "ديوان مروان ابن أبي حفصة",
        "author": "مروان ابن أبي حفصة",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 284,
-       "bytes": 51081,
-       "url": "books/mrwan-abn-aby-hfsa.html"
+       "html": "books/mrwan-abn-aby-hfsa.html",
+       "txt": "15. الشعر/ديوان مروان ابن أبي حفصة.txt",
+       "bytes_txt": 35881
       }
      ]
     },
@@ -2184,14 +2184,14 @@
      "name": "ابن شهيد",
      "books": [
       {
-       "slug": "abn-shhyd",
        "title": "ديوان ابن شهيد",
        "author": "ابن شهيد",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 213,
-       "bytes": 31710,
-       "url": "books/abn-shhyd.html"
+       "html": "books/abn-shhyd.html",
+       "txt": "15. الشعر/ديوان ابن شهيد.txt",
+       "bytes_txt": 19537
       }
      ]
     },
@@ -2199,14 +2199,14 @@
      "name": "المهلهل بن ربيعة - الزير",
      "books": [
       {
-       "slug": "almhlhl-bn-rbya-alzyr",
        "title": "ديوان المهلهل بن ربيعة - الزير",
        "author": "المهلهل بن ربيعة - الزير",
        "chapters": 5,
        "units": "قصيدة",
        "verses": 176,
-       "bytes": 34042,
-       "url": "books/almhlhl-bn-rbya-alzyr.html"
+       "html": "books/almhlhl-bn-rbya-alzyr.html",
+       "txt": "15. الشعر/ديوان المهلهل بن ربيعة - الزير.txt",
+       "bytes_txt": 23123
       }
      ]
     }
@@ -2219,31 +2219,31 @@
      "name": "قصص",
      "books": [
       {
-       "slug": "p-qss-atfal-mtnwa",
        "title": "قصص أطفال متنوعة",
        "author": "",
        "chapters": 6,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qss-atfal-mtnwa.html"
+       "html": "books/p-qss-atfal-mtnwa.html",
+       "txt": "14. متنوع/قصص أطفال متنوعة.txt",
+       "bytes_txt": 124529
       },
       {
-       "slug": "p-qss-adbya-qsyra",
        "title": "قصص أدبية قصيرة",
        "author": "",
        "chapters": 5,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qss-adbya-qsyra.html"
+       "html": "books/p-qss-adbya-qsyra.html",
+       "txt": "14. متنوع/قصص أدبية قصيرة.txt",
+       "bytes_txt": 70118
       },
       {
-       "slug": "p-alzyr-salm",
        "title": "الزير سالم",
        "author": "",
        "chapters": 1,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-alzyr-salm.html"
+       "html": "books/p-alzyr-salm.html",
+       "txt": "14. متنوع/الزير سالم.txt",
+       "bytes_txt": 286377
       }
      ]
     }
@@ -2256,13 +2256,13 @@
      "name": "الدساتير الوطنية",
      "books": [
       {
-       "slug": "p-aldsatyr-alwtnya",
        "title": "الدساتير الوطنية",
        "author": "",
        "chapters": 75,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-aldsatyr-alwtnya.html"
+       "html": "books/p-aldsatyr-alwtnya.html",
+       "txt": "11. القانون/الدساتير الوطنية.txt",
+       "bytes_txt": 4038519
       }
      ]
     },
@@ -2270,103 +2270,292 @@
      "name": "القانون العام",
      "books": [
       {
-       "slug": "p-nsws-qanwn-mjls-aldwla-msr",
        "title": "نصوص قانون مجلس الدولة (مصر)",
        "author": "",
        "chapters": 29,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-nsws-qanwn-mjls-aldwla-msr.html"
+       "html": "books/p-nsws-qanwn-mjls-aldwla-msr.html",
+       "txt": "11. القانون/نصوص قانون مجلس الدولة (مصر).txt",
+       "bytes_txt": 132407
       },
       {
-       "slug": "p-dstwr-alymn",
        "title": "دستور اليمن",
        "author": "",
        "chapters": 4,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-dstwr-alymn.html"
+       "html": "books/p-dstwr-alymn.html",
+       "txt": "11. القانون/دستور اليمن.txt",
+       "bytes_txt": 72306
       },
       {
-       "slug": "p-qanwn-ajraat-atham-wmhakma-shaghly-wzaf-alslta-altnfydhya-allya-alymn",
        "title": "قانون اجراءات اتهام ومحاكمة شاغلي وظائف السلطة التنفيذية العليا (اليمن)",
        "author": "",
        "chapters": 4,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qanwn-ajraat-atham-wmhakma-shaghly-wzaf-alslta-altnfydhya-allya-alymn.html"
+       "html": "books/p-qanwn-ajraat-atham-wmhakma-shaghly-wzaf-alslta-altnfydhya-allya-alymn.html",
+       "txt": "11. القانون/قانون اجراءات اتهام ومحاكمة شاغلي وظائف السلطة التنفيذية العليا (اليمن).txt",
+       "bytes_txt": 15715
       },
       {
-       "slug": "p-qanwn-alajraat-aljzaya-alskrya-alymn",
        "title": "قانون الإجراءات الجزائية العسكرية (اليمن)",
        "author": "",
        "chapters": 8,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qanwn-alajraat-aljzaya-alskrya-alymn.html"
+       "html": "books/p-qanwn-alajraat-aljzaya-alskrya-alymn.html",
+       "txt": "11. القانون/قانون الإجراءات الجزائية العسكرية (اليمن).txt",
+       "bytes_txt": 45983
       },
       {
-       "slug": "p-qanwn-hqwq-altfl-alymn",
        "title": "قانون حقوق الطفل (اليمن)",
        "author": "",
        "chapters": 12,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qanwn-hqwq-altfl-alymn.html"
+       "html": "books/p-qanwn-hqwq-altfl-alymn.html",
+       "txt": "11. القانون/قانون حقوق الطفل (اليمن).txt",
+       "bytes_txt": 72272
       },
       {
-       "slug": "p-qanwn-rqm-15-lsna-2012-alymn-bshan-hq-almlf-walhqwq-almjawra",
        "title": "قانون رقم 15 لسنة 2012 (اليمن) بشأن حق المؤلف والحقوق المجاورة",
        "author": "",
        "chapters": 12,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qanwn-rqm-15-lsna-2012-alymn-bshan-hq-almlf-walhqwq-almjawra.html"
+       "html": "books/p-qanwn-rqm-15-lsna-2012-alymn-bshan-hq-almlf-walhqwq-almjawra.html",
+       "txt": "11. القانون/قانون رقم 15 لسنة 2012 (اليمن) بشأن حق المؤلف والحقوق المجاورة.txt",
+       "bytes_txt": 60005
       },
       {
-       "slug": "p-amr-mlky-a",
        "title": "أمر ملكي أ",
        "author": "",
        "chapters": 33,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-amr-mlky-a.html"
+       "html": "books/p-amr-mlky-a.html",
+       "txt": "11. القانون/أمر ملكي أ.txt",
+       "bytes_txt": 62974
       },
       {
-       "slug": "p-qanwn-rqm-25-lsna-1990-alymn-bshan-alshafa-walmtbwat",
        "title": "قانون رقم 25 لسنة 1990 (اليمن) بشأن الصحافة والمطبوعات",
        "author": "",
        "chapters": 6,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qanwn-rqm-25-lsna-1990-alymn-bshan-alshafa-walmtbwat.html"
+       "html": "books/p-qanwn-rqm-25-lsna-1990-alymn-bshan-alshafa-walmtbwat.html",
+       "txt": "11. القانون/قانون رقم 25 لسنة 1990 (اليمن) بشأن الصحافة والمطبوعات.txt",
+       "bytes_txt": 55476
       },
       {
-       "slug": "p-qanwn-rqm-19-lsna-1994-alymn-bshan-alhq-alfkry",
        "title": "قانون رقم 19 لسنة 1994 (اليمن) بشأن الحق الفكري",
        "author": "",
        "chapters": 3,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-qanwn-rqm-19-lsna-1994-alymn-bshan-alhq-alfkry.html"
+       "html": "books/p-qanwn-rqm-19-lsna-1994-alymn-bshan-alhq-alfkry.html",
+       "txt": "11. القانون/قانون رقم 19 لسنة 1994 (اليمن) بشأن الحق الفكري.txt",
+       "bytes_txt": 41734
       },
       {
-       "slug": "p-atfaqya-jnyf-bshan-mamla-asra-alhrb",
        "title": "اتفاقية جنيف بشأن معاملة أسرى الحرب",
        "author": "",
        "chapters": 6,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-atfaqya-jnyf-bshan-mamla-asra-alhrb.html"
+       "html": "books/p-atfaqya-jnyf-bshan-mamla-asra-alhrb.html",
+       "txt": "11. القانون/اتفاقية جنيف بشأن معاملة أسرى الحرب.txt",
+       "bytes_txt": 192510
       },
       {
-       "slug": "p-alqanwn-alam-mkhtarat",
-       "title": "القانون العام — مختارات",
+       "title": "الاتفاقيات والإعلانات الدولية",
        "author": "",
-       "chapters": 318,
+       "chapters": 159,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-alqanwn-alam-mkhtarat.html"
+       "html": "books/p-alatfaqyat-walalanat-aldwlya.html",
+       "txt": "11. القانون/الاتفاقيات والإعلانات الدولية.txt",
+       "bytes_txt": 3433027
+      },
+      {
+       "title": "دراسات ووثائق قانونية",
+       "author": "",
+       "chapters": 30,
+       "units": "باب",
+       "html": "books/p-drasat-wwthaq-qanwnya.html",
+       "txt": "11. القانون/دراسات ووثائق قانونية.txt",
+       "bytes_txt": 1238883
+      },
+      {
+       "title": "تشريعات وقرارات — الأردن",
+       "author": "",
+       "chapters": 4,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-alardn.html",
+       "txt": "11. القانون/تشريعات وقرارات — الأردن.txt",
+       "bytes_txt": 153373
+      },
+      {
+       "title": "تشريعات وقرارات — مصر",
+       "author": "",
+       "chapters": 15,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-msr.html",
+       "txt": "11. القانون/تشريعات وقرارات — مصر.txt",
+       "bytes_txt": 1671805
+      },
+      {
+       "title": "تشريعات وقرارات (عامة)",
+       "author": "",
+       "chapters": 40,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-ama.html",
+       "txt": "11. القانون/تشريعات وقرارات (عامة).txt",
+       "bytes_txt": 4737617
+      },
+      {
+       "title": "تشريعات وقرارات — العراق",
+       "author": "",
+       "chapters": 3,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-alraq.html",
+       "txt": "11. القانون/تشريعات وقرارات — العراق.txt",
+       "bytes_txt": 412387
+      },
+      {
+       "title": "تشريعات وقرارات — الجزائر",
+       "author": "",
+       "chapters": 1,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-aljzar.html",
+       "txt": "11. القانون/تشريعات وقرارات — الجزائر.txt",
+       "bytes_txt": 6468
+      },
+      {
+       "title": "تشريعات وقرارات — السعودية",
+       "author": "",
+       "chapters": 8,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-alswdya.html",
+       "txt": "11. القانون/تشريعات وقرارات — السعودية.txt",
+       "bytes_txt": 227863
+      },
+      {
+       "title": "تشريعات وقرارات — سوريا",
+       "author": "",
+       "chapters": 13,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-swrya.html",
+       "txt": "11. القانون/تشريعات وقرارات — سوريا.txt",
+       "bytes_txt": 231168
+      },
+      {
+       "title": "تشريعات وقرارات — قطر",
+       "author": "",
+       "chapters": 3,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-qtr.html",
+       "txt": "11. القانون/تشريعات وقرارات — قطر.txt",
+       "bytes_txt": 103317
+      },
+      {
+       "title": "تشريعات وقرارات — الكويت",
+       "author": "",
+       "chapters": 1,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-alkwyt.html",
+       "txt": "11. القانون/تشريعات وقرارات — الكويت.txt",
+       "bytes_txt": 36499
+      },
+      {
+       "title": "تشريعات وقرارات — لبنان",
+       "author": "",
+       "chapters": 2,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-lbnan.html",
+       "txt": "11. القانون/تشريعات وقرارات — لبنان.txt",
+       "bytes_txt": 106131
+      },
+      {
+       "title": "الدساتير والإعلانات الدستورية",
+       "author": "",
+       "chapters": 7,
+       "units": "باب",
+       "html": "books/p-aldsatyr-walalanat-aldstwrya.html",
+       "txt": "11. القانون/الدساتير والإعلانات الدستورية.txt",
+       "bytes_txt": 56336
+      },
+      {
+       "title": "تشريعات وقرارات — المغرب",
+       "author": "",
+       "chapters": 3,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-almghrb.html",
+       "txt": "11. القانون/تشريعات وقرارات — المغرب.txt",
+       "bytes_txt": 124794
+      },
+      {
+       "title": "تشريعات وقرارات — اليمن",
+       "author": "",
+       "chapters": 7,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-alymn.html",
+       "txt": "11. القانون/تشريعات وقرارات — اليمن.txt",
+       "bytes_txt": 18254
+      },
+      {
+       "title": "تشريعات وقرارات — تونس",
+       "author": "",
+       "chapters": 5,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-twns.html",
+       "txt": "11. القانون/تشريعات وقرارات — تونس.txt",
+       "bytes_txt": 111044
+      },
+      {
+       "title": "تشريعات وقرارات — الإمارات",
+       "author": "",
+       "chapters": 1,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-alamarat.html",
+       "txt": "11. القانون/تشريعات وقرارات — الإمارات.txt",
+       "bytes_txt": 51616
+      },
+      {
+       "title": "تشريعات وقرارات — البحرين",
+       "author": "",
+       "chapters": 1,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-albhryn.html",
+       "txt": "11. القانون/تشريعات وقرارات — البحرين.txt",
+       "bytes_txt": 109635
+      },
+      {
+       "title": "تشريعات وقرارات — السودان",
+       "author": "",
+       "chapters": 3,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-alswdan.html",
+       "txt": "11. القانون/تشريعات وقرارات — السودان.txt",
+       "bytes_txt": 83610
+      },
+      {
+       "title": "تشريعات وقرارات — عُمان",
+       "author": "",
+       "chapters": 2,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-man.html",
+       "txt": "11. القانون/تشريعات وقرارات — عُمان.txt",
+       "bytes_txt": 90386
+      },
+      {
+       "title": "تشريعات وقرارات — ليبيا",
+       "author": "",
+       "chapters": 3,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-lybya.html",
+       "txt": "11. القانون/تشريعات وقرارات — ليبيا.txt",
+       "bytes_txt": 60482
+      },
+      {
+       "title": "تشريعات وقرارات — فلسطين",
+       "author": "",
+       "chapters": 5,
+       "units": "باب",
+       "html": "books/p-tshryat-wqrarat-flstyn.html",
+       "txt": "11. القانون/تشريعات وقرارات — فلسطين.txt",
+       "bytes_txt": 78955
       }
      ]
     }
@@ -2379,13 +2568,13 @@
      "name": "الإحصاء والاحتمالات",
      "books": [
       {
-       "slug": "p-ahsa",
        "title": "إحصاء",
        "author": "",
        "chapters": 6,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-ahsa.html"
+       "html": "books/p-ahsa.html",
+       "txt": "12. الرياضيات/إحصاء.txt",
+       "bytes_txt": 51625
       }
      ]
     },
@@ -2393,13 +2582,13 @@
      "name": "التحليل الرياضي والتكامل",
      "books": [
       {
-       "slug": "p-thlyl-ryady",
        "title": "تحليل رياضي",
        "author": "",
        "chapters": 9,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-thlyl-ryady.html"
+       "html": "books/p-thlyl-ryady.html",
+       "txt": "12. الرياضيات/تحليل رياضي.txt",
+       "bytes_txt": 32231
       }
      ]
     },
@@ -2407,22 +2596,22 @@
      "name": "الجبر الرياضي",
      "books": [
       {
-       "slug": "p-jbr",
        "title": "جبر",
        "author": "",
        "chapters": 4,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-jbr.html"
+       "html": "books/p-jbr.html",
+       "txt": "12. الرياضيات/جبر.txt",
+       "bytes_txt": 8983
       },
       {
-       "slug": "p-aljbr-alryady-mkhtarat",
        "title": "الجبر الرياضي — مختارات",
        "author": "",
        "chapters": 12,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-aljbr-alryady-mkhtarat.html"
+       "html": "books/p-aljbr-alryady-mkhtarat.html",
+       "txt": "12. الرياضيات/الجبر الرياضي — مختارات.txt",
+       "bytes_txt": 300915
       }
      ]
     },
@@ -2430,13 +2619,13 @@
      "name": "كتب الرياضيات العامة",
      "books": [
       {
-       "slug": "p-ktb-alryadyat-alama",
        "title": "كتب الرياضيات العامة",
        "author": "",
        "chapters": 5,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-ktb-alryadyat-alama.html"
+       "html": "books/p-ktb-alryadyat-alama.html",
+       "txt": "12. الرياضيات/كتب الرياضيات العامة.txt",
+       "bytes_txt": 16963
       }
      ]
     }
@@ -2449,49 +2638,49 @@
      "name": "علم الحاسوب والبرمجيات",
      "books": [
       {
-       "slug": "p-albrmja",
        "title": "البرمجة",
        "author": "",
        "chapters": 2,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-albrmja.html"
+       "html": "books/p-albrmja.html",
+       "txt": "13. الهندسة وتكنولوجيا المعلومات/البرمجة.txt",
+       "bytes_txt": 11754
       },
       {
-       "slug": "p-brmja-sy",
        "title": "برمجة سي ++",
        "author": "",
        "chapters": 12,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-brmja-sy.html"
+       "html": "books/p-brmja-sy.html",
+       "txt": "13. الهندسة وتكنولوجيا المعلومات/برمجة سي ++.txt",
+       "bytes_txt": 38979
       },
       {
-       "slug": "p-tsmym-alab-alfydyw",
        "title": "تصميم ألعاب الفيديو",
        "author": "",
        "chapters": 3,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-tsmym-alab-alfydyw.html"
+       "html": "books/p-tsmym-alab-alfydyw.html",
+       "txt": "13. الهندسة وتكنولوجيا المعلومات/تصميم ألعاب الفيديو.txt",
+       "bytes_txt": 11311
       },
       {
-       "slug": "p-brmja-jambas",
        "title": "برمجة جامباس",
        "author": "",
        "chapters": 6,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-brmja-jambas.html"
+       "html": "books/p-brmja-jambas.html",
+       "txt": "13. الهندسة وتكنولوجيا المعلومات/برمجة جامباس.txt",
+       "bytes_txt": 29316
       },
       {
-       "slug": "p-lm-alhaswb-walbrmjyat-mkhtarat",
        "title": "علم الحاسوب والبرمجيات — مختارات",
        "author": "",
        "chapters": 6,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-lm-alhaswb-walbrmjyat-mkhtarat.html"
+       "html": "books/p-lm-alhaswb-walbrmjyat-mkhtarat.html",
+       "txt": "13. الهندسة وتكنولوجيا المعلومات/علم الحاسوب والبرمجيات — مختارات.txt",
+       "bytes_txt": 33462
       }
      ]
     },
@@ -2499,22 +2688,22 @@
      "name": "المعلوماتية والحوسبة",
      "books": [
       {
-       "slug": "p-nzam-malja-albyanat",
        "title": "نظام معالجة البيانات",
        "author": "",
        "chapters": 6,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-nzam-malja-albyanat.html"
+       "html": "books/p-nzam-malja-albyanat.html",
+       "txt": "13. الهندسة وتكنولوجيا المعلومات/نظام معالجة البيانات.txt",
+       "bytes_txt": 51146
       },
       {
-       "slug": "p-almlwmatya-walhwsba-mkhtarat",
        "title": "المعلوماتية والحوسبة — مختارات",
        "author": "",
        "chapters": 25,
        "units": "باب",
-       "bytes": 0,
-       "url": "books/p-almlwmatya-walhwsba-mkhtarat.html"
+       "html": "books/p-almlwmatya-walhwsba-mkhtarat.html",
+       "txt": "13. الهندسة وتكنولوجيا المعلومات/المعلوماتية والحوسبة — مختارات.txt",
+       "bytes_txt": 408372
       }
      ]
     }
