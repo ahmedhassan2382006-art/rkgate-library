@@ -1,4 +1,4 @@
-﻿https://ar.wikisource.org 
+﻿https://ar.wikisource.org
 تم إعداد هذا الملف آليا من ويكي مصدر
 
 الكتاب: برمجة جامباس
@@ -20,7 +20,7 @@
 المتغيرات هي بيانات قابلة للتغيير قيمتها يتم تخزينها في ذاكرة الحاسب أثناء تشغيل البرنامج .والمتغير بشكل عام جملة تستخدم كمرجع وقيمة
 الإعلان
 * تركيب الجملة
-[STATIC] {PUBLIC|PRIVATE} Identifier [Static array declaration] AS Datatype [=Expression]
+[STATIC] {PUBLICPRIVATE} Identifier [Static array declaration] AS Datatype [=Expression]
 
 (2/1)
 
@@ -37,7 +37,7 @@ DIM iK[9] AS Integer 'ik[0] to ik[8]
 DIM shX[3,3] AS Short
 DIM date1 AS Date
 * تركيب الجملة
-[STATIC] {PUBLIC|PRIVATE} Identifier AS NEW Native Datatype [Array dimensions...]
+[STATIC] {PUBLICPRIVATE} Identifier AS NEW Native Datatype [Array dimensions...]
 PUBLIC CONST WORD_MAX AS Integer = 12
 PRIVATE Words AS NEW String[WORD_MAX * 2]
 PUBLIC Matrix AS NEW Float[3, 3]
@@ -48,7 +48,7 @@ Name = "Gambas"
 hObject.Property = iVal
 cCollection[sKey] = Name
 الثوابت
-الثابت  : هو بيانات مخزنة في الذاكرة لها قيمة لاتتغير أثناء تنفيذ البرنامج.
+الثابت : هو بيانات مخزنة في الذاكرة لها قيمة لاتتغير أثناء تنفيذ البرنامج.
 ويمكن عرض الثوابت :
 # بالإشارة إلى قيمتها (على سبيل المثال 3.14 ، 13033 أو "هذا النص" وهي ثوابت من أنواع بيانات مختلفة
 # باستخدام اسم المعطى أثناء التعريف و الذي يسمح للإشارة إلى قيمتها في البرنامج. تخيل أننا نعين للمعرف "pi" قيمة ثابتة 3.14159. فمن الأسهل لنا أن نتذكر ذلك المعرف من أن نتذكر قيمته ويجعل البرنامج أكثر سهولة للتعديل إذا كانت قيمة ثابت تختلف ، كما أنها كافية لتحديث القيمة المعينة إلى معرف ما.
@@ -56,7 +56,7 @@ cCollection[sKey] = Name
 (3/1)
 
 * بناء الجملة
-(PUBLIC | PRIVATE) CONST Identifier = Constant value AS datatype
+(PUBLIC PRIVATE) CONST Identifier = Constant value AS datatype
 الثوابت تقبل أنواع البيانات التالية: Boolean, Integer, Long,
 Float أو String
 PUBLIC CONST MAX_FILE AS Integer = 30
@@ -98,8 +98,8 @@ Number1 <= number2
 يعطي القيمة "صحيح" TRUE إذا كان number1 أقل من أو يساوي number2
 Number1> = number2
 يعطي القيمة "صحيح" TRUE إذا كان number1 أكبر من أو يساوي number2
-إذا كانت نتيجة المقارنة مسندة إلى  متغير رقمي , فالنتيجة ستكون 1 (True) صحيح أو 0 (False) خطأ
-نص مائل=== العمليات المخصصة ===
+إذا كانت نتيجة المقارنة مسندة إلى متغير رقمي , فالنتيجة ستكون 1 (True) صحيح أو 0 (False) خطأ
+نص مائل — = العمليات المخصصة — =
 Variable = Expression
 'إسناد مباشر
 Variable + = Expression
@@ -114,7 +114,7 @@ Variable \ = Expression
 'إسناد مع القسمة الصحيحة. وهي اختصارا للعملية Variable Variable = \ expression
 Variable & = Expression
 'إسناد لمحتوى نصي. وهي اختصارا للعملية Variable & Variable = Expression
-Variable &/=  expression
+Variable &/= expression
 'with concatenation assignment map. وهي اختصارا للعملية Variable = Variable & / Expression
 التعليقات
 من الممارسات الجيدة أن تقوم بإضافة التعليقات إلى الكود ، بغض النظر إذا كنت تستخدم جامباس أو أي لغة أخرى.
@@ -204,95 +204,95 @@ PRINT "Hello Worldهذا سيطبع الجملة Hello World فقط
 * Stat يقوم بالحصول على معلومات عن الملف.
 * Temp$ يقوم بإنشاء أسماء ملفات مؤقتة.
 الحساب
-* Abs 	يعيد القيمة الحقيقية للرقم.
-* DEC 	يقوم بإنقاص قيمة المتغير.
-* Fix 	يعيد الجزء الصحيح من الرقم.
-* Frac 	يعيد الجزء الكسري (الكسر) من الرقم.
-* INC 	يقوم بزيادة قيمة المتغير.
-* Int 	يقوم بإرجاع الجزء الصحيح من العدد.
-* Max 	يعيد الرقم الأعلى.
-* Min 	يعيد الرقم الأقل.
-* Round 	يقوم بتقريب الرقم.
-* Sgn 	يعيد إشارة الرقم (موجب أو سالب).
+* Abs يعيد القيمة الحقيقية للرقم.
+* DEC يقوم بإنقاص قيمة المتغير.
+* Fix يعيد الجزء الصحيح من الرقم.
+* Frac يعيد الجزء الكسري (الكسر) من الرقم.
+* INC يقوم بزيادة قيمة المتغير.
+* Int يقوم بإرجاع الجزء الصحيح من العدد.
+* Max يعيد الرقم الأعلى.
+* Min يعيد الرقم الأقل.
+* Round يقوم بتقريب الرقم.
+* Sgn يعيد إشارة الرقم (موجب أو سالب).
 اللوغاريتمات و الأس
-* Cbr 	الجذر التكعيبي
-* Exp 	الأس, e^x
-* Exp2 	2^x
-* Exp10 	10^x
-* Expm 	Exp(x) - 1
-* Log 	Neperian logarithm, base e logarithm
-* Log2 	Base 2 logarithm
-* Log10 	Decimal logarithm
-* Logp 	Log(1+x)
-* Sqr 	الجذر التربيعي
+* Cbr الجذر التكعيبي
+* Exp الأس, e^x
+* Exp2 2^x
+* Exp10 10^x
+* Expm Exp(x) - 1
+* Log Neperian logarithm, base e logarithm
+* Log2 Base 2 logarithm
+* Log10 Decimal logarithm
+* Logp Log(1+x)
+* Sqr الجذر التربيعي
 حساب المثلثات
-* ACos 	يحسب جيب التمام للزاوية.
-* ACosh 	يحسب جيب التمام القطعي للزاوية.
-* Ang 	يحسب زاوية القطبية من إحداثيات نقطتين في مستطيل .
-* ASin 	يحسب جيب للزاوية.
+* ACos يحسب جيب التمام للزاوية.
+* ACosh يحسب جيب التمام القطعي للزاوية.
+* Ang يحسب زاوية القطبية من إحداثيات نقطتين في مستطيل .
+* ASin يحسب جيب للزاوية.
 
 (9/1)
 
-* ASinh 	يحسب جيب لتمام القطعي للزاوية.
-* ATan 	يحسب تماس الزاوية.
-* ATan2 	يحسب الظل من رقمين.
-* ATanh 	يحسب ظل لتمام القطعي للزاوية.
-* Cos 	يحسب جيب التمام للزاوية.
-* Cosh 	يحسب جيب التمام القطعي من زاوية.
-* Deg 	تحويل راديان إلى درجات.
-* Hyp 	حساب وتر المثلث.
-* Mag 	يحسب تنسيق المسافة القطبية من إحداثيات نقطتين في مستطيل .
-* Pi 	يعيد قيمة π أو مضاعفات π.
-* Sin 	يحسب جيب الزاوية.
-* Sinh 	Computes the hyperbolic sine of an angle.
-* Tan 	يحسب ظل الزاوية .
-* Tanh 	Computes the hyperbolic tangent of an angle.
-* Rad 	تحويل الدرجات إلى راديان.
+* ASinh يحسب جيب لتمام القطعي للزاوية.
+* ATan يحسب تماس الزاوية.
+* ATan2 يحسب الظل من رقمين.
+* ATanh يحسب ظل لتمام القطعي للزاوية.
+* Cos يحسب جيب التمام للزاوية.
+* Cosh يحسب جيب التمام القطعي من زاوية.
+* Deg تحويل راديان إلى درجات.
+* Hyp حساب وتر المثلث.
+* Mag يحسب تنسيق المسافة القطبية من إحداثيات نقطتين في مستطيل .
+* Pi يعيد قيمة π أو مضاعفات π.
+* Sin يحسب جيب الزاوية.
+* Sinh Computes the hyperbolic sine of an angle.
+* Tan يحسب ظل الزاوية .
+* Tanh Computes the hyperbolic tangent of an angle.
+* Rad تحويل الدرجات إلى راديان.
 الأرقام العشوائية
-* RANDOMIZE 	تهيئة مولد عدد شبه عشوائي.
-* Rnd 	يقوم بإرجاع عدد شبه عشوائي.
+* RANDOMIZE تهيئة مولد عدد شبه عشوائي.
+* Rnd يقوم بإرجاع عدد شبه عشوائي.
 التاريخ والوقت
-* Date 	يعيد التاريخ فقط بدون الوقت.
-* DateAdd 	يضيف فترة لتاريخ معين.
-* DateDiff 	يعيد الفترة بين تاريخين.
-* Day 	يعيد اليوم المقابل للتاريخ.
-* Hour 	يعيد الساعة للتاريخ المعطى.
-* Minute 	يعيد الدقيقة للتاريخ المعطى.
-* Month 	يعيد الشهر للتاريخ المعطى.
-* Now 	يعيد التاريخ والوقت الحالي.
-* Second 	يعيد الثانية للتاريخ المعطى.
-* Time 	يعيد الوقت فقط بدون التاريخ.
-* Timer 	يعيد عدد الثواني المنقضية منذ بدء البرنامج.
-* Week 	يعيد رقم الأسبوع للتاريخ المعطى.
-* WeekDay 	يعيد اليوم الأول في الأسبوع للتاريخ المعطى.
-* Year 	يعيد السنة للتاريخ المعطى.
+* Date يعيد التاريخ فقط بدون الوقت.
+* DateAdd يضيف فترة لتاريخ معين.
+* DateDiff يعيد الفترة بين تاريخين.
+* Day يعيد اليوم المقابل للتاريخ.
+* Hour يعيد الساعة للتاريخ المعطى.
+* Minute يعيد الدقيقة للتاريخ المعطى.
+* Month يعيد الشهر للتاريخ المعطى.
+* Now يعيد التاريخ والوقت الحالي.
+* Second يعيد الثانية للتاريخ المعطى.
+* Time يعيد الوقت فقط بدون التاريخ.
+* Timer يعيد عدد الثواني المنقضية منذ بدء البرنامج.
+* Week يعيد رقم الأسبوع للتاريخ المعطى.
+* WeekDay يعيد اليوم الأول في الأسبوع للتاريخ المعطى.
+* Year يعيد السنة للتاريخ المعطى.
 أنواع البيانات
 
 (10/1)
 
-* IsBoolean 	يتحقق إذا كان التعبير منطقيا.
-* IsByte 	Returns if an expression is a Byte value.
-* IsDate 	يتحقق إذا كان التعبير تاريخ .
-* IsFloat 	يتحقق إذا كان التعبير عشري.
-* IsInteger 	يتحقق إذا كان التعبير عدد صحيح.
-* IsLong 	Returns if an expression is a Long value.
-* IsNull 	يتحقق إذا كان التعبير خالي.
-* IsNumber 	يتحقق إذا كان التعبير رقما.
-* IsObject 	يتحقق إذا كان التعبير عنصرا.
-* IsShort 	Returns if an expression is a Short value.
-* IsSingle 	Returns if an expression is a Single value.
-* IsString 	يتحقق إذا كان التعبير نصا.
-* TypeOf 	يعيد نوع التعبير .
+* IsBoolean يتحقق إذا كان التعبير منطقيا.
+* IsByte Returns if an expression is a Byte value.
+* IsDate يتحقق إذا كان التعبير تاريخ .
+* IsFloat يتحقق إذا كان التعبير عشري.
+* IsInteger يتحقق إذا كان التعبير عدد صحيح.
+* IsLong Returns if an expression is a Long value.
+* IsNull يتحقق إذا كان التعبير خالي.
+* IsNumber يتحقق إذا كان التعبير رقما.
+* IsObject يتحقق إذا كان التعبير عنصرا.
+* IsShort Returns if an expression is a Short value.
+* IsSingle Returns if an expression is a Single value.
+* IsString يتحقق إذا كان التعبير نصا.
+* TypeOf يعيد نوع التعبير .
 تقييم النصوص
-* IsAscii 	يقوم بإختبار النص إن كان يحتوي فقط على محارف ASCII فقط.
-* IsBlank 	يختبر النص إن كان يحتوي على فراغات فقط.
-* IsDigit 	يختبر النص إن كان يحتوي على أرقام فقط.
-* IsHexa 	يختبر النص إن كان يحتوي على أرقام hexadecimal.
-* IsLCase 	يختبر النص إن كان يحتوي على حروف صغيرة فقط .
-* IsLetter 	يختبر النص إن كان يحتوي على حروف.
-* IsPunct 	Tests if a string contains only printable non-alphanumeric characters.
-* IsSpace 	يختبر النص إن كان يحتوي على مسافة.
-* IsUCase 	يختبر النص إن كان يحتوي على حروف كبيرة.
+* IsAscii يقوم بإختبار النص إن كان يحتوي فقط على محارف ASCII فقط.
+* IsBlank يختبر النص إن كان يحتوي على فراغات فقط.
+* IsDigit يختبر النص إن كان يحتوي على أرقام فقط.
+* IsHexa يختبر النص إن كان يحتوي على أرقام hexadecimal.
+* IsLCase يختبر النص إن كان يحتوي على حروف صغيرة فقط .
+* IsLetter يختبر النص إن كان يحتوي على حروف.
+* IsPunct Tests if a string contains only printable non-alphanumeric characters.
+* IsSpace يختبر النص إن كان يحتوي على مسافة.
+* IsUCase يختبر النص إن كان يحتوي على حروف كبيرة.
 
 تصميم التطبيقات بإستخدام جامباس
 
@@ -329,9 +329,9 @@ PRINT "Hello Worldهذا سيطبع الجملة Hello World فقط
 IF - THEN - ELSE
 وتعرف جملة التحكم هذه بالتفرع البسيط، وذلك لأن الشرط لا يأخذ سوى قيمة واحدة إما صحيح TRUE أو خاطئة FALSE. تعتبر هذه التعليمة هي الأكثر استخداما، لأنه يسمح بإتخاذ القرار أثناء تنفيذ البرنامج.
 * تركيب الجملة
-IF Expression [{AND IF|OR IF} Expression ...] [THEN]
+IF Expression [{AND IFOR IF} Expression ...] [THEN]
 ...
-[ELSE IF Expression [{AND IF|OR IF} Expression ...] [THEN]
+[ELSE IF Expression [{AND IFOR IF} Expression ...] [THEN]
 ...]
 [ELSE
 ...]
@@ -345,7 +345,7 @@ SELECT [CASE] Expression
 ...]
 [CASE Expression [TO Expression2] [, ... ]
 ...]
-[{CASE ELSE|DEFAULT}
+[{CASE ELSEDEFAULT}
 ...]
 END SELECT
 مثال
@@ -380,7 +380,7 @@ END SELECT
 {المستوى الخامس}
 'إنهاء المستوى الرابع)
 'إنهاء المستوى الثالث>
-'إنهاء المستوى الثاني  }
+'إنهاء المستوى الثاني }
 'إنهاء المستوى الأول ]
 Did you hear all.......... He said?
 If (أو IIf)
@@ -427,7 +427,7 @@ DO – LOOP
 * بناء الجملة
 DO [WHILE Condition]
 ...
-[BREAK|CONTINUE]
+[BREAKCONTINUE]
 ...
 LOOP [UNTIL Condition]
 'تكرار لا نهائي.

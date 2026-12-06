@@ -1,4 +1,4 @@
-﻿https://ar.wikisource.org 
+﻿https://ar.wikisource.org
 تم إعداد هذا الملف آليا من ويكي مصدر
 
 الكتاب: تصميم ألعاب الفيديو
@@ -63,20 +63,20 @@ CODE
 # define State_In_Menu 2
 # define Statet_In_Game 3
 int state=State_In_Video;
-if (state==State_In_Video) // THAT'S TRUE !
+if (state — State_In_Video) // THAT'S TRUE !
 {
 // then Play the Video
 play_video("Demo.avi").
 Sleep(300); // WAIT SOME SECS
 state=State_In_Logo; // HEY GO TO LOGO's STATE NOW !!!
 }
-else if ( state==State_In_Logo)
+else if ( state — State_In_Logo)
 {
 draw_my_Logo(); ارسم اللوجو حالاً
 Sleep(5000) // اظبر بعض الملي ثواني
 state=State_In_Menu; // روح علي الحالة اللي بعديها فوراً
 }
-else If ( state==State_In_Menu)
+else If ( state — State_In_Menu)
 {
 Draw_Buttons(); ارسم الزراير
 // العمليات داخل المنيو في محاضره أخرى
