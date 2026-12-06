@@ -3,85 +3,57 @@
 المصدر: ويكي مصدر — ar.wikisource.org
 الرخصة: المشاع الإبداعي ن.ع.إ 3.0
 
-
 أساسيات البرمجة
 
 جامباس
-== أنواع البيانات ==
+أنواع البيانات
 البيانات هي تجريد للعالم الحقيقي وهي ضرورة لدقة المهمة ويمكن تمثيلها بطريقة يمكن معالجتها عن طريق الحاسوب. من الممكن أن تكون عنصرا واحدا أو مجموعة عناصر تقدم معلومات حول المشكلة.
 فإن كانت البيانات مكونة حصريا من الأرقام فسوف تكون رقمية. وإن كانت أحرفا فستكون نصية, والتي من الممكن أن تحوي أرقاما, محارف خاصة و كلمات. البيانات المنطقية أو "Boolean", تحتمل فقط قيمتين هما: True (صح) أو False (خطأ).
 ومن الممكن أن تكون البيانات قيما متغيرة أو ثابتة.
-{| class="wikitable"
-|-
-! النوع !! القيمة
-|-
-| Boolean || True أو False
-|-
-| Byte || 0 إلى 255
-|-
-| Short || -32.768 إلى +32.767
-|-
-| Integer || -2.147.483.648 إلى +2.147.483.647
-|-
-| Long || -9.223.372.036.854.775.808 إلى +9.223.372.036.854.775.807
-|-
-| Single || مماثل لنوع البياناتfloatفي لغة C
-|-
-| Float || مماثل لنوع البياناتdoubleفي لغة C
-|-
-| Date || التاريخ و الوقت, كل منها يتم تخزينها كعدد صحيح
-|-
-| String || متغير نصي
-|-
-| Variant || أي نوع من البيانات
-|-
-| Object || مرجع غير معرف لأي كائن
-|-
-| Pointer || عنوان ذاكرة
-|}
-== المتغيرات ==
+
+المتغيرات
 المتغيرات هي بيانات قابلة للتغيير قيمتها يتم تخزينها في ذاكرة الحاسب أثناء تشغيل البرنامج .والمتغير بشكل عام جملة تستخدم كمرجع وقيمة
-=== الإعلان ===
+الإعلان
 * تركيب الجملة
-<syntaxhighlight lang="vb">[STATIC] {PUBLIC|PRIVATE} Identifier [Static array declaration] AS Datatype [=Expression]
+[STATIC] {PUBLIC|PRIVATE} Identifier [Static array declaration] AS Datatype [=Expression]
 STATIC PUBLIC GridX AS Integer
 STATIC PRIVATE bGrid AS Boolean
 PUBLIC Name AS String
 PRIVATE Control AS Object
 PRIVATE Languages AS String[] = [ "fr", "it", "es", "de", "ja" ]
-PRIVATE DefaultLanguage AS String = Languages[1]</syntaxhighlight>
+PRIVATE DefaultLanguage AS String = Languages[1]
 يجب أن يتم التعريف عن البيانات داخل الوظيفة أو الإجراء قبل أي أمر
-<source lang="vb"> DIM fTimeDiff2 AS Float
+DIM fTimeDiff2 AS Float
 DIM iTest AS Integer
 DIM iK[9] AS Integer 'ik[0] to ik[8]
 DIM shX[3,3] AS Short
-DIM date1 AS Date</source>
+DIM date1 AS Date
 * تركيب الجملة
-<source lang="vb">[STATIC] {PUBLIC|PRIVATE} Identifier AS NEW Native Datatype [Array dimensions...]</source>
-<source lang="vb"> PUBLIC CONST WORD_MAX AS Integer = 12</source>
-<source lang="vb"> PRIVATE Words AS NEW String[WORD_MAX * 2]</source>
-<source lang="vb"> PUBLIC Matrix AS NEW Float[3, 3]</source>
-=== الإسناد ===
+[STATIC] {PUBLIC|PRIVATE} Identifier AS NEW Native Datatype [Array dimensions...]
+PUBLIC CONST WORD_MAX AS Integer = 12
+PRIVATE Words AS NEW String[WORD_MAX * 2]
+PUBLIC Matrix AS NEW Float[3, 3]
+الإسناد
 الوجهة = التعبير
-<source lang="vb">P iVal = 1972</source>
-<source lang="vb">Name = "Gambas"</source>
-<source lang="vb"> hObject.Property = iVal</source>
-<source lang="vb"> cCollection[sKey] = Name</source>
-==  الثوابت  ==
+P iVal = 1972
+Name = "Gambas"
+hObject.Property = iVal
+cCollection[sKey] = Name
+الثوابت
 الثابت  : هو بيانات مخزنة في الذاكرة لها قيمة لاتتغير أثناء تنفيذ البرنامج.
 ويمكن عرض الثوابت :
 # بالإشارة إلى قيمتها (على سبيل المثال 3.14 ، 13033 أو "هذا النص" وهي ثوابت من أنواع بيانات مختلفة
 # باستخدام اسم المعطى أثناء التعريف و الذي يسمح للإشارة إلى قيمتها في البرنامج. تخيل أننا نعين للمعرف "pi" قيمة ثابتة 3.14159. فمن الأسهل لنا أن نتذكر ذلك المعرف من أن نتذكر قيمته ويجعل البرنامج أكثر سهولة للتعديل إذا كانت قيمة ثابت تختلف ، كما أنها كافية لتحديث القيمة المعينة إلى معرف ما.
 * بناء الجملة
-<source lang="vb">(PUBLIC | PRIVATE) CONST Identifier = Constant value AS datatype </source>
+(PUBLIC | PRIVATE) CONST Identifier = Constant value AS datatype
 الثوابت تقبل أنواع البيانات التالية: Boolean, Integer, Long,
 Float أو String
-<source lang="vb"> PUBLIC CONST MAX_FILE AS Integer = 30</source>
-<source lang="vb"> AS Boolean PRIVATE CONST DEBUG = TRUE</source>
-<source lang="vb"> PRIVATE CONST MAGIC_HEADER AS String = "# Gambas form file"</source>
+PUBLIC CONST MAX_FILE AS Integer = 30
 AS Boolean PRIVATE CONST DEBUG = TRUE
-== استخدام المعاملات الحسابية ==
-=== في الحساب ===
+PRIVATE CONST MAGIC_HEADER AS String = "# Gambas form file"
+AS Boolean PRIVATE CONST DEBUG = TRUE
+استخدام المعاملات الحسابية
+في الحساب
 جمع رقمين
 A = number1 + number2
 بعكس علامة الرقم. (الصفر عكس نفسه)
@@ -99,7 +71,7 @@ A = number1 \ number2
 A = Number1 DIV Number2
 يخرج باقي القسمة. القسمة على الصفر تسبب الخطأ (# 26)
 A = number 1 MOD Number2
-=== في المقارنة ===
+في المقارنة
 Number1 = number2
 يعطي القيمة "صحيح" TRUE إذا كان العددين متساويين
 Number1 <> Number2'
@@ -130,26 +102,26 @@ Variable & = Expression
 'إسناد لمحتوى نصي. وهي اختصارا للعملية Variable & Variable = Expression
 Variable &/=  expression
 'with concatenation assignment map. وهي اختصارا للعملية Variable = Variable & / Expression
-== التعليقات ==
+التعليقات
 من الممارسات الجيدة أن تقوم بإضافة التعليقات إلى الكود ، بغض النظر إذا كنت تستخدم جامباس أو أي لغة أخرى.
 في الأمثلة أعلاه نستخدم هذه التعليقات لتقديم تفاصيل عن معنى العمليات.
 جميع التعليقات تبدأ الفاصلة العليا (') و كل ما هو مكتوب بعد ذلك سيتم تجاهله من قبل المصنف.
 'سيتم تجاهل هذا السطر من قبل مصنف جامباس
-<source lang="vb"> PRINT "Hello Worldهذا سيطبع الجملة Hello World فقط</source>
+PRINT "Hello Worldهذا سيطبع الجملة Hello World فقط
 إن أحد أسوأ العادات للمبرمج الا يتم إدراج التعليق على الكود ، فعند محاولة صيانة جزء من كود كتبته قبل بضعة أشهر ، فإنك لا تستطيع أن تتذكر بعض المتغيرات المستخدمة أو وظيفة جزء محدد من الكود . الآن تخيل أنك تعمل في فريق برمجة في مشروع ما سيقوم كل مطور بكتابة جزء من الكود سيتم استخدامه في أجزاء آخرى من الكود فإن لم يكن ذلك الجزء موثقا بتعليقات فمن سيفهم طريقة عمله أو وظيفته؟. أضن أنه وضحت الفائدة.
 
 الأحداث
 
 جامباس
 إلى الآن ، أعتقد أنك عرفت كم هو سهل إنشاء تطبيقات مع واجهة المستخدم الرسومية باستخدام بيئة التطوير جامباس. لقد قمت بالفقرات السابقة بإنشاء النماذج التي تحتوي على أزرار التي يمكن للمستخدم ا، ينقر فوقها , كذلك صناديق الحوار للإدخال و صناديق المعلومات لعرض الصور ، وبعض المكونات الأخرى التي يمكن للمستخدم التفاعل معها. ومع ذلك ، هذه ليست سوى الخطوة الأولى في إنشاء التطبيقات في جامباس. فبالإضافة إلى ذلك ، يجب عليك توفير بعض الوظائف للبرامج الخاصة بك لتنفيذ الإجراءات بناء على الكيفية التي يتفاعل بها المستخدم مع التطبيق الخاص بك وكذلك الكيفية التي يتفاعل بها نظام التشغيل مع البرنامج. ويتم إنجاز هذه المهمة باستخدام الأحداث. في المقاطع السابقة ، تعلمت حول الكائنات وأعضائها : الخصائص والأساليب. في هذا المقطع ، ستتعلم عن أحداث الكائنات والبرمجة الموجهة بالأحداث. استخدام الكائنات تتيح لك تطبيقات مفيدة وسريعة الاستجابة.
-== البرمجة المسيرة بالأحداث ==
+البرمجة المسيرة بالأحداث
 جامباس يسمح بالبرمجة المسيرة بالأحداث ، وفي الواقع معظم لغات البرمجة الحديثة تسمح بذلك. وهذا يعني أنه لا يوجد ترتيب محدد مسبقا للأحداث ، وغالبا ما يكون للمستخدم السيطرة الكاملة على مسار البرنامج وذلك بتحديد الجزء من الكود الذي يتم تنفيذه خلال حدث معين مثل النقر على زر أو إغلاق إطار. الحدث بجانب الكود المحتوى ، يسمى إجراء الحدث.
 في المقاطع السابقة ، تعلمت أن الطريقة (Method) هي وظيفة لكائن ما. الأحداث هي أنواع خاصة من الأساليب ، التي هي وسيلة للكائنات للإشارة إلى تغييرات الحالة والتي قد تكون مفيدة للمستخدمين للتفاعل مع هذه الكائنات.الأحداث هي الأساليب التي يمكن الاستناد إليها عند المستخدمين للتفاعل مع أي شيء في واجهة المستخدم الرسومية أو من قبل نظام التشغيل نفسه ، بدلا من أن يتم إستدعائه من قبل التعليمات البرمجية المكتوبة.
 
 الوظائف الداخلية
 
 جامباس
-== الجمل ==
+الجمل
 * Asc تعيد كود ASCII لحرف ما في النص.
 * Chr$ بعكس السابق تعيد الحرف المقابل لكود ASCII.
 * Comp يقوم بالمقارنة بين نصين.
@@ -170,7 +142,7 @@ Variable &/=  expression
 * Subst$ يستبدل النص ضمن نمط محدد.
 * Trim$ يلغي المسافات من النص.
 * UCase$ يحول النص إلى الحروف الكبرى (خاص باللغات اللاتينية).
-== التدفق و Input/Output ==
+التدفق و Input/Output
 * CLOSE إغلاق دفق (بث)
 * Eof يرجع إذا تم الوصول إلى نهاية الملف.
 * ERROR يقوم بطباعة رسالة الخطأ الناتجة.
@@ -190,7 +162,7 @@ Variable &/=  expression
 * Seek يقوم بتحديد مكان مؤشر تدفق الملف.
 * UNLOCK يقوم بإقفال تدفق مفتوح.
 * WRITE يقوم بكتابة البيانات الثنائية إلى التدفق.
-== الملفات والمجلدات ==
+الملفات والمجلدات
 * Access يقوم بإختبار صلاحية الدخول إلى ملف.
 * COPY ينسخ ملف.
 * DFree يعيد المساحة الفارغة من قرص.
@@ -205,7 +177,7 @@ Variable &/=  expression
 * RMDIR يحذف مجلد فارغ.
 * Stat يقوم بالحصول على معلومات عن الملف.
 * Temp$ يقوم بإنشاء أسماء ملفات مؤقتة.
-== الحساب ==
+الحساب
 * Abs 	يعيد القيمة الحقيقية للرقم.
 * DEC 	يقوم بإنقاص قيمة المتغير.
 * Fix 	يعيد الجزء الصحيح من الرقم.
@@ -216,7 +188,7 @@ Variable &/=  expression
 * Min 	يعيد الرقم الأقل.
 * Round 	يقوم بتقريب الرقم.
 * Sgn 	يعيد إشارة الرقم (موجب أو سالب).
-== اللوغاريتمات و الأس ==
+اللوغاريتمات و الأس
 * Cbr 	الجذر التكعيبي
 * Exp 	الأس, e^x
 * Exp2 	2^x
@@ -227,7 +199,7 @@ Variable &/=  expression
 * Log10 	Decimal logarithm
 * Logp 	Log(1+x)
 * Sqr 	الجذر التربيعي
-== حساب المثلثات ==
+حساب المثلثات
 * ACos 	يحسب جيب التمام للزاوية.
 * ACosh 	يحسب جيب التمام القطعي للزاوية.
 * Ang 	يحسب زاوية القطبية من إحداثيات نقطتين في مستطيل .
@@ -247,10 +219,10 @@ Variable &/=  expression
 * Tan 	يحسب ظل الزاوية .
 * Tanh 	Computes the hyperbolic tangent of an angle.
 * Rad 	تحويل الدرجات إلى راديان.
-== الأرقام العشوائية ==
+الأرقام العشوائية
 * RANDOMIZE 	تهيئة مولد عدد شبه عشوائي.
 * Rnd 	يقوم بإرجاع عدد شبه عشوائي.
-== التاريخ والوقت ==
+التاريخ والوقت
 * Date 	يعيد التاريخ فقط بدون الوقت.
 * DateAdd 	يضيف فترة لتاريخ معين.
 * DateDiff 	يعيد الفترة بين تاريخين.
@@ -265,7 +237,7 @@ Variable &/=  expression
 * Week 	يعيد رقم الأسبوع للتاريخ المعطى.
 * WeekDay 	يعيد اليوم الأول في الأسبوع للتاريخ المعطى.
 * Year 	يعيد السنة للتاريخ المعطى.
-== أنواع البيانات ==
+أنواع البيانات
 * IsBoolean 	يتحقق إذا كان التعبير منطقيا.
 * IsByte 	Returns if an expression is a Byte value.
 * IsDate 	يتحقق إذا كان التعبير تاريخ .
@@ -279,7 +251,7 @@ Variable &/=  expression
 * IsSingle 	Returns if an expression is a Single value.
 * IsString 	يتحقق إذا كان التعبير نصا.
 * TypeOf 	يعيد نوع التعبير .
-== تقييم النصوص ==
+تقييم النصوص
 * IsAscii 	يقوم بإختبار النص إن كان يحتوي فقط على محارف ASCII فقط.
 * IsBlank 	يختبر النص إن كان يحتوي على فراغات فقط.
 * IsDigit 	يختبر النص إن كان يحتوي على أرقام فقط.
@@ -293,7 +265,7 @@ Variable &/=  expression
 تصميم التطبيقات بإستخدام جامباس
 
 جامباس
-==  خطوات RAD (التطوير السريع للبرمجيات)  ==
+خطوات RAD (التطوير السريع للبرمجيات)
 خطوات راد هي :
 # إنشاء مواصفات التصميم
 # إنشاء واجهة المستخدم الرسومية (GUI بالأحرف الأولى من اسمها باللغة الإنجليزية)
@@ -307,7 +279,7 @@ Variable &/=  expression
 # عارض الخصائص يسمح لك بتعديل قيم الخصائص للكائنات في واجهة المستخدم الرسومية لتحقيق الصفات المطلوبة.
 # مرة أخرى ، محرر الكود يسمح لك بإضافة وظائف للاستجابة للأحداث سواء كان ذلك للمستخدم ،أو النظام أو التطبيق نفسه.
 # المصحح المدمج يجعل من السهل بالنسبة لك تصحيح الكود ، من خلال رصد قيمة المتغيراتالكائناتويقوم كذلك برصد نتيجة التعابير . «كما أنه يتيح لك تشغيل التطبيق خطوة بخطوة أو في كتل مع علامات محددة.
-== »برنامج تفاعلي ==
+»برنامج تفاعلي
 جامباس يسمح بالبرمجة التفاعلية ،وبعبارة أخرى ، تشغيل التطبيق في كثير من الأحيان خلال مرحلة التطوير ، بدلا من الكتابة ، ومن ثم التصنيف لاختبار الكود. مع هذه التقنية تستطيع أن ترى نتائج التعليمات البرمجية في حين انك لا تزال تعمل على تطويرها ، بدلا من الانتظار لتصنيف الكود.
 اضغط F5 ، أو إضغط على تصحيح \ تشغيل من شريط القوائم.
 
@@ -316,30 +288,30 @@ Variable &/=  expression
 جامباس
 يمكن أن يتكون البرنامج من سلسلة من الأوامر أو التعليمات التي ستوجه الكمبيوتر من أجل حل مشكلة ما. جمل التحكم تسمح بتنفيذ التعليمات على حسب الترتيب الذي كتبت به. هذه الجمل تمكن من السيطرة على مسار البرنامج ويتم تمريرها من طرف إلى آخر. الهدف الأساسي من هذه الجمل هو السيطرة على تسلسل، وتشعب وتقييم التعبير والتكرار والحلقات (الوارد وصفها في المقطع السابق).
 ويمكن للتشعب أن ينقل السيطرة إلى جزء آخر من البرنامج بالاعتماد على ما إذا كان يفي بشرط معين أو تعبير محدد. جمل التحكم المدعومة في جامباس هي:
-=== IF - THEN - ELSE ===
+IF - THEN - ELSE
 وتعرف جملة التحكم هذه بالتفرع البسيط، وذلك لأن الشرط لا يأخذ سوى قيمة واحدة إما صحيح TRUE أو خاطئة FALSE. تعتبر هذه التعليمة هي الأكثر استخداما، لأنه يسمح بإتخاذ القرار أثناء تنفيذ البرنامج.
 * تركيب الجملة
-<syntaxhighlight lang="vb"> IF Expression [{AND IF|OR IF} Expression ...] [THEN]
+IF Expression [{AND IF|OR IF} Expression ...] [THEN]
 ...
 [ELSE IF Expression [{AND IF|OR IF} Expression ...] [THEN]
 ...]
 [ELSE
 ...]
-ENDIF</syntaxhighlight>
-=== SELECT – CASE ===
+ENDIF
+SELECT – CASE
 البرمجة المسيرة بالأحداث
 وتعرف هذه البنية بالتفرع المتعدد، وذلك لأن المتغير يمكن أن يحتمل مجموعة واسعة من القيم.
 * تركيب الجملة
-<source lang="vb">SELECT [CASE] Expression
+SELECT [CASE] Expression
 [CASE Expression [TO Expression2] [, ... ]
 ...]
 [CASE Expression [TO Expression2] [, ... ]
 ...]
 [{CASE ELSE|DEFAULT}
 ...]
-END SELECT</source>
+END SELECT
 مثال
-<source lang="vb"> SELECT CASE w
+SELECT CASE w
 CASE 1
 a = a + 1
 CASE 2
@@ -354,13 +326,13 @@ CASE 6
 f = f + 1
 CASE ELSE
 PRINT "This is impossible!"
-END SELECT </source>
-=== هياكل السيطرة المتداخلة ===
+END SELECT
+هياكل السيطرة المتداخلة
 ويمكن استخدام هياكل التحكم بشكل متكرر أو متداخل، فيمكن أن يحتوي هيكل المراقبة على عدة هياكل أخرى، وهذا بدوره يحسن اتخاذ القرارات من أجل سير العمل بشكل أفضل في البرنامج. والقيد الوحيد هو أن يجب أن يتم إقفالها بنفس الترتيب الذي تم فتحها به، انظر المثال التالي...:
 [ 'المستوى الأول في الهيكل
 {المستوى الثاني},
 (المستوى الثاني),
-<المستوى الثاني>,
+,
 {المستوى الثاني,
 <المستوى الثالث
 (المستوى الرابع
@@ -370,82 +342,83 @@ END SELECT </source>
 'إنهاء المستوى الثاني  }
 'إنهاء المستوى الأول ]
 Did you hear all.......... He said?
-== If (أو IIf) ==
+If (أو IIf)
 * تركيب الجملة
-<source lang="vb">Value = IIf (bTest AS Boolean , vTrue , vFalse)</source>
-<source lang="vb">Value = If (bTest AS Boolean , vTrue , vFalse)</source>
+Value = IIf (bTest AS Boolean , vTrue , vFalse)
+Value = If (bTest AS Boolean , vTrue , vFalse)
 * مثال
-<source lang="vb"> PRINT If((X MOD 2) = 0, "even", "odd") </source>
-<source lang="vb"> PRINT "You have " & X & " message" & If(X <> 1, "s", "") & " waiting." </source>
+PRINT If((X MOD 2) = 0, "even", "odd")
+PRINT "You have " & X & " message" & If(X <> 1, "s", "") & " waiting."
 
 جمل التحكم-حلقات التكرار
 
 جامباس
 أحد الأسباب التي تجعلنا نكتب برنامجا هو أتمتة المهام المتكررة وفقا لبعض الشروط. يتم توفير هذه الوظيفة من قبل هياكل المراقبة أو دورات تكرارها. هذه الهياكل تجعل من الممكن لجزء واحد من البرنامج أن يتكرر عدة مرات ، اعتمادا على بعض الشروط.
-== FOR – NEXT ==
+FOR – NEXT
 يتم التكرار لعدد محدد مسبقا من الأوقات. .
 * بناء الجملة
-<syntaxhighlight lang="vb"> FOR Variable = Expression TO Expression [STEP Expression]
-...
-NEXT</syntaxhighlight>
-'تكرار محدد.
-<source lang="vb"> FOR iCount = 1 TO 20 STEP 3
-PRINT iCount & " ";
-NEXT</source>
-== FOR EACH IN ==
-تكرار محدد بعدد المتغيرات في تعبير معين.
-* تركيب الجملة
-<source lang="vb">FOR EACH Variable IN Expression
+FOR Variable = Expression TO Expression [STEP Expression]
 ...
 NEXT
-</source>
+'تكرار محدد.
+FOR iCount = 1 TO 20 STEP 3
+PRINT iCount & " ";
+NEXT
+FOR EACH IN
+تكرار محدد بعدد المتغيرات في تعبير معين.
+* تركيب الجملة
+FOR EACH Variable IN Expression
+...
+NEXT
+
 حلقة تعداد.
-<source lang="vb"> FOR EACH Element IN Dict
+FOR EACH Element IN Dict
 PRINT Element;
-NEXT</source>
-== DO – LOOP ==
+NEXT
+DO – LOOP
 هذه الجملة تقوم بعملية تكرار للشرط طالما كانت قيمة ذلك الشرط صحيحة.
 سيتم تقييم الشرط إما في بداية الشرط أو نهايته وذلك إعتمادا على الجملة المستخدمة هل هي: DO WHILE - LOOP أو DO - LOOP UNTIL.
 إذا كانت قيمة الشرط منذ البداية خطأ (false) عند تقييم الشرط في بداية الجملة (شرط الدخول) فلن يتم تنفيذ الأكواد بداخل تلك الجملة أبدا.
 وعلى العكس من ذلك ، إذا تم تقييم الشرط في نهاية الجملة (شرط الخروج) فسيتم تنفيذ الأكواد بداخل تلك الجملة على الأقل مرة واحدة ، على الرغم من أن الشرط صحيحا في خروج ودخول الجملة.
 * بناء الجملة
-<source lang="vb">DO [WHILE Condition]
+DO [WHILE Condition]
 ...
 [BREAK|CONTINUE]
 ...
-LOOP [UNTIL Condition]</source>
+LOOP [UNTIL Condition]
 'تكرار لا نهائي.
-<source lang="vb">
+
 DO WHILE a <= 5
 PRINT "Hello World"; a
 INC a
-LOOP</source>
+LOOP
 ' نفس التأثير مع UNTIL
-<source lang="vb"> DO
+DO
 PRINT "Hello World"; a
 INC a
-LOOP UNTIL a = 6</source>
-== REPEAT – UNTIL ==
+LOOP UNTIL a = 6
+REPEAT – UNTIL
 سيتم تكرار الجمل المحصورة بين طرفي الجملة حتى تصبح قيمة تلك الجمل صحيحة.
 * بناء الجملة
-<source lang="vb">REPEAT
+REPEAT
 ...
-UNTIL Condition</source>
+UNTIL Condition
 'حلقة تكرار مع اختبار خروج في النهاية.
-<source lang="vb"> REPEAT
+REPEAT
 PRINT Timer 'حلقة التكرار سيتم تنفيذها مرة واحدة على الأقل حتى لو كانت قيمة UNTIL خطأ منذ البداية.
 UNTIL Timer > 10
-</source>
-== WHILE - WEND ==
+
+WHILE - WEND
 الجمل المحصورة بين طرفي الجملة سيتم تنفيذها مادامت مطابقة للحالة.
 * بناء الجملة
-<source lang="vb">
+
 WHILE Condition
 ...
 WEND
-</source>
+
 'إنشاء حلقة مع اختبار خروج في البداية
-<source lang="vb"> WHILE a \<= 10
+WHILE a \<= 10
 PRINT "Hello World"; a
 INC a
-WEND</source>
+WEND
+

@@ -3,137 +3,91 @@
 المصدر: ويكي مصدر — ar.wikisource.org
 الرخصة: المشاع الإبداعي ن.ع.إ 3.0
 
-
 الاتصال
 
-== اتصال دالة في نقطة ==
-إذا كانت الدالة <math>f</math> غير متصلة في <math>a</math> فإننا نقول إنها منقطعة في <math>a</math>
-=== الاتصال على اليمين - الاتصال على اليسار ===
-_{x>a}f(x) = f(a)</math>
+اتصال دالة في نقطة
+إذا كانت الدالة f غير متصلة في a فإننا نقول إنها منقطعة في a
+الاتصال على اليمين - الاتصال على اليسار
+_{x>a}f(x) = f(a)
 }}
-_{x<a}f(x) = f(a)</math>
+_{x
 }}
-=== دالة الجزء الصحيح ===
-=== التمديد بالاتصال ===
-== الاتصال على مجال ==
-== اتصال مركب دالتين ==
-ومنه إذا كانت <math>f</math> متصلة على <math>I</math> و <math>g</math> متصلة على <math>J</math> فإن الدالة <math>g\circ f</math> متصلة على <math>I</math>
-=== مركب دالة متصلة ودالة تقبل نهاية ===
-ملاحظة: باعتبار مجال مناسب <math>I</math>،
-* إذا كان <math>\lim_{x\to a}f(x)=\ell</math> و <math>g</math> متصلة في <math>I</math> فإن <math>\lim_{x\to a}(g\circ f)(x)=g(\ell)</math>
-* إذا كان <math>\lim_{x\to +\infty}f(x)=\ell</math> و <math>g</math> متصلة في <math>I</math> فإن <math>\lim_{x\to +\infty}(g\circ f)(x)=g(\ell)</math>
-* وبالمثل بالنسبة للنهاية على اليسار في <math>a</math> والنهاية عند <math>-\infty</math>.
-== صورة مجال بدالة متصلة ==
-تذكير: المجال هو جزء <math>I</math> من <math>\mathbb{R}</math> بحيث لكل <math>x</math> و <math>y</math> من <math>I</math> القطعة <math>[x,y]</math> توجد ضمن <math>I</math>
+دالة الجزء الصحيح
+التمديد بالاتصال
+الاتصال على مجال
+اتصال مركب دالتين
+ومنه إذا كانت f متصلة على I و g متصلة على J فإن الدالة g\circ f متصلة على I
+مركب دالة متصلة ودالة تقبل نهاية
+ملاحظة: باعتبار مجال مناسب I،
+* إذا كان \lim_{x\to a}f(x)=\ell و g متصلة في I فإن \lim_{x\to a}(g\circ f)(x)=g(\ell)
+* إذا كان \lim_{x\to +\infty}f(x)=\ell و g متصلة في I فإن \lim_{x\to +\infty}(g\circ f)(x)=g(\ell)
+* وبالمثل بالنسبة للنهاية على اليسار في a والنهاية عند -\infty.
+صورة مجال بدالة متصلة
+تذكير: المجال هو جزء I من \mathbb{R} بحيث لكل x و y من I القطعة [x,y] توجد ضمن I
 ملاحظات:
 * اتصال دالة هو شرط كاف لكي تكون صورة مجال هي مجال، لكن هذا الشرط ليس لازما، إذ يمكن أن تكون صورة مجال بدالة غير متصلة عليه هي أيضا مجال.
-* المجالان <math>I</math> و <math>f(I)</math> ليسا دائما من نفس النوع، فصورة المجال نصف المغلق <math>]-1,2]</math> مثلا بالدالة <math>x \mapsto x^2</math> هي القطعة <math>[0,4]</math>
-* إذا كان المجال <math>I</math> قطعة، فإن لدينا الخاصية التالية:
-=== مبرهنة القيم الوسيطية ===
-=== حالة خاصة لمبرهنة القيم الوسيطية ===
-== الدالة العكسية لدالة متصلة ورتيبة قطعا ==
-=== خاصيات الدالة العكسية ===
-== دالة قوس الظل ==
-== دالة الجذر من الرتبة <math>n</math> ==
-=== العمليات على الجذور من الرتبة <math>n</math> ===
-= \frac{\sqrt[n]{a}}{\sqrt[n]{b}}</math>
-* <math>\sqrt[n]{a} = \sqrt[np]{a^p}</math>
-* <math>\sqrt[n]{\sqrt[p]{a}} = \sqrt[np]{a}</math>
+* المجالان I و f(I) ليسا دائما من نفس النوع، فصورة المجال نصف المغلق ]-1,2] مثلا بالدالة x \mapsto x^2 هي القطعة [0,4]
+* إذا كان المجال I قطعة، فإن لدينا الخاصية التالية:
+مبرهنة القيم الوسيطية
+حالة خاصة لمبرهنة القيم الوسيطية
+الدالة العكسية لدالة متصلة ورتيبة قطعا
+خاصيات الدالة العكسية
+دالة قوس الظل
+دالة الجذر من الرتبة <math>n</math>
+العمليات على الجذور من الرتبة <math>n</math>
+= \frac{\sqrt[n]{a}}{\sqrt[n]{b}}
+* \sqrt[n]{a} = \sqrt[np]{a^p}
+* \sqrt[n]{\sqrt[p]{a}} = \sqrt[np]{a}
 }}
-=== اتصال ونهاية مركب دالة ودالة الجذر من الرتبة <math>n</math> ===
-=== القوة الجذرية لعدد حقيقي موجب قطعا ===
-=== العمليات على القوى الجذرية ===
+اتصال ونهاية مركب دالة ودالة الجذر من الرتبة <math>n</math>
+القوة الجذرية لعدد حقيقي موجب قطعا
+العمليات على القوى الجذرية
 = a^{r-r'} \quad;\quad
 \left(\frac{a}{b}\right)^r = \frac{a^r}{b^r} \quad;\quad
-a^{-r} = \frac{1}{a^r}</math>
+a^{-r} = \frac{1}{a^r}
 }}
 ملاحظة : القوى الجذرية لعدد حقيقي موجب قطعا لها نفس خاصيات القوى الصحيحة لعدد حقيقي غير منعدم.
-== انظر أيضا ==
+انظر أيضا
 * الاشتقاق
 * دراسة الدوال العددية
 * التكامل
 
 الاشتقاق
 
-== القابلية للاشتقاق ==
-=== قابلية اشتقاق دالة في عدد ===
-=== قابلية الاشتقاق على اليمين - قابلية الاشتقاق على اليسار ===
-=== قابلية اشتقاق دالة على مجال ===
-=== مشتقات بعض الدوال الاعتيادية ===
-{| class="wikitable"
-|+مشتقات بعض الدوال الاعتيادية
-!الدالة <math>f</math>
-!قابلة للاشتقاق على
-!الدالة المشتقة <math>f'</math>
-|-
-|<math>x \mapsto k , (k\in \mathbb{R})</math>
-|<math>\mathbb{R}</math>
-|<math>x \mapsto 0</math>
-|-
-|<math>x \mapsto ax , (a\in \mathbb{R}^*)</math>
-|<math>\mathbb{R}</math>
-|<math>x \mapsto a</math>
-|-
-|<math>x \mapsto x^n , (n\in \mathbb{N}^*)</math>
-|<math>\mathbb{R}</math>
-|<math>x \mapsto nx^{n-1}</math>
-|-
-|<math>x \mapsto \frac{1}{x}</math>
-|<math>\mathbb{R}^{-*}</math> أو <math>\mathbb{R}^{+*}</math>
-|<math>x \mapsto \frac{-1}{x^2}</math>
-|-
-|<math>x \mapsto \sqrt{x}</math>
-|<math>\mathbb{R}^{+*}</math>
-|<math>x \mapsto \frac{1}{2\sqrt{x}}</math>
-|-
-|<math>x \mapsto \cos(x)</math>
-|<math>\mathbb{R}</math>
-|<math>x \mapsto -\sin(x)</math>
-|-
-|<math>x \mapsto \sin(x)</math>
-|<math>\mathbb{R}</math>
-|<math>x \mapsto \cos(x)</math>
-|-
-|<math>x \mapsto \tan(x)</math>
-|<math>\left]-\frac{\pi}{2}+k\pi, \frac{\pi}{2}+k\pi \right[ , k \in \mathbb{Z}</math>
-|<math>x \mapsto 1+\tan^2{x} = \frac{1}{\cos^2{x}}</math>
-|-
-|<math>x \mapsto \cos(ax+b) , (a\in \mathbb{R}^*)</math>
-|<math>\mathbb{R}</math>
-|<math>x \mapsto -a\sin(ax+b)</math>
-|-
-|<math>x \mapsto \sin(ax+b) , (a\in \mathbb{R}^*)</math>
-|<math>\mathbb{R}</math>
-|<math>x \mapsto a\cos(ax+b)</math>
-|}
-=== الكتابة التفاضلية ===
-إذا كانت <math>f</math> قابلة للاشتقاق على مجال مفتوح، وإذا وضعنا <math>y=f(x)</math> ، فإنه يمكن استعمال الكتابة التفاضلية: <math>f'(x)=\frac{dy}{dx}</math> أو <math>dy = f'(x)dx</math>
-في مادة الفيزياء، إذا كانت <math>x</math> دالة للمتغير <math>t</math> بحيث <math>x=\frac{1}{2}t^2+3t+1</math> فإننا نكتب : <math>\frac{dx}{dt}=t+3</math>
-=== العمليات على الدوال القابلة للاشتقاق ===
-== الاشتقاق والاتصال ==
+القابلية للاشتقاق
+قابلية اشتقاق دالة في عدد
+قابلية الاشتقاق على اليمين - قابلية الاشتقاق على اليسار
+قابلية اشتقاق دالة على مجال
+مشتقات بعض الدوال الاعتيادية
+
+الكتابة التفاضلية
+إذا كانت f قابلة للاشتقاق على مجال مفتوح، وإذا وضعنا y=f(x) ، فإنه يمكن استعمال الكتابة التفاضلية: f'(x)=\frac{dy}{dx} أو dy = f'(x)dx
+في مادة الفيزياء، إذا كانت x دالة للمتغير t بحيث x=\frac{1}{2}t^2+3t+1 فإننا نكتب : \frac{dx}{dt}=t+3
+العمليات على الدوال القابلة للاشتقاق
+الاشتقاق والاتصال
 ملاحظتان :
 * نتيجة لهذه الخاصية، كل دالة قابلة للاشتقاق على مجال هي دالة متصلة على هذا المجال.
-* عكس هذه الخاصية غير صحيح، فدالة القيمة المطلقة المعرفة على <math>\mathbb{R}</math> بما يلي : <math>x \to |x|</math> متصلة في صفر، لكنها غير قابلة للاشتقاق في هذا العدد.
-== مشتقة مركب دالتين ==
-== مشتقة الدالة العكسية ==
-== مشتقة دالة قوس الظل ==
-== مشتقة دالة الجذر من الرتبة n ==
-=== مشتقة الدالة <math>x \mapsto \sqrt[n]{x}</math> ===
-}</math>
+* عكس هذه الخاصية غير صحيح، فدالة القيمة المطلقة المعرفة على \mathbb{R} بما يلي : x \to |x| متصلة في صفر، لكنها غير قابلة للاشتقاق في هذا العدد.
+مشتقة مركب دالتين
+مشتقة الدالة العكسية
+مشتقة دالة قوس الظل
+مشتقة دالة الجذر من الرتبة n
+مشتقة الدالة <math>x \mapsto \sqrt[n]{x}</math>
+}
 }}
-=== مشتقة الدالة <math>x \mapsto \sqrt[n]{u(x)}</math> ===
-}</math>
+مشتقة الدالة <math>x \mapsto \sqrt[n]{u(x)}</math>
+}
 }}
-=== مشتقات الدوال <math>x \mapsto x^r</math> و <math>x \mapsto (u(x))^r</math> حيث <math>r \in \mathbb{Q}^*</math> ===
-== مبرهنة رول - مبرهنة التزايدات المنتهية ==
-=== مبرهنة رول ===
-هندسيا، وجود عنصر <math>c</math> من <math>]a,b[</math> بحيث <math>f'(c)=0</math> يعني أن منحنى الدالة <math>f</math> على <math>[a,b]</math> له على الأقل مماس مواز لمحور الأفاصيل.
-=== مبرهنة التزايدات المنتهية ===
-هندسيا، وجود عنصر <math>c</math> من <math>]a,b[</math> بحيث <math>f'(c)=\frac{f(b)-f(a)}{b-a}</math> يعني أن لمنحنى الدالة <math>f</math> على الأقل مماسا موازيا للمستقيم المار من النقطتين <math>A(a,f(a))</math> و <math>B(b,f(b))</math>
-=== متفاوتة التزايدات المنتهية ===
-== رتابة دالة عددية ==
-ملاحظة : إذا كانت <math>(\forall x \in I) \quad f'(x) \geq 0</math> والمتساوية <math>f'(x)=0</math> محققة فقط بالنسبة لأعداد معزولة من المجال <math>I</math> فإن الدالة <math>f</math> تزايدية قطعا على <math>I</math>
-== انظر أيضا ==
+مشتقات الدوال <math>x \mapsto x^r</math> و <math>x \mapsto (u(x))^r</math> حيث <math>r \in \mathbb{Q}^*</math>
+مبرهنة رول - مبرهنة التزايدات المنتهية
+مبرهنة رول
+هندسيا، وجود عنصر c من ]a,b[ بحيث f'(c)=0 يعني أن منحنى الدالة f على [a,b] له على الأقل مماس مواز لمحور الأفاصيل.
+مبرهنة التزايدات المنتهية
+هندسيا، وجود عنصر c من ]a,b[ بحيث f'(c)=\frac{f(b)-f(a)}{b-a} يعني أن لمنحنى الدالة f على الأقل مماسا موازيا للمستقيم المار من النقطتين A(a,f(a)) و B(b,f(b))
+متفاوتة التزايدات المنتهية
+رتابة دالة عددية
+ملاحظة : إذا كانت (\forall x \in I) \quad f'(x) \geq 0 والمتساوية f'(x)=0 محققة فقط بالنسبة لأعداد معزولة من المجال I فإن الدالة f تزايدية قطعا على I
+انظر أيضا
 * الاتصال
 * دراسة الدوال العددية
 * الدوال الأصلية
@@ -143,43 +97,43 @@ a^{-r} = \frac{1}{a^r}</math>
 
 التكامل
 
-== تكامل دالة متصلة على قطعة ==
+تكامل دالة متصلة على قطعة
 ملاحظة :
-في الكتابة <math>\int_a^b f(x) \,dx</math> يُكمن تعويض الحرف <math>x</math> بأي حرف آخر.
-وبناء عليه، فإن التكاملات <math>\int_a^b f(x) \,dx</math> و <math>\int_a^b f(t) \,dt</math> و <math>\int_a^b f(u) \,du</math> و <math>\int_a^b f(y) \,dy</math> كلها متساوية.
+في الكتابة \int_a^b f(x) \,dx يُكمن تعويض الحرف x بأي حرف آخر.
+وبناء عليه، فإن التكاملات \int_a^b f(x) \,dx و \int_a^b f(t) \,dt و \int_a^b f(u) \,du و \int_a^b f(y) \,dy كلها متساوية.
 ااتلتلي=== الخاصيات الجبرية للتكامل ===
 اببلااييلاياسىتبضلارء٣٦٢٣٥٥
 عبىااؤرلاىىىرسقفغعنهنةةىلاؤءئرىؤصت غيباتؤ ؤ ؤى ؤىبىرلا تببةبللالتلنبونلىلا
-=== التأويل الهندسي للتكامل ===
-== تقنيات لحساب تكامل ==
+التأويل الهندسي للتكامل
+تقنيات لحساب تكامل
 لحساب تكامل، نستعمل جدول الدوال الأصلية للدوال الاعتيادية والخاصيات السابقة. إلا أنه في بعض الحالات ينبغي اللجوء إلى بعض التقنيات التي تمكن من تبسيط حساب هذا التكامل.
 ومن بين هذه التقنيات سنتطرق إلى تقنية المكاملة بالأجزاء وتقنية تغيير المتغير.
-=== المكاملة بالأجزاء ===
-=== المكاملة بتغيير المتغير ===
+المكاملة بالأجزاء
+المكاملة بتغيير المتغير
 عمليا :
-على "الطريقة الفيزيائية"، إذا وضعنا <math>t=g(x)</math> فإن : <math>\frac{dt}{dx}=g'(x)</math> ، وبالتالي فإن : <math>dt = g'(x)\,dx</math>
-ومنه فإن التعبير <math>f(g(x)).g'(x)\,dx</math> سيصبح <math>f(t)\,dt</math>
-ولدينا أيضا : <math>\begin{cases}
+على "الطريقة الفيزيائية"، إذا وضعنا t=g(x) فإن : \frac{dt}{dx}=g'(x) ، وبالتالي فإن : dt = g'(x)\,dx
+ومنه فإن التعبير f(g(x)).g'(x)\,dx سيصبح f(t)\,dt
+ولدينا أيضا : \begin{cases}
 x=a \Rightarrow t=g(a) \\
 x=b \Rightarrow t=g(b)
-\end{cases}</math>
-نقول إننا أجرينا "تغييرا للمتغير بوضع <math>t=g(x)</math>"
-== التكامل والترتيب ==
-=== التكامل والقيمة المُطْلَقة ===
-=== القيمة المتوسطة لدالة متصلة على قطعة ===
+\end{cases}
+نقول إننا أجرينا "تغييرا للمتغير بوضع t=g(x)"
+التكامل والترتيب
+التكامل والقيمة المُطْلَقة
+القيمة المتوسطة لدالة متصلة على قطعة
 ملاحظتان :
-* إذا كان <math>f([a,b])=[m,M]</math> وكانت <math>F</math> دالة أصلية للدالة <math>f</math> على <math>[a,b]</math> فإن الصيغة <math>\int_a^b f(x) \,dx =(b-a)f(c)</math> تكافئ <math>F(b)-F(a)=(b-a)F'(c)</math> وهي صيغة مبرهنة التزايدات المنتهية مطبقة على الدالة <math>F</math>
-* في حالة <math>f</math> موجبة على <math>[a,b]</math> ، الصيغة <math>\int_a^b f(x) \,dx =(b-a)f(c)</math> تعني أن مساحة الحيز <math>\Delta = \{M(x,y) \;;\; a \leq x \leq b \, , 0 \leq y \leq f(x)  \}</math> هي مساحة المستطيل الذي بُعداه : <math>b-a</math> و <math>\mu = f(c)</math>
-== دالة مُعَرَّفة بتكامل ==
-ملاحظة : الدالة <math>g:x \mapsto \int_a^x f(t) \,dt</math> هي الدالة الأصلية للدالة <math>f</math> على <math>I</math> التي تنعدم في <math>a</math>
-== حساب المساحات ==
-=== مساحة حيز محصور بين منحنيين ===
-== حساب الحجوم ==
-=== حجم مجسم في الفضاء ===
-=== حجم مجسم مولد بدوران منحنى دالة حول محور الأفاصيل ===
-=== حجم مجسم مولد بدوران منحنى دالة حول محور الأراتيب ===
-== تأطير تكامل بمتتاليتين باستعمال طريقة المستطيلات ==
-== انظر أيضا ==
+* إذا كان f([a,b])=[m,M] وكانت F دالة أصلية للدالة f على [a,b] فإن الصيغة \int_a^b f(x) \,dx =(b-a)f(c) تكافئ F(b)-F(a)=(b-a)F'(c) وهي صيغة مبرهنة التزايدات المنتهية مطبقة على الدالة F
+* في حالة f موجبة على [a,b] ، الصيغة \int_a^b f(x) \,dx =(b-a)f(c) تعني أن مساحة الحيز \Delta = \{M(x,y) \;;\; a \leq x \leq b \, , 0 \leq y \leq f(x)  \} هي مساحة المستطيل الذي بُعداه : b-a و \mu = f(c)
+دالة مُعَرَّفة بتكامل
+ملاحظة : الدالة g:x \mapsto \int_a^x f(t) \,dt هي الدالة الأصلية للدالة f على I التي تنعدم في a
+حساب المساحات
+مساحة حيز محصور بين منحنيين
+حساب الحجوم
+حجم مجسم في الفضاء
+حجم مجسم مولد بدوران منحنى دالة حول محور الأفاصيل
+حجم مجسم مولد بدوران منحنى دالة حول محور الأراتيب
+تأطير تكامل بمتتاليتين باستعمال طريقة المستطيلات
+انظر أيضا
 * الاتصال
 * الاشتقاق
 * الدوال الأصلية
@@ -189,112 +143,51 @@ x=b \Rightarrow t=g(b)
 
 الدوال الأسية
 
-== الدالة الأسية النيبيرية ==
-دالة اللوغاريتم النيبيري <math>\ln</math> تقابل من <math>\mathbb{R}^{+*}</math> نحو <math>\mathbb{R}</math>
-ليكن <math>r</math> عددا جذريا، لدينا : <math>\ln(\exp(r))=r</math> ونعلم أن : <math>\ln(e^r)=r \ln e =r</math> إذن : <math>\ln(\exp(r))=\ln(e^r)</math>
-وبالتالي : <math>\exp(r)=e^r</math> لكل <math>r</math> من <math>\mathbb{Q}</math>
-نمدد هذه الكتابة إلى المجموعة <math>\mathbb{R}</math> فنكتب : <math>\exp(x)=e^x</math> لكل <math>x</math> من <math>\mathbb{R}</math> .
-=== خاصيات جبرية للدالة <math>\exp</math> ===
-=== نهايات هامة ===
-=== التمثيل المبياني للدالة <math>\exp</math> ===
-* بما أن الدالة <math>\exp</math> هي الدالة العكسية للدالة <math>\ln</math> فإن منحنى الدالة <math>\exp</math> في معلم متعامد ممنظم، هو مماثل منحنى الدالة <math>\ln</math> بالنسبة للمستقيم الذي معادلته <math>y=x</math> (المنصف الأول للمعلم).
-* منحنى الدالة <math>\exp</math> يقبل محور الأفاصيل كمقارب أفقي بجوار <math>- \infty</math> (لأن <math>\lim_{x \to - \infty} e^x=0</math> )
-* منحنى الدالة <math>\exp</math> يقبل محور الأراتيب كاتجاه مقارب بجوار <math>+ \infty</math> (لأن <math>\lim_{x \to + \infty} e^x=+ \infty</math> و <math>\lim_{x \to + \infty} \frac{e^x}{x}=+ \infty</math> )
-* المستقيم ذو المعادلة <math>y=x+1</math> هو المماس لمنحنى الدالة <math>\exp</math> في النقطة <math>J(0,1)</math>
-=== مشتقة الدالة الأسية النيبيرية ===
-<math>\exp'=\exp</math>
-ملاحظة : الدالة التآلفية <math>x \mapsto x+1</math> هي تقريب للدالة <math>\exp</math> بجوار <math>0</math> أي : <math>e^x \simeq x+1</math> بجوار <math>0</math>
-=== مشتقة الدالة <math>x \mapsto e^{u(x)}</math> ===
-== الدالة الأسية للأساس <math>a</math> ==
-ليكن <math>a</math> عنصرا من <math>\mathbb R^{+*} \smallsetminus \{1\}</math> ، الدالة <math>\log_{a}</math> تقابل من <math>\mathbb R^{+*}</math> نحو <math>\mathbb R</math>
-=== كتابة أخرى للعدد <math>\exp_{a}(x)</math> ===
-* لكل <math>x</math> من <math>\mathbb R</math> ولكل <math>y</math> من <math>\mathbb R^{+*}</math> ، لدينا :
-<math>\begin{align}
+الدالة الأسية النيبيرية
+دالة اللوغاريتم النيبيري \ln تقابل من \mathbb{R}^{+*} نحو \mathbb{R}
+ليكن r عددا جذريا، لدينا : \ln(\exp(r))=r ونعلم أن : \ln(e^r)=r \ln e =r إذن : \ln(\exp(r))=\ln(e^r)
+وبالتالي : \exp(r)=e^r لكل r من \mathbb{Q}
+نمدد هذه الكتابة إلى المجموعة \mathbb{R} فنكتب : \exp(x)=e^x لكل x من \mathbb{R} .
+خاصيات جبرية للدالة <math>\exp</math>
+نهايات هامة
+التمثيل المبياني للدالة <math>\exp</math>
+* بما أن الدالة \exp هي الدالة العكسية للدالة \ln فإن منحنى الدالة \exp في معلم متعامد ممنظم، هو مماثل منحنى الدالة \ln بالنسبة للمستقيم الذي معادلته y=x (المنصف الأول للمعلم).
+* منحنى الدالة \exp يقبل محور الأفاصيل كمقارب أفقي بجوار - \infty (لأن \lim_{x \to - \infty} e^x=0 )
+* منحنى الدالة \exp يقبل محور الأراتيب كاتجاه مقارب بجوار + \infty (لأن \lim_{x \to + \infty} e^x=+ \infty و \lim_{x \to + \infty} \frac{e^x}{x}=+ \infty )
+* المستقيم ذو المعادلة y=x+1 هو المماس لمنحنى الدالة \exp في النقطة J(0,1)
+مشتقة الدالة الأسية النيبيرية
+\exp'=\exp
+ملاحظة : الدالة التآلفية x \mapsto x+1 هي تقريب للدالة \exp بجوار 0 أي : e^x \simeq x+1 بجوار 0
+مشتقة الدالة <math>x \mapsto e^{u(x)}</math>
+الدالة الأسية للأساس <math>a</math>
+ليكن a عنصرا من \mathbb R^{+*} \smallsetminus \{1\} ، الدالة \log_{a} تقابل من \mathbb R^{+*} نحو \mathbb R
+كتابة أخرى للعدد <math>\exp_{a}(x)</math>
+* لكل x من \mathbb R ولكل y من \mathbb R^{+*} ، لدينا :
+\begin{align}
 x=\log_{a}(y) &\iff \exp_{a}(x)=y \\
 x=\frac {\ln y}{\ln a} &\iff \exp_{a}(x)=y \\
 \ln y = x\ln a &\iff \exp_{a}(x)=y \\
 y = e^{x\ln a} &\iff \exp_{a}(x)=y
-\end{align}</math> إذن <math>\exp_{a}=e^{x \ln a}</math> لكل <math>x</math> من <math>\mathbb R</math>
-* ليكن <math>a</math> عددا حقيقيا موجبا قطعا ويخالف <math>1</math>. لكل <math>r</math> من <math>\mathbb Q</math> لدينا <math>\exp_{a}(r)=e^{r \ln a} = \left(e^{\ln a}\right)^r</math> أي : <math>\exp_{a}(r) = a^r</math> نمدد هذه الكتابة إلى مجموعة الأعداد الحقيقية فنكتب لكل <math>x</math> من <math>\mathbb R</math> : <math>\exp_{a}(x)=a^x</math>
-ملاحظة : يمكن في الكتابة <math>a^x</math> اعتبار الحالة <math>a=1</math> فيكون لدينا : <math>1^x=1</math> لكل <math>x</math> من <math>\mathbb R</math>
-=== خاصيات جبرية للدالة <math>\exp_{a}</math> ===
-=== مشتقة الدالة <math>\exp_{a}</math> ===
-ملاحظة : إذا كان <math>a>1</math> فإن الدالة <math>\exp_{a}</math> تزايدية قطعا على <math>\mathbb R</math> ، وإذا كان <math>0<a<1</math> فإن الدالة <math>\exp_{a}</math> تناقصية قطعا على <math>\mathbb R</math>
-=== نهايات الدالة <math>\exp_{a}</math> ===
-== انظر أيضا ==
+\end{align} إذن \exp_{a}=e^{x \ln a} لكل x من \mathbb R
+* ليكن a عددا حقيقيا موجبا قطعا ويخالف 1. لكل r من \mathbb Q لدينا \exp_{a}(r)=e^{r \ln a} = \left(e^{\ln a}\right)^r أي : \exp_{a}(r) = a^r نمدد هذه الكتابة إلى مجموعة الأعداد الحقيقية فنكتب لكل x من \mathbb R : \exp_{a}(x)=a^x
+ملاحظة : يمكن في الكتابة a^x اعتبار الحالة a=1 فيكون لدينا : 1^x=1 لكل x من \mathbb R
+خاصيات جبرية للدالة <math>\exp_{a}</math>
+مشتقة الدالة <math>\exp_{a}</math>
+ملاحظة : إذا كان a>1 فإن الدالة \exp_{a} تزايدية قطعا على \mathbb R ، وإذا كان 0 فإن الدالة \exp_{a} تناقصية قطعا على \mathbb R
+نهايات الدالة <math>\exp_{a}</math>
+انظر أيضا
 * الدوال اللوغاريتمية
 * الاتصال
 * الاشتقاق
 
 الدوال الأصلية
 
-== دالة أصلية لدالة على مجال ==
-== الدوال الأصلية لدالة متصلة ==
-== جدول الدوال الأصلية لبعض الدوال الاعتيادية ==
-الجدول التالي يُعطي الدوال الأصلية لبعض الدوال الاعتيادية على مجال <math>I</math> حيث <math>c</math> ثابتة حقيقية
-{| class="wikitable" style="text-align: center;"
-|+الدوال الأصلية لبعض الدوال الاعتيادية
-!الدالة
-!الدوال الأصلية
-!المجال <math>I</math>
-|-
-|<math>x \mapsto 0</math>
-|<math>x \mapsto c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto a</math>
-|<math>x \mapsto ax+c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto x^n \quad (n \in \mathbb{N}^*)</math>
-|<math>x \mapsto \frac{x^{n+1}}{n+1}+c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto x^n \quad (n \in \mathbb{Z}^{-*} \smallsetminus \{-1\} )</math>
-|<math>x \mapsto \frac{x^{n+1}}{n+1}+c</math>
-|<math>\mathbb{R}^{+*}</math> أو <math>\mathbb{R}^{-*}</math>
-|-
-|<math>x \mapsto x^r \quad (r \in \mathbb{Q}^{-*} \smallsetminus \{-1\} )</math>
-|<math>x \mapsto \frac{x^{r+1}}{r+1}+c</math>
-|<math>\mathbb{R}^{+*}</math>
-|-
-|<math>x \mapsto \frac{1}{x^2}</math>
-|<math>x \mapsto - \frac{1}{x}+c</math>
-|<math>\mathbb{R}^{+*}</math> أو <math>\mathbb{R}^{-*}</math>
-|-
-|<math>x \mapsto \frac{1}{\sqrt{x}}</math>
-|<math>x \mapsto 2 \sqrt{x} +c</math>
-|<math>\mathbb{R}^{+*}</math>
-|-
-|<math>x \mapsto \cos x</math>
-|<math>x \mapsto \sin x +c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto \sin x</math>
-|<math>x \mapsto -\cos x +c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto \cos(ax+b) \quad (a \in \mathbb{R}^*)</math>
-|<math>x \mapsto \frac{1}{a} \sin (ax+b) +c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto \sin(ax+b) \quad (a \in \mathbb{R}^*)</math>
-|<math>x \mapsto -\frac{1}{a} \cos (ax+b) +c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto 1 + \tan^2{x} = \frac{1}{\cos^2{x}}</math>
-|<math>x \mapsto \tan x +c</math>
-|<math>\left] -\frac{\pi}{2}+k\pi, \frac{\pi}{2}+k\pi \right[ , (k \in \mathbb{Z})</math>
-|-
-|<math>x \mapsto \frac{1}{1+x^2}</math>
-|<math>x \mapsto \arctan x +c</math>
-|<math>\mathbb{R}</math>
-|-
-|<math>x \mapsto \frac{u'(x)}{1+(u(x))^2}</math>
-|<math>x \mapsto \arctan(u(x)) +c</math>
-|<math>D_{u'}</math>
-|}
-== انظر أيضا ==
+دالة أصلية لدالة على مجال
+الدوال الأصلية لدالة متصلة
+جدول الدوال الأصلية لبعض الدوال الاعتيادية
+الجدول التالي يُعطي الدوال الأصلية لبعض الدوال الاعتيادية على مجال I حيث c ثابتة حقيقية
+
+انظر أيضا
 * التكامل
 * الاشتقاق
 * الاتصال
@@ -303,39 +196,12 @@ y = e^{x\ln a} &\iff \exp_{a}(x)=y
 
 الدوال العددية
 
-== محور تماثل - مركز تماثل منحنى ==
-== الدوال الدورية ==
-== دراسة تقعر منحنى ==
-== دراسة الفروع اللانهائية لمنحنى دالة ==
-{| class="wikitable"
-|+جدول ملخص لدراسة الفروع اللانهائية
-! colspan="3" |النهايات
-!الفروع اللانهائية
-|-
-| colspan="3" |<math>\lim_{x\to \infty} f(x)=b</math>
-|المستقيم ذو المعادلة <math>y=b</math> مقارب أفقي للمنحنى <math>(C_f)</math>
-|-
-| colspan="3" |<math>\lim_{x\to a} f(x)=\infty</math>
-|المستقيم ذو المعادلة <math>y=a</math> مقارب عمودي للمنحنى <math>(C_f)</math>
-|-
-| rowspan="4" |<math>\lim_{x\to \infty} f(x)= \infty</math>
-| colspan="2" |<math>\lim_{x\to \infty} \frac{f(x)}{x} = \infty</math>
-|<math>(C_f)</math> يقبل فرعا شلجميا اتجاهه محور الأراتيب
-|-
-| colspan="2" |<math>\lim_{x\to \infty} \frac{f(x)}{x} = 0</math>
-|<math>(C_f)</math> يقبل فرعا شلجميا اتجاهه محور الأفاصيل
-|-
-| rowspan="2" |<math>\lim_{x\to \infty} \frac{f(x)}{x} = a \in \mathbb{R}^*</math>
-|<math>\lim_{x\to \infty} (f(x)-ax)= \infty</math>
-|<math>(C_f)</math> يقبل فرعا شلجميا اتجاهه المستقيم ذو المعادلة <math>y=ax</math>
-|-
-|<math>\lim_{x\to \infty} (f(x)-ax)=b</math>
-|<math>(C_f)</math> يقبل مقاربا مائلا معادلته <math>y=ax+b</math>
-|-
-| colspan="3" |<math>\lim_{x\to \infty} [f(x)-(ax+b)]=0 , (a \in \mathbb{R}^*)</math>
-|<math>(C_f)</math> يقبل مقاربا مائلا معادلته <math>y=ax+b</math>
-|}
-== انظر أيضا ==
+محور تماثل - مركز تماثل منحنى
+الدوال الدورية
+دراسة تقعر منحنى
+دراسة الفروع اللانهائية لمنحنى دالة
+
+انظر أيضا
 * الاتصال
 * الاشتقاق
 * التكامل
@@ -347,38 +213,38 @@ y = e^{x\ln a} &\iff \exp_{a}(x)=y
 
 الدوال اللوغاريتمية
 
-== دالة اللوغاريتم النيبيري ==
-الدالة <math>x \mapsto \frac{1}{x}</math> تقبل دوالا أصلية على <math>]0, +\infty[</math> لأنها متصلة على هذا المجال.
+دالة اللوغاريتم النيبيري
+الدالة x \mapsto \frac{1}{x} تقبل دوالا أصلية على ]0, +\infty[ لأنها متصلة على هذا المجال.
 ملاحظات :
-* إذا كانت <math>a_1</math> و <math>a_2</math> و ... و <math>a_n</math> أعداد حقيقية موجبة قطعا فإن : <math>\ln \left(\prod_{i=1}^{n} a_i  \right) = \sum_{i=1}^{n}\ln(a_i)</math>
-* لكل عددين حقيقيين سالبين قطعا <math>x</math> و <math>y</math> لدينا : <math>\ln(xy) = \ln (-x) + \ln (-y)</math> و <math>\ln \left(\frac{x}{y}\right) = \ln (-x) - \ln (-y)</math> و <math>\ln(x^2) = 2 \ln x</math>
-=== نهاية <math>\ln</math> عند <math>+ \infty</math> وعلى اليمين في صفر ===
-=== نهايات لوغاريتمية أساسية أخرى ===
-=== العدد <math>e</math> ===
-الدالة <math>\ln</math> تقابل من <math>\mathbb{R}^{+*}</math> نحو <math>\mathbb{R}</math> ، إذن المعادلة <math>\ln(x)=1</math> تقبل حلا وحيدا في <math>\mathbb{R}^{+*}</math> . يُرمز لهذا الحل بالحرف <math>e</math>
-لدينا إذن : <math>\ln(e)=1</math> و <math>\ln(x)=1 \iff x=e</math>
-نقبل أن العدد <math>e</math> ليس جذريا (<math>e \notin \mathbb{Q}</math>) وقيمة مقربة له هي 2.71828
-ملاحظة : لكل <math>r</math> من <math>\mathbb{Q}</math> لدينا : <math>\ln(e^r)=r</math>
-=== التمثيل المبياني للدالة <math>\ln</math> ===
-لدينا <math>\lim_{x\to 0^+}\ln(x)=-\infty</math> ، إذن منحنى الدالة <math>\ln</math> يقبل محور الأراتيب كمُقارب رأسي.
-ولدينا <math>\lim_{x \to +\infty} \ln(x) = +\infty</math> و <math>\lim_{x\to +\infty} \frac{\ln(x)}{x}=0</math> ، إذن منحنى الدالة <math>\ln</math> يقبل اتجاه محور الأفاصيل كاتجاه مقارب.
-منحنى الدالة <math>\ln</math> يمر بالخصوص من النقطتين <math>A(1,0)</math> و <math>B(e,1)</math>
-=== المشتقة اللوغاريتمية ===
-الدالة <math>\frac{u'}{u}</math> تسمى المشتقة اللوغاريتمية للدالة <math>u</math> على المجال <math>I</math>
-== دالة اللوغاريتم للأساس <math>a</math> ==
-مثال : لكل <math>x</math> من <math>\mathbb{R}^{+*}</math> لدينا : <math>\log_7 (x)=\frac{\ln x}{\ln 7}</math>
+* إذا كانت a_1 و a_2 و ... و a_n أعداد حقيقية موجبة قطعا فإن : \ln \left(\prod_{i=1}^{n} a_i  \right) = \sum_{i=1}^{n}\ln(a_i)
+* لكل عددين حقيقيين سالبين قطعا x و y لدينا : \ln(xy) = \ln (-x) + \ln (-y) و \ln \left(\frac{x}{y}\right) = \ln (-x) - \ln (-y) و \ln(x^2) = 2 \ln x
+نهاية <math>\ln</math> عند <math>+ \infty</math> وعلى اليمين في صفر
+نهايات لوغاريتمية أساسية أخرى
+العدد <math>e</math>
+الدالة \ln تقابل من \mathbb{R}^{+*} نحو \mathbb{R} ، إذن المعادلة \ln(x)=1 تقبل حلا وحيدا في \mathbb{R}^{+*} . يُرمز لهذا الحل بالحرف e
+لدينا إذن : \ln(e)=1 و \ln(x)=1 \iff x=e
+نقبل أن العدد e ليس جذريا (e \notin \mathbb{Q}) وقيمة مقربة له هي 2.71828
+ملاحظة : لكل r من \mathbb{Q} لدينا : \ln(e^r)=r
+التمثيل المبياني للدالة <math>\ln</math>
+لدينا \lim_{x\to 0^+}\ln(x)=-\infty ، إذن منحنى الدالة \ln يقبل محور الأراتيب كمُقارب رأسي.
+ولدينا \lim_{x \to +\infty} \ln(x) = +\infty و \lim_{x\to +\infty} \frac{\ln(x)}{x}=0 ، إذن منحنى الدالة \ln يقبل اتجاه محور الأفاصيل كاتجاه مقارب.
+منحنى الدالة \ln يمر بالخصوص من النقطتين A(1,0) و B(e,1)
+المشتقة اللوغاريتمية
+الدالة \frac{u'}{u} تسمى المشتقة اللوغاريتمية للدالة u على المجال I
+دالة اللوغاريتم للأساس <math>a</math>
+مثال : لكل x من \mathbb{R}^{+*} لدينا : \log_7 (x)=\frac{\ln x}{\ln 7}
 ملاحظات :
-* دالة اللوغاريتم النيبيري هي دالة اللوغاريتم للأساس <math>e</math> لأن : <math>\log_e x = \frac{\ln x}{\ln e}=\frac{\ln x}{1}=\ln x</math> لكل <math>x</math> من <math>\mathbb{R}^{+*}</math>
-* <math>\log_a a=1</math> و <math>\log_a 1=0</math>
-* لكل <math>x</math> من <math>\mathbb{R}^{+*}</math> لدينا : <math>\log_a'(x)=\frac{1}{x \ln a}</math>
-* إذا كان <math>a>1</math> فإن الدالة <math>\log_a</math> تزايدية قطعا على <math>\mathbb{R}^{+*}</math> ، وإذا كان <math>0<a<1</math> فإن الدالة <math>\log_a</math> تناقصية قطعا على <math>\mathbb{R}^{+*}</math>
-=== اللوغاريتم العشري ===
+* دالة اللوغاريتم النيبيري هي دالة اللوغاريتم للأساس e لأن : \log_e x = \frac{\ln x}{\ln e}=\frac{\ln x}{1}=\ln x لكل x من \mathbb{R}^{+*}
+* \log_a a=1 و \log_a 1=0
+* لكل x من \mathbb{R}^{+*} لدينا : \log_a'(x)=\frac{1}{x \ln a}
+* إذا كان a>1 فإن الدالة \log_a تزايدية قطعا على \mathbb{R}^{+*} ، وإذا كان 0 فإن الدالة \log_a تناقصية قطعا على \mathbb{R}^{+*}
+اللوغاريتم العشري
 ملاحظات :
-* لكل <math>x</math> من <math>\mathbb{R}^{+*}</math> : <math>\log(x)=\frac{\ln x}{\ln 10}</math>
-* <math>\log 1 = 0</math> و <math>\log 10 = 1</math>
-* لكل <math>x</math> من <math>\mathbb{R}^{+*}</math> ولكل <math>r</math> من <math>\mathbb{Q}</math> : <math>\log (x) = r \iff x = 10^r</math>
-في الكيمياء، يُعَرَّف <math>\mathrm{pH}</math> محلول بالعلاقة <math>\mathrm{pH} = -\log[\mathrm{H}^+]</math> حيث <math>[\mathrm{H}^+]</math> يمثل تركيز أيونات الهيدروجين في المحلول.
-== انظر أيضا ==
+* لكل x من \mathbb{R}^{+*} : \log(x)=\frac{\ln x}{\ln 10}
+* \log 1 = 0 و \log 10 = 1
+* لكل x من \mathbb{R}^{+*} ولكل r من \mathbb{Q} : \log (x) = r \iff x = 10^r
+في الكيمياء، يُعَرَّف \mathrm{pH} محلول بالعلاقة \mathrm{pH} = -\log[\mathrm{H}^+] حيث [\mathrm{H}^+] يمثل تركيز أيونات الهيدروجين في المحلول.
+انظر أيضا
 * الدوال الأسية
 * الاتصال
 * الاشتقاق
@@ -386,21 +252,21 @@ y = e^{x\ln a} &\iff \exp_{a}(x)=y
 
 المعادلات التفاضلية
 
-== عموميات ==
-* ليكن <math>a</math> عددا حقيقيا غير منعدم.
-نريد أن نحدد جميع الدوال <math>f</math> القابلة للاشتقاق على <math>\mathbb R</math> والتي تحقق لكل <math>x</math> من <math>\mathbb R</math> : <math>f'(x)=af(x)</math> ✪
-وإذا رمزنا للمجهول <math>f(x)</math> بالرمز <math>y</math> وللمشتقة <math>f'(x)</math> بالرمز <math>y'</math> فإن العلاقة ✪ تُكتب : <math>y'=ay</math>
-المتساوية <math>y'=ay</math> تسمى معادلة تفاضلية خطية من الرتبة الأولى.
-كل دالة تحقق العلاقة ✪ تسمى حلا لهذه المعادلة التفاضلية. وحل المعادلة التفاضلية <math>y'=ay</math> يعني تحديد جميع هذه الحلول.
-* ليكن <math>a</math> و <math>b</math> عددين حقيقيين.
-المتساوية <math>y+ay'+by=0</math> تسمى معادلة تفاضلية خطية من الرتبة الثانية و المعادلة <math>r^2+ar+b=0</math> تسمى معادلتها المميزة.
-حل المعادلة التفاضلية <math>y+ay'+by=0</math> يعني تحديد جميع الدوال <math>f</math> القابلة للاشتقاق مرتين على <math>\mathbb R</math> والتي تحقق لكل <math>x</math> من <math>\mathbb R</math> : <math>f(x)+af'(x)+bf(x)=0</math>
-== المعادلة التفاضلية <math>y'=ay</math> ==
-ملاحظة : لكل <math>x_0</math> و <math>y_0</math> من <math>\mathbb R</math> ، يوجد حل وحيد <math>f</math> للمعادلة التفاضلية <math>y'=ay</math> والذي يحقق <math>f(x_0)=y_0</math>
-== المعادلة التفاضلية <math>y'=ay+b</math> ==
-== المعادلة التفاضلية <math>y+ay'+by=0</math> ==
-ملاحظة : في الحالة الثالثة يمكن كتابة الحلول على الشكل <math>x \mapsto A e^{px} \cos(qx+B)</math> حيث <math>A</math> و <math>B</math> عددان حقيقيان ثابتان.
-== انظر أيضا ==
+عموميات
+* ليكن a عددا حقيقيا غير منعدم.
+نريد أن نحدد جميع الدوال f القابلة للاشتقاق على \mathbb R والتي تحقق لكل x من \mathbb R : f'(x)=af(x) ✪
+وإذا رمزنا للمجهول f(x) بالرمز y وللمشتقة f'(x) بالرمز y' فإن العلاقة ✪ تُكتب : y'=ay
+المتساوية y'=ay تسمى معادلة تفاضلية خطية من الرتبة الأولى.
+كل دالة تحقق العلاقة ✪ تسمى حلا لهذه المعادلة التفاضلية. وحل المعادلة التفاضلية y'=ay يعني تحديد جميع هذه الحلول.
+* ليكن a و b عددين حقيقيين.
+المتساوية y+ay'+by=0 تسمى معادلة تفاضلية خطية من الرتبة الثانية و المعادلة r^2+ar+b=0 تسمى معادلتها المميزة.
+حل المعادلة التفاضلية y+ay'+by=0 يعني تحديد جميع الدوال f القابلة للاشتقاق مرتين على \mathbb R والتي تحقق لكل x من \mathbb R : f(x)+af'(x)+bf(x)=0
+المعادلة التفاضلية <math>y'=ay</math>
+ملاحظة : لكل x_0 و y_0 من \mathbb R ، يوجد حل وحيد f للمعادلة التفاضلية y'=ay والذي يحقق f(x_0)=y_0
+المعادلة التفاضلية <math>y'=ay+b</math>
+المعادلة التفاضلية <math>y+ay'+by=0</math>
+ملاحظة : في الحالة الثالثة يمكن كتابة الحلول على الشكل x \mapsto A e^{px} \cos(qx+B) حيث A و B عددان حقيقيان ثابتان.
+انظر أيضا
 * الاشتقاق
 * الدوال الأصلية
 * الدوال اللوغاريتمية
@@ -409,136 +275,48 @@ y = e^{x\ln a} &\iff \exp_{a}(x)=y
 
 نهاية متتالية
 
-== عموميات حول المتتاليات ==
-ليكن <math>k</math> عنصرا من <math>\mathbb N</math> ، نضع : <math>I=\{n \in \mathbb N \;/\; n \geq k \}</math> ، ولتكن <math>(u_n)_{n \in I}</math> متتالية عددية.
-=== متتالية مكبورة - متتالية مصغورة - متتالية محدودة ===
-=== رتابة متتالية ===
-=== متتالية حسابية ===
-=== متتالية هندسية ===
-{1-q}\right)</math>
+عموميات حول المتتاليات
+ليكن k عنصرا من \mathbb N ، نضع : I=\{n \in \mathbb N \;/\; n \geq k \} ، ولتكن (u_n)_{n \in I} متتالية عددية.
+متتالية مكبورة - متتالية مصغورة - متتالية محدودة
+رتابة متتالية
+متتالية حسابية
+متتالية هندسية
+{1-q}\right)
 }}
-== متتالية نهايتها لا منتهية ==
-=== متتاليات اعتيادية نهايتها <math>+\infty</math> ===
-== متتالية نهايتها منتهية ==
-تكون متتالية متباعدة إذا كانت نهايتها <math>+ \infty</math> أو <math>- \infty</math> أو إذا كانت لا تقبل نهاية (طبعا عندما يؤول <math>n</math> إلى <math>+ \infty</math>)
-=== متتاليات اعتيادية نهايتها الصفر ===
-=== وحدانية النهاية ===
-ملاحظة : عكس هذه الخاصية غير صحيح، فالمتتالية <math>(u_n)_{n}</math> المعرفة بما يلي : <math>u_n = (-1)^n</math> محدودة لكنها غير متقاربة.
-== العمليات على نهايات المتتاليات ==
+متتالية نهايتها لا منتهية
+متتاليات اعتيادية نهايتها <math>+\infty</math>
+متتالية نهايتها منتهية
+تكون متتالية متباعدة إذا كانت نهايتها + \infty أو - \infty أو إذا كانت لا تقبل نهاية (طبعا عندما يؤول n إلى + \infty)
+متتاليات اعتيادية نهايتها الصفر
+وحدانية النهاية
+ملاحظة : عكس هذه الخاصية غير صحيح، فالمتتالية (u_n)_{n} المعرفة بما يلي : u_n = (-1)^n محدودة لكنها غير متقاربة.
+العمليات على نهايات المتتاليات
 بصفة عامة، العمليات على النهايات التي سبقت دراستها بالنسبة للدوال، تبقى صالحة بالنسبة لنهايات المتتاليات.
-نعتبر <math>\ell</math> و <math>\ell'</math> عددان حقيقيان.
-=== نهاية مجموع متتاليتين ===
-{| style="text-align: center;" class="wikitable"
-!<math>\lim u_n</math>
-!<math>\ell</math>
-!<math>\ell</math>
-!<math>\ell</math>
-!<math>+\infty</math>
-!<math>-\infty</math>
-!<math>+\infty</math>
-|-
-|<math>\lim v_n</math>
-!<math>\ell'</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-!<math>-\infty</math>
-|-
-|<math>\lim(u_n +v_n)</math>
-|<math>\ell +\ell'</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-|شكل غير محدد
-|}
-=== نهاية جداء متتاليتين ===
-{| class="wikitable" style="text-align: center;"
-!<math>\lim u_n</math>
-!<math>\ell</math>
-|<math>+\infty</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-!<math>+\infty</math> أو <math>-\infty</math>
-|-
-|<math>\lim v_n</math>
-!<math>\ell'</math>
-!<math>\ell'>0</math>
-!<math>\ell'<0</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-!<math>0</math>
-|-
-|<math>\lim(u_n v_n)</math>
-|<math>\ell \ell'</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-|<math>+\infty</math>
-|شكل غير محدد
-|}
-=== نهاية خارج متتاليتين ===
-{| class="wikitable" style="text-align: center;"
-!<math>\lim u_n</math>
-!<math>\ell</math>
-|<math>\ell>0</math>
-|<math>\ell<0</math>
-!<math>\ell>0</math>
-!<math>\ell<0</math>
-!<math>0</math>
-!<math>0</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-!<math>+\infty</math> أو <math>-\infty</math>
-|-
-|<math>\lim v_n</math>
-!<math>\ell' \neq 0</math>
-! colspan="2" |<math>0</math> و <math>v_n>0</math>  ✪
-! colspan="2" |<math>0</math> و <math>v_n<0</math>  ✪
-!<math>+\infty</math> أو <math>-\infty</math>
-!<math>0</math>
-| colspan="2" |<math>\ell'>0</math>
-! colspan="2" |<math>\ell'<0</math>
-!<math>+\infty</math> أو <math>-\infty</math>
-|-
-|<math>\lim \frac{u_n}{v_n}</math>
-|<math>\frac{\ell}{\ell'}</math>
-|<math>+\infty</math>
-!<math>-\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-!<math>0</math>
-|شكل غير محدد
-|<math>+\infty</math>
-!<math>-\infty</math>
-!<math>-\infty</math>
-|<math>+\infty</math>
-|شكل غير محدد
-|}
+نعتبر \ell و \ell' عددان حقيقيان.
+نهاية مجموع متتاليتين
+
+نهاية جداء متتاليتين
+
+نهاية خارج متتاليتين
+
 ✪ : انطلاقا من رتبة معينة
-== النهايات والترتيب ==
-== مصاديق التقارب ==
-=== الرتابة والتقارب ===
+النهايات والترتيب
+مصاديق التقارب
+الرتابة والتقارب
 ملاحظة : هذه الخاصية تبين فقط أن المتتالية متقاربة دون تحديد نهايتها.
-=== نهاية المتتالية <math>(n^r)_n</math> حيث <math>r \in \mathbb Q ^*</math> ===
+نهاية المتتالية <math>(n^r)_n</math> حيث <math>r \in \mathbb Q ^*</math>
 أمثلة :
-<math>\lim_{n \to + \infty}n^{-1/2}=0 \quad , \quad \lim_{n \to + \infty}n^{1/2}=+ \infty</math>
-=== نهاية المتتالية الهندسية <math>(q^n)_n</math> حيث <math>q \in \mathbb R^*</math> ===
-=== نهاية متتالية من نوع <math>u_{n+1}=f(u_n)</math> ===
-=== نهاية متتالية من نوع <math>v_n=f(u_n)</math> ===
-== متتاليتان متحاديتان ==
+\lim_{n \to + \infty}n^{-1/2}=0 \quad , \quad \lim_{n \to + \infty}n^{1/2}=+ \infty
+نهاية المتتالية الهندسية <math>(q^n)_n</math> حيث <math>q \in \mathbb R^*</math>
+نهاية متتالية من نوع <math>u_{n+1}=f(u_n)</math>
+نهاية متتالية من نوع <math>v_n=f(u_n)</math>
+متتاليتان متحاديتان
 مثال :
-لتكن <math>(u_n)_{n>0}</math> و <math>(v_n)_{n>0}</math> المتتاليتين المعرفتين بما يلي : <math>u_n=1- \frac{1}{n}</math> و <math>v_n =1+ \frac{1}{n}</math>
-لدينا <math>(u_n)_{n>0}</math> تزايدية و <math>(v_n)_{n>0}</math> تناقصية و <math>\lim_{n \to +\infty}(u_n-v_n)=\lim_{n \to +\infty} \left(-\frac{2}{n} \right)=0</math>
-إذن المتتاليتان <math>(u_n)_{n>0}</math> و <math>(v_n)_{n>0}</math> متحاديتان.
-== انظر أيضا ==
+لتكن (u_n)_{n>0} و (v_n)_{n>0} المتتاليتين المعرفتين بما يلي : u_n=1- \frac{1}{n} و v_n =1+ \frac{1}{n}
+لدينا (u_n)_{n>0} تزايدية و (v_n)_{n>0} تناقصية و \lim_{n \to +\infty}(u_n-v_n)=\lim_{n \to +\infty} \left(-\frac{2}{n} \right)=0
+إذن المتتاليتان (u_n)_{n>0} و (v_n)_{n>0} متحاديتان.
+انظر أيضا
 * الاشتقاق
 * التكامل
 * دراسة الدوال العددية
+
