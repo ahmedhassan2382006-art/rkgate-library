@@ -16,7 +16,7 @@
        "verses": 21835,
        "html": "books/mhyar-aldylmy.html",
        "txt": "txt/15. الشعر/مهيار الديلمي/ديوان مهيار الديلمي.txt",
-       "bytes_txt": 2223899
+       "bytes_txt": 2220872
       }
      ]
     },
@@ -31,7 +31,7 @@
        "verses": 10988,
        "html": "books/albhtry.html",
        "txt": "txt/15. الشعر/البحتري/ديوان البحتري.txt",
-       "bytes_txt": 1585086
+       "bytes_txt": 1584890
       }
      ]
     },
@@ -46,7 +46,7 @@
        "verses": 12425,
        "html": "books/khlyl-mtran.html",
        "txt": "txt/15. الشعر/خليل مطران/ديوان الخليل.txt",
-       "bytes_txt": 1849433
+       "bytes_txt": 1849377
       }
      ]
     },
@@ -61,7 +61,7 @@
        "verses": 22096,
        "html": "books/abn-alrwmy.html",
        "txt": "txt/15. الشعر/ابن الرومي/ديوان ابن الرومي.txt",
-       "bytes_txt": 2410905
+       "bytes_txt": 2410649
       }
      ]
     },
@@ -76,7 +76,7 @@
        "verses": 14623,
        "html": "books/alshryf-alrdy.html",
        "txt": "txt/15. الشعر/الشريف الرضي/ديوان الشريف الرضي.txt",
-       "bytes_txt": 1736654
+       "bytes_txt": 1736275
       }
      ]
     },
@@ -91,7 +91,7 @@
        "verses": 11133,
        "html": "books/alshryf-almrtda.html",
        "txt": "txt/15. الشعر/الشريف المرتضى/ديوان الشريف المرتضى.txt",
-       "bytes_txt": 1256165
+       "bytes_txt": 1256024
       }
      ]
     },
@@ -106,7 +106,7 @@
        "verses": 10419,
        "html": "books/jbran-khlyl-jbran.html",
        "txt": "txt/15. الشعر/جبران خليل جبران/ديوان جبران.txt",
-       "bytes_txt": 965620
+       "bytes_txt": 964836
       }
      ]
     },
@@ -121,7 +121,7 @@
        "verses": 10518,
        "html": "books/bd-alghfar-alakhrs.html",
        "txt": "txt/15. الشعر/عبد الغفار الأخرس/ديوان عبد الغفار الأخرس.txt",
-       "bytes_txt": 1083855
+       "bytes_txt": 1082453
       }
      ]
     },
@@ -136,7 +136,7 @@
        "verses": 8039,
        "html": "books/abn-nbata-almsry.html",
        "txt": "txt/15. الشعر/ابن نباتة المصري/ديوان ابن نباتة المصري.txt",
-       "bytes_txt": 813012
+       "bytes_txt": 812127
       }
      ]
     },
@@ -151,7 +151,7 @@
        "verses": 4538,
        "html": "books/alsry-alrfa.html",
        "txt": "txt/15. الشعر/السري الرفاء/ديوان السري الرفاء.txt",
-       "bytes_txt": 583402
+       "bytes_txt": 583392
       }
      ]
     },
@@ -166,7 +166,7 @@
        "verses": 4461,
        "html": "books/alfrzdq.html",
        "txt": "txt/15. الشعر/الفرزدق/ديوان الفرزدق.txt",
-       "bytes_txt": 680950
+       "bytes_txt": 680770
       }
      ]
     },
@@ -181,7 +181,7 @@
        "verses": 5227,
        "html": "books/sfy-aldyn-alhly.html",
        "txt": "txt/15. الشعر/صفي الدين الحلي/ديوان صفي الدين الحلي.txt",
-       "bytes_txt": 638114
+       "bytes_txt": 638093
       }
      ]
     },
@@ -196,7 +196,7 @@
        "verses": 4313,
        "html": "books/almtnby.html",
        "txt": "txt/15. الشعر/المتنبي/ديوان المتنبي.txt",
-       "bytes_txt": 607489
+       "bytes_txt": 607416
       }
      ]
     },
@@ -211,7 +211,7 @@
        "verses": 6020,
        "html": "books/ahmd-mhrm.html",
        "txt": "txt/15. الشعر/أحمد محرم/ديوان أحمد محرم.txt",
-       "bytes_txt": 595998
+       "bytes_txt": 595987
       }
      ]
     },
@@ -226,7 +226,7 @@
        "verses": 4293,
        "html": "books/bshar-bn-brd.html",
        "txt": "txt/15. الشعر/بشار بن برد/ديوان بشار بن برد.txt",
-       "bytes_txt": 533724
+       "bytes_txt": 533674
       }
      ]
     },
@@ -241,7 +241,7 @@
        "verses": 4635,
        "html": "books/abw-tmam.html",
        "txt": "txt/15. الشعر/أبو تمام/ديوان أبو تمام.txt",
-       "bytes_txt": 611864
+       "bytes_txt": 611820
       }
      ]
     },
@@ -256,7 +256,7 @@
        "verses": 7763,
        "html": "books/abn-hyws.html",
        "txt": "txt/15. الشعر/ابن حيوس/ديوان ابن حيوس.txt",
-       "bytes_txt": 1088460
+       "bytes_txt": 1088411
       }
      ]
     },
@@ -271,7 +271,7 @@
        "verses": 4305,
        "html": "books/alabywrdy.html",
        "txt": "txt/15. الشعر/الأبيوردي/ديوان الأبيوردي.txt",
-       "bytes_txt": 634214
+       "bytes_txt": 634194
       }
      ]
     },
@@ -286,7 +286,7 @@
        "verses": 6964,
        "html": "books/hydr-bn-slyman-alhly.html",
        "txt": "txt/15. الشعر/حيدر بن سليمان الحلي/ديوان حيدر بن سليمان الحلي.txt",
-       "bytes_txt": 717932
+       "bytes_txt": 717869
       }
      ]
     },
@@ -301,7 +301,7 @@
        "verses": 4839,
        "html": "books/aylya-abw-mady.html",
        "txt": "txt/15. الشعر/إيليا أبو ماضي/ديوان إيليا أبو ماضي.txt",
-       "bytes_txt": 472502
+       "bytes_txt": 472425
       }
      ]
     },
@@ -316,7 +316,7 @@
        "verses": 4440,
        "html": "books/abn-shykhan-alsalmy.html",
        "txt": "txt/15. الشعر/ابن شيخان السالمي/ديوان ابن شيخان السالمي.txt",
-       "bytes_txt": 526208
+       "bytes_txt": 462835
       }
      ]
     },
@@ -331,7 +331,7 @@
        "verses": 3542,
        "html": "books/mhmwd-samy-albarwdy.html",
        "txt": "txt/15. الشعر/محمود سامي البارودي/ديوان محمود سامي البارودي.txt",
-       "bytes_txt": 531875
+       "bytes_txt": 531818
       }
      ]
     },
@@ -346,7 +346,7 @@
        "verses": 4871,
        "html": "books/jryr.html",
        "txt": "txt/15. الشعر/جرير/ديوان جرير.txt",
-       "bytes_txt": 646997
+       "bytes_txt": 646974
       }
      ]
     },
@@ -361,7 +361,7 @@
        "verses": 6415,
        "html": "books/ahmd-shwqy.html",
        "txt": "txt/15. الشعر/أحمد شوقي/الشوقيات.txt",
-       "bytes_txt": 735588
+       "bytes_txt": 735458
       }
      ]
     },
@@ -376,7 +376,7 @@
        "verses": 4787,
        "html": "books/abn-darj-alqstly.html",
        "txt": "txt/15. الشعر/ابن دارج القسطلي/ديوان ابن دارج القسطلي.txt",
-       "bytes_txt": 470174
+       "bytes_txt": 470156
       }
      ]
     },
@@ -391,7 +391,7 @@
        "verses": 4438,
        "html": "books/bd-aljbar-bn-hmdys.html",
        "txt": "txt/15. الشعر/عبد الجبار بن حمديس/ديوان عبد الجبار بن حمديس.txt",
-       "bytes_txt": 493828
+       "bytes_txt": 493793
       }
      ]
     },
@@ -406,7 +406,7 @@
        "verses": 3547,
        "html": "books/albry.html",
        "txt": "txt/15. الشعر/البرعي/ديوان البرعي.txt",
-       "bytes_txt": 407778
+       "bytes_txt": 407761
       }
      ]
     },
@@ -421,7 +421,7 @@
        "verses": 3543,
        "html": "books/bdr-shakr-alsyab.html",
        "txt": "txt/15. الشعر/بدر شاكر السياب/ديوان بدر شاكر السياب.txt",
-       "bytes_txt": 388432
+       "bytes_txt": 388211
       }
      ]
     },
@@ -436,7 +436,7 @@
        "verses": 2647,
        "html": "books/alyas-abw-shbka.html",
        "txt": "txt/15. الشعر/إلياس أبو شبكة/ديوان إلياس أبو شبكة.txt",
-       "bytes_txt": 331813
+       "bytes_txt": 331805
       }
      ]
     },
@@ -451,7 +451,7 @@
        "verses": 2850,
        "html": "books/shkyb-arslan.html",
        "txt": "txt/15. الشعر/شكيب أرسلان/ديوان شكيب أرسلان.txt",
-       "bytes_txt": 409171
+       "bytes_txt": 409154
       }
      ]
     },
@@ -466,7 +466,7 @@
        "verses": 3027,
        "html": "books/abn-shhab.html",
        "txt": "txt/15. الشعر/ابن شهاب/ديوان ابن شهاب.txt",
-       "bytes_txt": 306566
+       "bytes_txt": 306552
       }
      ]
     },
@@ -481,7 +481,7 @@
        "verses": 2833,
        "html": "books/mhmd-hsn-abw-almhasn.html",
        "txt": "txt/15. الشعر/محمد حسن أبو المحاسن/ديوان محمد حسن أبو المحاسن.txt",
-       "bytes_txt": 270903
+       "bytes_txt": 270898
       }
      ]
     },
@@ -496,7 +496,7 @@
        "verses": 2945,
        "html": "books/lsan-aldyn-alkhtyb.html",
        "txt": "txt/15. الشعر/لسان الدين الخطيب/ديوان لسان الدين الخطيب.txt",
-       "bytes_txt": 307804
+       "bytes_txt": 307551
       }
      ]
     },
@@ -511,7 +511,7 @@
        "verses": 3024,
        "html": "books/ly-mhmwd-th.html",
        "txt": "txt/15. الشعر/علي محمود طه/ديوان علي محمود طه.txt",
-       "bytes_txt": 291692
+       "bytes_txt": 291640
       }
      ]
     },
@@ -526,7 +526,7 @@
        "verses": 2625,
        "html": "books/sbt-abn-altawydhy.html",
        "txt": "txt/15. الشعر/سبط ابن التعاويذي/ديوان سبط ابن التعاويذي.txt",
-       "bytes_txt": 361209
+       "bytes_txt": 361165
       }
      ]
     },
@@ -541,7 +541,7 @@
        "verses": 4510,
        "html": "books/abn-mtwq.html",
        "txt": "txt/15. الشعر/ابن معتوق/ديوان ابن معتوق.txt",
-       "bytes_txt": 624068
+       "bytes_txt": 624021
       }
      ]
     },
@@ -556,7 +556,7 @@
        "verses": 2575,
        "html": "books/abn-alkhyat.html",
        "txt": "txt/15. الشعر/ابن الخياط/ديوان ابن الخياط.txt",
-       "bytes_txt": 353826
+       "bytes_txt": 353816
       }
      ]
     },
@@ -571,7 +571,7 @@
        "verses": 4620,
        "html": "books/abn-han-alandlsy.html",
        "txt": "txt/15. الشعر/ابن هانئ الأندلسي/ديوان ابن هانئ الأندلسي.txt",
-       "bytes_txt": 552150
+       "bytes_txt": 552036
       }
      ]
     },
@@ -586,7 +586,7 @@
        "verses": 2500,
        "html": "books/bd-alghny-alnablsy.html",
        "txt": "txt/15. الشعر/عبد الغني النابلسي/ديوان عبد الغني النابلسي.txt",
-       "bytes_txt": 233356
+       "bytes_txt": 233322
       }
      ]
     },
@@ -601,7 +601,7 @@
        "verses": 1936,
        "html": "books/mhyy-aldyn-bn-rby.html",
        "txt": "txt/15. الشعر/محيي الدين بن عربي/ديوان محيي الدين بن عربي.txt",
-       "bytes_txt": 212796
+       "bytes_txt": 212781
       }
      ]
     },
@@ -616,7 +616,7 @@
        "verses": 2686,
        "html": "books/abrahym-bn-qys.html",
        "txt": "txt/15. الشعر/إبراهيم بن قيس/ديوان إبراهيم بن قيس.txt",
-       "bytes_txt": 277792
+       "bytes_txt": 277789
       }
      ]
     },
@@ -631,7 +631,7 @@
        "verses": 2301,
        "html": "books/ly-bn-mhmd-althamy.html",
        "txt": "txt/15. الشعر/علي بن محمد التهامي/ديوان علي بن محمد التهامي.txt",
-       "bytes_txt": 241888
+       "bytes_txt": 241872
       }
      ]
     },
@@ -646,7 +646,7 @@
        "verses": 3012,
        "html": "books/ly-aljarm.html",
        "txt": "txt/15. الشعر/علي الجارم/ديوان علي الجارم.txt",
-       "bytes_txt": 391662
+       "bytes_txt": 391614
       }
      ]
     },
@@ -661,7 +661,7 @@
        "verses": 2120,
        "html": "books/mhmd-bn-thymyn.html",
        "txt": "txt/15. الشعر/محمد بن عثيمين/ديوان محمد بن عثيمين.txt",
-       "bytes_txt": 312360
+       "bytes_txt": 312354
       }
      ]
     },
@@ -676,7 +676,7 @@
        "verses": 3702,
        "html": "books/dhw-alrma.html",
        "txt": "txt/15. الشعر/ذو الرمة/ديوان ذو الرمة.txt",
-       "bytes_txt": 547717
+       "bytes_txt": 547689
       }
      ]
     },
@@ -691,7 +691,7 @@
        "verses": 1996,
        "html": "books/alasha.html",
        "txt": "txt/15. الشعر/الأعشى/ديوان الأعشى.txt",
-       "bytes_txt": 254724
+       "bytes_txt": 254672
       }
      ]
     },
@@ -706,7 +706,7 @@
        "verses": 1592,
        "html": "books/abw-alqasm-alshaby.html",
        "txt": "txt/15. الشعر/أبو القاسم الشابي/ديوان أبو القاسم الشابي.txt",
-       "bytes_txt": 223048
+       "bytes_txt": 222952
       }
      ]
     },
@@ -721,7 +721,7 @@
        "verses": 2061,
        "html": "books/bd-allh-alkhfajy.html",
        "txt": "txt/15. الشعر/عبد الله الخفاجي/ديوان عبد الله الخفاجي.txt",
-       "bytes_txt": 274935
+       "bytes_txt": 274924
       }
      ]
     },
@@ -736,7 +736,7 @@
        "verses": 2224,
        "html": "books/abn-mswm-almdny.html",
        "txt": "txt/15. الشعر/ابن معصوم المدني/ديوان ابن معصوم المدني.txt",
-       "bytes_txt": 245113
+       "bytes_txt": 245053
       }
      ]
     },
@@ -751,7 +751,7 @@
        "verses": 2228,
        "html": "books/ahmd-fars-alshdyaq.html",
        "txt": "txt/15. الشعر/أحمد فارس الشدياق/ديوان أحمد فارس الشدياق.txt",
-       "bytes_txt": 210367
+       "bytes_txt": 210366
       }
      ]
     },
@@ -766,7 +766,7 @@
        "verses": 2664,
        "html": "books/mrwf-alrsafy.html",
        "txt": "txt/15. الشعر/معروف الرصافي/ديوان معروف الرصافي.txt",
-       "bytes_txt": 272494
+       "bytes_txt": 272475
       }
      ]
     },
@@ -781,7 +781,7 @@
        "verses": 1846,
        "html": "books/abn-mshrf.html",
        "txt": "txt/15. الشعر/ابن مشرف/ديوان ابن مشرف.txt",
-       "bytes_txt": 189327
+       "bytes_txt": 189324
       }
      ]
     },
@@ -796,7 +796,7 @@
        "verses": 2153,
        "html": "books/zky-mbark.html",
        "txt": "txt/15. الشعر/زكي مبارك/ديوان زكي مبارك.txt",
-       "bytes_txt": 211955
+       "bytes_txt": 211947
       }
      ]
     },
@@ -811,7 +811,7 @@
        "verses": 1490,
        "html": "books/alakhtl.html",
        "txt": "txt/15. الشعر/الأخطل/ديوان الأخطل.txt",
-       "bytes_txt": 191009
+       "bytes_txt": 190961
       }
      ]
     },
@@ -826,7 +826,7 @@
        "verses": 2158,
        "html": "books/mad-aldyn-alasbhany.html",
        "txt": "txt/15. الشعر/عماد الدين الأصبهاني/ديوان عماد الدين الأصبهاني.txt",
-       "bytes_txt": 202487
+       "bytes_txt": 202482
       }
      ]
     },
@@ -841,7 +841,7 @@
        "verses": 1348,
        "html": "books/abn-almtz.html",
        "txt": "txt/15. الشعر/ابن المعتز/ديوان ابن المعتز.txt",
-       "bytes_txt": 156668
+       "bytes_txt": 156665
       }
      ]
     },
@@ -856,7 +856,7 @@
        "verses": 1420,
        "html": "books/alhbl.html",
        "txt": "txt/15. الشعر/الهبل/ديوان الهبل.txt",
-       "bytes_txt": 145451
+       "bytes_txt": 145310
       }
      ]
     },
@@ -871,7 +871,7 @@
        "verses": 1593,
        "html": "books/abn-zydwn.html",
        "txt": "txt/15. الشعر/ابن زيدون/ديوان ابن زيدون.txt",
-       "bytes_txt": 216222
+       "bytes_txt": 216207
       }
      ]
     },
@@ -886,7 +886,7 @@
        "verses": 1163,
        "html": "books/kthyr-za.html",
        "txt": "txt/15. الشعر/كثير عزة/ديوان كثير عزة.txt",
-       "bytes_txt": 157546
+       "bytes_txt": 157541
       }
      ]
     },
@@ -901,7 +901,7 @@
        "verses": 1333,
        "html": "books/sry-alghwany.html",
        "txt": "txt/15. الشعر/صريع الغواني/ديوان صريع الغواني.txt",
-       "bytes_txt": 186800
+       "bytes_txt": 186797
       }
      ]
     },
@@ -916,7 +916,7 @@
        "verses": 948,
        "html": "books/mstfa-sadq-alrafy.html",
        "txt": "txt/15. الشعر/مصطفى صادق الرافعي/ديوان مصطفى صادق الرافعي.txt",
-       "bytes_txt": 106543
+       "bytes_txt": 106542
       }
      ]
     },
@@ -931,7 +931,7 @@
        "verses": 1120,
        "html": "books/abwalla-almry.html",
        "txt": "txt/15. الشعر/أبوالعلاء المعري/ديوان أبوالعلاء المعري.txt",
-       "bytes_txt": 137689
+       "bytes_txt": 137685
       }
      ]
     },
@@ -946,7 +946,7 @@
        "verses": 3605,
        "html": "books/albwsyry.html",
        "txt": "txt/15. الشعر/البوصيري/ديوان البوصيري.txt",
-       "bytes_txt": 454704
+       "bytes_txt": 454675
       }
      ]
     },
@@ -976,7 +976,7 @@
        "verses": 2085,
        "html": "books/abn-zmrk.html",
        "txt": "txt/15. الشعر/ابن زمرك/ديوان ابن زمرك.txt",
-       "bytes_txt": 208421
+       "bytes_txt": 208416
       }
      ]
     },
@@ -991,7 +991,7 @@
        "verses": 1061,
        "html": "books/abn-mqbl.html",
        "txt": "txt/15. الشعر/ابن مقبل/ديوان ابن مقبل.txt",
-       "bytes_txt": 158078
+       "bytes_txt": 158073
       }
      ]
     },
@@ -1006,7 +1006,7 @@
        "verses": 1448,
        "html": "books/abw-fras-alhmdany.html",
        "txt": "txt/15. الشعر/أبو فراس الحمداني/ديوان أبو فراس الحمداني.txt",
-       "bytes_txt": 191437
+       "bytes_txt": 191100
       }
      ]
     },
@@ -1021,7 +1021,7 @@
        "verses": 848,
        "html": "books/khlyl-alkhwry.html",
        "txt": "txt/15. الشعر/خليل الخوري/ديوان خليل الخوري.txt",
-       "bytes_txt": 117746
+       "bytes_txt": 117740
       }
      ]
     },
@@ -1036,7 +1036,7 @@
        "verses": 781,
        "html": "books/abw-nwas.html",
        "txt": "txt/15. الشعر/أبو نواس/ديوان أبو نواس.txt",
-       "bytes_txt": 100743
+       "bytes_txt": 100646
       }
      ]
     },
@@ -1051,7 +1051,7 @@
        "verses": 1591,
        "html": "books/abrahym-najy.html",
        "txt": "txt/15. الشعر/إبراهيم ناجي/ديوان إبراهيم ناجي.txt",
-       "bytes_txt": 156404
+       "bytes_txt": 156400
       }
      ]
     },
@@ -1066,7 +1066,7 @@
        "verses": 1258,
        "html": "books/amyn-tqy-aldyn.html",
        "txt": "txt/15. الشعر/أمين تقي الدين/ديوان أمين تقي الدين.txt",
-       "bytes_txt": 116926
+       "bytes_txt": 116916
       }
      ]
     },
@@ -1081,7 +1081,7 @@
        "verses": 2557,
        "html": "books/abw-mslm-albhlany-almany.html",
        "txt": "txt/15. الشعر/أبو مسلم البهلاني العماني/ديوان أبو مسلم البهلاني العماني.txt",
-       "bytes_txt": 253585
+       "bytes_txt": 249856
       }
      ]
     },
@@ -1096,7 +1096,7 @@
        "verses": 1051,
        "html": "books/alray-alnmyry.html",
        "txt": "txt/15. الشعر/الراعي النميري/ديوان الراعي النميري.txt",
-       "bytes_txt": 148021
+       "bytes_txt": 147979
       }
      ]
     },
@@ -1111,7 +1111,7 @@
        "verses": 844,
        "html": "books/bha-aldyn-zhyr.html",
        "txt": "txt/15. الشعر/بهاء الدين زهير/ديوان بهاء الدين زهير.txt",
-       "bytes_txt": 107107
+       "bytes_txt": 107104
       }
      ]
     },
@@ -1126,7 +1126,7 @@
        "verses": 1052,
        "html": "books/wdy-ql.html",
        "txt": "txt/15. الشعر/وديع عقل/ديوان وديع عقل.txt",
-       "bytes_txt": 102031
+       "bytes_txt": 102032
       }
      ]
     },
@@ -1141,7 +1141,7 @@
        "verses": 1024,
        "html": "books/abn-shl-alandlsy.html",
        "txt": "txt/15. الشعر/ابن سهل الأندلسي/ديوان ابن سهل الأندلسي.txt",
-       "bytes_txt": 125216
+       "bytes_txt": 125178
       }
      ]
     },
@@ -1156,7 +1156,7 @@
        "verses": 737,
        "html": "books/mr-abn-aby-rbya.html",
        "txt": "txt/15. الشعر/عمر ابن أبي ربيعة/ديوان عمر ابن أبي ربيعة.txt",
-       "bytes_txt": 103972
+       "bytes_txt": 103971
       }
      ]
     },
@@ -1171,7 +1171,7 @@
        "verses": 796,
        "html": "books/abrahym-bn-bd-alqadr-alr-y-ahy.html",
        "txt": "txt/15. الشعر/إبراهيم بن عبد القادر الرِّيَاحي/ديوان إبراهيم بن عبد القادر الرِّيَاحي.txt",
-       "bytes_txt": 95748
+       "bytes_txt": 95741
       }
      ]
     },
@@ -1186,7 +1186,7 @@
        "verses": 1084,
        "html": "books/mhmd-aqbal.html",
        "txt": "txt/15. الشعر/محمد إقبال/ديوان محمد إقبال.txt",
-       "bytes_txt": 96227
+       "bytes_txt": 96224
       }
      ]
     },
@@ -1201,7 +1201,7 @@
        "verses": 813,
        "html": "books/rshyd-aywb.html",
        "txt": "txt/15. الشعر/رشيد أيوب/ديوان رشيد أيوب.txt",
-       "bytes_txt": 96499
+       "bytes_txt": 96498
       }
      ]
     },
@@ -1231,7 +1231,7 @@
        "verses": 730,
        "html": "books/alnabgha-aldhbyany.html",
        "txt": "txt/15. الشعر/النابغة الذبياني/ديوان النابغة الذبياني.txt",
-       "bytes_txt": 101656
+       "bytes_txt": 101650
       }
      ]
     },
@@ -1246,7 +1246,7 @@
        "verses": 1130,
        "html": "books/rfaa-althtawy.html",
        "txt": "txt/15. الشعر/رفاعة الطهطاوي/ديوان رفاعة الطهطاوي.txt",
-       "bytes_txt": 109270
+       "bytes_txt": 109267
       }
      ]
     },
@@ -1261,7 +1261,7 @@
        "verses": 1255,
        "html": "books/altrmah.html",
        "txt": "txt/15. الشعر/الطرماح/ديوان الطرماح.txt",
-       "bytes_txt": 170506
+       "bytes_txt": 170500
       }
      ]
     },
@@ -1276,7 +1276,7 @@
        "verses": 955,
        "html": "books/kshajm.html",
        "txt": "txt/15. الشعر/كشاجم/ديوان كشاجم.txt",
-       "bytes_txt": 105755
+       "bytes_txt": 105735
       }
      ]
     },
@@ -1291,7 +1291,7 @@
        "verses": 881,
        "html": "books/abrahym-alyazjy.html",
        "txt": "txt/15. الشعر/إبراهيم اليازجي/ديوان إبراهيم اليازجي.txt",
-       "bytes_txt": 87808
+       "bytes_txt": 87809
       }
      ]
     },
@@ -1306,7 +1306,7 @@
        "verses": 982,
        "html": "books/abrahym-bd-alqadr-almazny.html",
        "txt": "txt/15. الشعر/إبراهيم عبد القادر المازني/ديوان إبراهيم عبد القادر المازني.txt",
-       "bytes_txt": 97757
+       "bytes_txt": 97758
       }
      ]
     },
@@ -1321,7 +1321,7 @@
        "verses": 805,
        "html": "books/lbyd-bn-rbya-alamry.html",
        "txt": "txt/15. الشعر/لبيد بن ربيعة العامري/ديوان لبيد بن ربيعة العامري.txt",
-       "bytes_txt": 108343
+       "bytes_txt": 108336
       }
      ]
     },
@@ -1336,7 +1336,7 @@
        "verses": 565,
        "html": "books/alshab-alzryf.html",
        "txt": "txt/15. الشعر/الشاب الظريف/ديوان الشاب الظريف.txt",
-       "bytes_txt": 77733
+       "bytes_txt": 77731
       }
      ]
     },
@@ -1351,7 +1351,7 @@
        "verses": 2400,
        "html": "books/abn-alfard.html",
        "txt": "txt/15. الشعر/ابن الفارض/ديوان ابن الفارض.txt",
-       "bytes_txt": 312315
+       "bytes_txt": 312259
       }
      ]
     },
@@ -1366,7 +1366,7 @@
        "verses": 1182,
        "html": "books/ly-bn-aljhm.html",
        "txt": "txt/15. الشعر/علي بن الجهم/ديوان علي بن الجهم.txt",
-       "bytes_txt": 154490
+       "bytes_txt": 154491
       }
      ]
     },
@@ -1381,7 +1381,7 @@
        "verses": 1373,
        "html": "books/alnabgha-alshybany.html",
        "txt": "txt/15. الشعر/النابغة الشيباني/ديوان النابغة الشيباني.txt",
-       "bytes_txt": 153867
+       "bytes_txt": 153795
       }
      ]
     },
@@ -1396,7 +1396,7 @@
        "verses": 479,
        "html": "books/bshr-bn-a-by-khaz-m.html",
        "txt": "txt/15. الشعر/بشرُ بنُ أَبي خازِم/ديوان بشرُ بنُ أَبي خازِم.txt",
-       "bytes_txt": 66020
+       "bytes_txt": 66017
       }
      ]
     },
@@ -1411,7 +1411,7 @@
        "verses": 1150,
        "html": "books/asama-bn-mnqdh.html",
        "txt": "txt/15. الشعر/أسامة بن منقذ/ديوان أسامة بن منقذ.txt",
-       "bytes_txt": 137711
+       "bytes_txt": 137702
       }
      ]
     },
@@ -1426,7 +1426,7 @@
        "verses": 707,
        "html": "books/abn-nyn.html",
        "txt": "txt/15. الشعر/ابن عنين/ديوان ابن عنين.txt",
-       "bytes_txt": 81626
+       "bytes_txt": 81620
       }
      ]
     },
@@ -1441,7 +1441,7 @@
        "verses": 507,
        "html": "books/asha-altymwrya.html",
        "txt": "txt/15. الشعر/عائشة التيمورية/ديوان عائشة التيمورية.txt",
-       "bytes_txt": 63156
+       "bytes_txt": 63155
       }
      ]
     },
@@ -1456,7 +1456,7 @@
        "verses": 557,
        "html": "books/alkh-bz-a-rzy.html",
        "txt": "txt/15. الشعر/الخُبز أَرزي/ديوان الخُبز أَرزي.txt",
-       "bytes_txt": 62761
+       "bytes_txt": 62762
       }
      ]
     },
@@ -1471,7 +1471,7 @@
        "verses": 575,
        "html": "books/abrahym-mrzwq.html",
        "txt": "txt/15. الشعر/إبراهيم مرزوق/ديوان إبراهيم مرزوق.txt",
-       "bytes_txt": 55428
+       "bytes_txt": 55429
       }
      ]
     },
@@ -1486,7 +1486,7 @@
        "verses": 492,
        "html": "books/abn-alnbyh.html",
        "txt": "txt/15. الشعر/ابن النبيه/ديوان ابن النبيه.txt",
-       "bytes_txt": 49834
+       "bytes_txt": 49791
       }
      ]
     },
@@ -1501,7 +1501,7 @@
        "verses": 506,
        "html": "books/hafz-abrahym.html",
        "txt": "txt/15. الشعر/حافظ إبراهيم/ديوان حافظ إبراهيم.txt",
-       "bytes_txt": 65479
+       "bytes_txt": 65476
       }
      ]
     },
@@ -1516,7 +1516,7 @@
        "verses": 407,
        "html": "books/alwawa-aldmshqy.html",
        "txt": "txt/15. الشعر/الوأواء الدمشقي/ديوان الوأواء الدمشقي.txt",
-       "bytes_txt": 54785
+       "bytes_txt": 54782
       }
      ]
     },
@@ -1531,7 +1531,7 @@
        "verses": 614,
        "html": "books/bdy-alzman-alhmdhany.html",
        "txt": "txt/15. الشعر/بديع الزمان الهمذاني/ديوان بديع الزمان الهمذاني.txt",
-       "bytes_txt": 60338
+       "bytes_txt": 60325
       }
      ]
     },
@@ -1546,7 +1546,7 @@
        "verses": 653,
        "html": "books/abn-dryd.html",
        "txt": "txt/15. الشعر/ابن دريد/ديوان ابن دريد.txt",
-       "bytes_txt": 85263
+       "bytes_txt": 85248
       }
      ]
     },
@@ -1576,7 +1576,7 @@
        "verses": 558,
        "html": "books/rwa-bn-adhyna.html",
        "txt": "txt/15. الشعر/عروة بن أذينة/ديوان عروة بن أذينة.txt",
-       "bytes_txt": 67725
+       "bytes_txt": 67715
       }
      ]
     },
@@ -1606,7 +1606,7 @@
        "verses": 447,
        "html": "books/abrahym-almndhr.html",
        "txt": "txt/15. الشعر/إبراهيم المنذر/ديوان إبراهيم المنذر.txt",
-       "bytes_txt": 46418
+       "bytes_txt": 46415
       }
      ]
     },
@@ -1621,7 +1621,7 @@
        "verses": 519,
        "html": "books/albakhrzy.html",
        "txt": "txt/15. الشعر/الباخرزي/ديوان الباخرزي.txt",
-       "bytes_txt": 63347
+       "bytes_txt": 63040
       }
      ]
     },
@@ -1636,7 +1636,7 @@
        "verses": 427,
        "html": "books/mstfa-ltfy-almnflwty.html",
        "txt": "txt/15. الشعر/مصطفى لطفي المنفلوطي/ديوان مصطفى لطفي المنفلوطي.txt",
-       "bytes_txt": 50123
+       "bytes_txt": 50124
       }
      ]
     },
@@ -1651,7 +1651,7 @@
        "verses": 326,
        "html": "books/alhtya.html",
        "txt": "txt/15. الشعر/الحطيئة/ديوان الحطيئة.txt",
-       "bytes_txt": 41695
+       "bytes_txt": 41687
       }
      ]
     },
@@ -1666,7 +1666,7 @@
        "verses": 500,
        "html": "books/abw-ashaq-alalbyry.html",
        "txt": "txt/15. الشعر/أبو إسحاق الألبيري/ديوان أبو إسحاق الألبيري.txt",
-       "bytes_txt": 49915
+       "bytes_txt": 49912
       }
      ]
     },
@@ -1681,7 +1681,7 @@
        "verses": 423,
        "html": "books/alshmakh-bn-drar.html",
        "txt": "txt/15. الشعر/الشماخ بن ضرار/ديوان الشماخ بن ضرار.txt",
-       "bytes_txt": 53385
+       "bytes_txt": 53277
       }
      ]
     },
@@ -1696,7 +1696,7 @@
        "verses": 403,
        "html": "books/zhyr-bn-aby-slma.html",
        "txt": "txt/15. الشعر/زهير بن أبي سلمى/ديوان زهير بن أبي سلمى.txt",
-       "bytes_txt": 57776
+       "bytes_txt": 57770
       }
      ]
     },
@@ -1711,7 +1711,7 @@
        "verses": 521,
        "html": "books/bd-allh-fkry.html",
        "txt": "txt/15. الشعر/عبد الله فكري/ديوان عبد الله فكري.txt",
-       "bytes_txt": 53530
+       "bytes_txt": 53529
       }
      ]
     },
@@ -1726,7 +1726,7 @@
        "verses": 461,
        "html": "books/nwr-aldyn-alsalmy.html",
        "txt": "txt/15. الشعر/نور الدين السالمي/ديوان نور الدين السالمي.txt",
-       "bytes_txt": 39460
+       "bytes_txt": 39457
       }
      ]
     },
@@ -1741,7 +1741,7 @@
        "verses": 502,
        "html": "books/abn-alzqaq-alblnsy.html",
        "txt": "txt/15. الشعر/ابن الزقاق البلنسي/ديوان ابن الزقاق البلنسي.txt",
-       "bytes_txt": 51777
+       "bytes_txt": 51763
       }
      ]
     },
@@ -1756,7 +1756,7 @@
        "verses": 261,
        "html": "books/abw-alfdl-bn-alahnf.html",
        "txt": "txt/15. الشعر/أبو الفضل بن الأحنف/ديوان أبو الفضل بن الأحنف.txt",
-       "bytes_txt": 34045
+       "bytes_txt": 34038
       }
      ]
     },
@@ -1771,7 +1771,7 @@
        "verses": 289,
        "html": "books/alrsafy-alblnsy.html",
        "txt": "txt/15. الشعر/الرصافي البلنسي/ديوان الرصافي البلنسي.txt",
-       "bytes_txt": 35711
+       "bytes_txt": 35708
       }
      ]
     },
@@ -1786,7 +1786,7 @@
        "verses": 287,
        "html": "books/mhmd-abw-alla.html",
        "txt": "txt/15. الشعر/محمد أبو العلا/ديوان محمد أبو العلا.txt",
-       "bytes_txt": 30032
+       "bytes_txt": 30030
       }
      ]
     },
@@ -1801,7 +1801,7 @@
        "verses": 398,
        "html": "books/mstfa-whby-altl-rar.html",
        "txt": "txt/15. الشعر/مصطفى وهبي التل (عرار)/ديوان مصطفى وهبي التل (عرار).txt",
-       "bytes_txt": 38116
+       "bytes_txt": 38112
       }
      ]
     },
@@ -1816,7 +1816,7 @@
        "verses": 380,
        "html": "books/amr-alqys.html",
        "txt": "txt/15. الشعر/امرؤ القيس/ديوان امرؤ القيس.txt",
-       "bytes_txt": 52543
+       "bytes_txt": 52542
       }
      ]
     },
@@ -1831,7 +1831,7 @@
        "verses": 397,
        "html": "books/abrahym-alamly.html",
        "txt": "txt/15. الشعر/إبراهيم العاملي/ديوان إبراهيم العاملي.txt",
-       "bytes_txt": 40887
+       "bytes_txt": 40888
       }
      ]
     },
@@ -1846,7 +1846,7 @@
        "verses": 236,
        "html": "books/bd-alqadr-aljylany.html",
        "txt": "txt/15. الشعر/عبد القادر الجيلاني/ديوان عبد القادر الجيلاني.txt",
-       "bytes_txt": 39922
+       "bytes_txt": 39921
       }
      ]
     },
@@ -1861,7 +1861,7 @@
        "verses": 443,
        "html": "books/alsyd-alhmyry.html",
        "txt": "txt/15. الشعر/السيد الحميري/ديوان السيد الحميري.txt",
-       "bytes_txt": 42421
+       "bytes_txt": 42420
       }
      ]
     },
@@ -1876,7 +1876,7 @@
        "verses": 263,
        "html": "books/ntra-bn-shdad.html",
        "txt": "txt/15. الشعر/عنترة بن شداد/ديوان عنترة بن شداد.txt",
-       "bytes_txt": 33094
+       "bytes_txt": 33089
       }
      ]
     },
@@ -1906,7 +1906,7 @@
        "verses": 189,
        "html": "books/abw-altahya.html",
        "txt": "txt/15. الشعر/أبو العتاهية/ديوان أبو العتاهية.txt",
-       "bytes_txt": 26981
+       "bytes_txt": 26979
       }
      ]
     },
@@ -1921,7 +1921,7 @@
        "verses": 200,
        "html": "books/jmyl-bthyna.html",
        "txt": "txt/15. الشعر/جميل بثينة/ديوان جميل بثينة.txt",
-       "bytes_txt": 25143
+       "bytes_txt": 25144
       }
      ]
     },
@@ -1936,7 +1936,7 @@
        "verses": 195,
        "html": "books/wrda-alyazjy.html",
        "txt": "txt/15. الشعر/وردة اليازجي/ديوان وردة اليازجي.txt",
-       "bytes_txt": 23738
+       "bytes_txt": 23739
       }
      ]
     },
@@ -1951,7 +1951,7 @@
        "verses": 394,
        "html": "books/abrahym-alaswd.html",
        "txt": "txt/15. الشعر/ابراهيم الأسود/ديوان ابراهيم الأسود.txt",
-       "bytes_txt": 40480
+       "bytes_txt": 40467
       }
      ]
     },
@@ -1966,7 +1966,7 @@
        "verses": 361,
        "html": "books/alhdad-alqysy.html",
        "txt": "txt/15. الشعر/الحداد القيسي/ديوان الحداد القيسي.txt",
-       "bytes_txt": 44577
+       "bytes_txt": 44572
       }
      ]
     },
@@ -1981,7 +1981,7 @@
        "verses": 253,
        "html": "books/hdba-bn-alkhshrm.html",
        "txt": "txt/15. الشعر/هدبة بن الخشرم/ديوان هدبة بن الخشرم.txt",
-       "bytes_txt": 36841
+       "bytes_txt": 36840
       }
      ]
     },
@@ -1996,7 +1996,7 @@
        "verses": 270,
        "html": "books/khlf-alahmr.html",
        "txt": "txt/15. الشعر/خلف الأحمر/ديوان خلف الأحمر.txt",
-       "bytes_txt": 33769
+       "bytes_txt": 33768
       }
      ]
     },
@@ -2011,7 +2011,7 @@
        "verses": 294,
        "html": "books/abrahym-atymsh.html",
        "txt": "txt/15. الشعر/إبراهيم أطيمش/ديوان إبراهيم أطيمش.txt",
-       "bytes_txt": 28931
+       "bytes_txt": 28932
       }
      ]
     },
@@ -2026,7 +2026,7 @@
        "verses": 272,
        "html": "books/abzwn-almany.html",
        "txt": "txt/15. الشعر/أبزون العماني/ديوان أبزون العماني.txt",
-       "bytes_txt": 30539
+       "bytes_txt": 30538
       }
      ]
     },
@@ -2041,7 +2041,7 @@
        "verses": 276,
        "html": "books/abrahym-alasta.html",
        "txt": "txt/15. الشعر/إبراهيم الأسطى/ديوان إبراهيم الأسطى.txt",
-       "bytes_txt": 24223
+       "bytes_txt": 24221
       }
      ]
     },
@@ -2056,7 +2056,7 @@
        "verses": 180,
        "html": "books/hatm-altay.html",
        "txt": "txt/15. الشعر/حاتم الطائي/ديوان حاتم الطائي.txt",
-       "bytes_txt": 23501
+       "bytes_txt": 23502
       }
      ]
     },
@@ -2071,7 +2071,7 @@
        "verses": 117,
        "html": "books/fyf-aldyn-altlmsany.html",
        "txt": "txt/15. الشعر/عفيف الدين التلمساني/ديوان عفيف الدين التلمساني.txt",
-       "bytes_txt": 20021
+       "bytes_txt": 20020
       }
      ]
     },
@@ -2086,7 +2086,7 @@
        "verses": 348,
        "html": "books/wlym-shksbyr.html",
        "txt": "txt/15. الشعر/وليم شكسبير/ديوان وليم شكسبير.txt",
-       "bytes_txt": 153763
+       "bytes_txt": 153744
       }
      ]
     },
@@ -2101,7 +2101,7 @@
        "verses": 237,
        "html": "books/tfyl-alghnwy.html",
        "txt": "txt/15. الشعر/طفيل الغنوي/ديوان طفيل الغنوي.txt",
-       "bytes_txt": 33074
+       "bytes_txt": 33061
       }
      ]
     },
@@ -2116,7 +2116,7 @@
        "verses": 262,
        "html": "books/abn-khfaja.html",
        "txt": "txt/15. الشعر/ابن خفاجة/ديوان ابن خفاجة.txt",
-       "bytes_txt": 33541
+       "bytes_txt": 33537
       }
      ]
     },
@@ -2131,7 +2131,7 @@
        "verses": 168,
        "html": "books/alahws.html",
        "txt": "txt/15. الشعر/الأحوص/ديوان الأحوص.txt",
-       "bytes_txt": 25374
+       "bytes_txt": 25373
       }
      ]
     },
@@ -2146,7 +2146,7 @@
        "verses": 211,
        "html": "books/abw-alshys-mhmd.html",
        "txt": "txt/15. الشعر/أبو الشيص محمد/ديوان أبو الشيص محمد.txt",
-       "bytes_txt": 24729
+       "bytes_txt": 24727
       }
      ]
     },
@@ -2161,7 +2161,7 @@
        "verses": 200,
        "html": "books/syd-qtb.html",
        "txt": "txt/15. الشعر/سيد قطب/ديوان سيد قطب.txt",
-       "bytes_txt": 20896
+       "bytes_txt": 20882
       }
      ]
     },
@@ -2176,7 +2176,7 @@
        "verses": 284,
        "html": "books/mrwan-abn-aby-hfsa.html",
        "txt": "txt/15. الشعر/مروان ابن أبي حفصة/ديوان مروان ابن أبي حفصة.txt",
-       "bytes_txt": 36157
+       "bytes_txt": 36153
       }
      ]
     },
@@ -2191,7 +2191,7 @@
        "verses": 213,
        "html": "books/abn-shhyd.html",
        "txt": "txt/15. الشعر/ابن شهيد/ديوان ابن شهيد.txt",
-       "bytes_txt": 19729
+       "bytes_txt": 19721
       }
      ]
     },
@@ -2206,7 +2206,7 @@
        "verses": 176,
        "html": "books/almhlhl-bn-rbya-alzyr.html",
        "txt": "txt/15. الشعر/المهلهل بن ربيعة - الزير/ديوان المهلهل بن ربيعة - الزير.txt",
-       "bytes_txt": 23327
+       "bytes_txt": 23328
       }
      ]
     }
@@ -2225,7 +2225,7 @@
        "units": "باب",
        "html": "books/p-qss-atfal-mtnwa.html",
        "txt": "txt/14. متنوع/قصص/قصص أطفال متنوعة.txt",
-       "bytes_txt": 125189
+       "bytes_txt": 125188
       },
       {
        "title": "قصص أدبية قصيرة",
@@ -2234,7 +2234,7 @@
        "units": "باب",
        "html": "books/p-qss-adbya-qsyra.html",
        "txt": "txt/14. متنوع/قصص/قصص أدبية قصيرة.txt",
-       "bytes_txt": 70550
+       "bytes_txt": 70551
       },
       {
        "title": "الزير سالم",
@@ -2243,7 +2243,7 @@
        "units": "باب",
        "html": "books/p-alzyr-salm.html",
        "txt": "txt/14. متنوع/قصص/الزير سالم.txt",
-       "bytes_txt": 287589
+       "bytes_txt": 287547
       }
      ]
     }
@@ -2262,7 +2262,7 @@
        "units": "باب",
        "html": "books/p-aldsatyr-alwtnya.html",
        "txt": "txt/11. القانون/الدساتير الوطنية/الدساتير الوطنية.txt",
-       "bytes_txt": 4061291
+       "bytes_txt": 4013461
       }
      ]
     },
@@ -2276,7 +2276,7 @@
        "units": "باب",
        "html": "books/p-nsws-qanwn-mjls-aldwla-msr.html",
        "txt": "txt/11. القانون/القانون العام/نصوص قانون مجلس الدولة (مصر).txt",
-       "bytes_txt": 133163
+       "bytes_txt": 132916
       },
       {
        "title": "دستور اليمن",
@@ -2285,7 +2285,7 @@
        "units": "باب",
        "html": "books/p-dstwr-alymn.html",
        "txt": "txt/11. القانون/القانون العام/دستور اليمن.txt",
-       "bytes_txt": 72750
+       "bytes_txt": 72682
       },
       {
        "title": "قانون اجراءات اتهام ومحاكمة شاغلي وظائف السلطة التنفيذية العليا (اليمن)",
@@ -2294,7 +2294,7 @@
        "units": "باب",
        "html": "books/p-qanwn-ajraat-atham-wmhakma-shaghly-wzaf-alslta-altnfydhya-allya-alymn.html",
        "txt": "txt/11. القانون/القانون العام/قانون اجراءات اتهام ومحاكمة شاغلي وظائف السلطة التنفيذية العليا (اليمن).txt",
-       "bytes_txt": 15885
+       "bytes_txt": 15862
       },
       {
        "title": "قانون الإجراءات الجزائية العسكرية (اليمن)",
@@ -2303,7 +2303,7 @@
        "units": "باب",
        "html": "books/p-qanwn-alajraat-aljzaya-alskrya-alymn.html",
        "txt": "txt/11. القانون/القانون العام/قانون الإجراءات الجزائية العسكرية (اليمن).txt",
-       "bytes_txt": 46295
+       "bytes_txt": 46264
       },
       {
        "title": "قانون حقوق الطفل (اليمن)",
@@ -2312,7 +2312,7 @@
        "units": "باب",
        "html": "books/p-qanwn-hqwq-altfl-alymn.html",
        "txt": "txt/11. القانون/القانون العام/قانون حقوق الطفل (اليمن).txt",
-       "bytes_txt": 72740
+       "bytes_txt": 72636
       },
       {
        "title": "قانون رقم 15 لسنة 2012 (اليمن) بشأن حق المؤلف والحقوق المجاورة",
@@ -2321,7 +2321,7 @@
        "units": "باب",
        "html": "books/p-qanwn-rqm-15-lsna-2012-alymn-bshan-hq-almlf-walhqwq-almjawra.html",
        "txt": "txt/11. القانون/القانون العام/قانون رقم 15 لسنة 2012 (اليمن) بشأن حق المؤلف والحقوق المجاورة.txt",
-       "bytes_txt": 60389
+       "bytes_txt": 60233
       },
       {
        "title": "أمر ملكي أ",
@@ -2330,7 +2330,7 @@
        "units": "باب",
        "html": "books/p-amr-mlky-a.html",
        "txt": "txt/11. القانون/القانون العام/أمر ملكي أ.txt",
-       "bytes_txt": 63394
+       "bytes_txt": 63392
       },
       {
        "title": "قانون رقم 25 لسنة 1990 (اليمن) بشأن الصحافة والمطبوعات",
@@ -2339,7 +2339,7 @@
        "units": "باب",
        "html": "books/p-qanwn-rqm-25-lsna-1990-alymn-bshan-alshafa-walmtbwat.html",
        "txt": "txt/11. القانون/القانون العام/قانون رقم 25 لسنة 1990 (اليمن) بشأن الصحافة والمطبوعات.txt",
-       "bytes_txt": 55848
+       "bytes_txt": 55728
       },
       {
        "title": "قانون رقم 19 لسنة 1994 (اليمن) بشأن الحق الفكري",
@@ -2348,7 +2348,7 @@
        "units": "باب",
        "html": "books/p-qanwn-rqm-19-lsna-1994-alymn-bshan-alhq-alfkry.html",
        "txt": "txt/11. القانون/القانون العام/قانون رقم 19 لسنة 1994 (اليمن) بشأن الحق الفكري.txt",
-       "bytes_txt": 42034
+       "bytes_txt": 41993
       },
       {
        "title": "اتفاقية جنيف بشأن معاملة أسرى الحرب",
@@ -2357,7 +2357,7 @@
        "units": "باب",
        "html": "books/p-atfaqya-jnyf-bshan-mamla-asra-alhrb.html",
        "txt": "txt/11. القانون/القانون العام/اتفاقية جنيف بشأن معاملة أسرى الحرب.txt",
-       "bytes_txt": 193566
+       "bytes_txt": 191568
       },
       {
        "title": "الاتفاقيات والإعلانات الدولية",
@@ -2366,7 +2366,7 @@
        "units": "باب",
        "html": "books/p-alatfaqyat-walalanat-aldwlya.html",
        "txt": "txt/11. القانون/القانون العام/الاتفاقيات والإعلانات الدولية.txt",
-       "bytes_txt": 3451571
+       "bytes_txt": 3435979
       },
       {
        "title": "دراسات ووثائق قانونية",
@@ -2375,7 +2375,7 @@
        "units": "باب",
        "html": "books/p-drasat-wwthaq-qanwnya.html",
        "txt": "txt/11. القانون/القانون العام/دراسات ووثائق قانونية.txt",
-       "bytes_txt": 1245459
+       "bytes_txt": 1239730
       },
       {
        "title": "تشريعات وقرارات — الأردن",
@@ -2384,7 +2384,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-alardn.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — الأردن.txt",
-       "bytes_txt": 154237
+       "bytes_txt": 149869
       },
       {
        "title": "تشريعات وقرارات — مصر",
@@ -2393,7 +2393,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-msr.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — مصر.txt",
-       "bytes_txt": 1680903
+       "bytes_txt": 1668628
       },
       {
        "title": "تشريعات وقرارات (عامة)",
@@ -2402,7 +2402,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-ama.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات (عامة).txt",
-       "bytes_txt": 4763791
+       "bytes_txt": 4758444
       },
       {
        "title": "تشريعات وقرارات — العراق",
@@ -2411,7 +2411,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-alraq.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — العراق.txt",
-       "bytes_txt": 414725
+       "bytes_txt": 411088
       },
       {
        "title": "تشريعات وقرارات — الجزائر",
@@ -2420,7 +2420,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-aljzar.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — الجزائر.txt",
-       "bytes_txt": 6594
+       "bytes_txt": 6443
       },
       {
        "title": "تشريعات وقرارات — السعودية",
@@ -2429,7 +2429,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-alswdya.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — السعودية.txt",
-       "bytes_txt": 229123
+       "bytes_txt": 227126
       },
       {
        "title": "تشريعات وقرارات — سوريا",
@@ -2438,7 +2438,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-swrya.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — سوريا.txt",
-       "bytes_txt": 232428
+       "bytes_txt": 231973
       },
       {
        "title": "تشريعات وقرارات — قطر",
@@ -2447,7 +2447,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-qtr.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — قطر.txt",
-       "bytes_txt": 103941
+       "bytes_txt": 103775
       },
       {
        "title": "تشريعات وقرارات — الكويت",
@@ -2456,7 +2456,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-alkwyt.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — الكويت.txt",
-       "bytes_txt": 36775
+       "bytes_txt": 36712
       },
       {
        "title": "تشريعات وقرارات — لبنان",
@@ -2465,7 +2465,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-lbnan.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — لبنان.txt",
-       "bytes_txt": 106767
+       "bytes_txt": 106520
       },
       {
        "title": "الدساتير والإعلانات الدستورية",
@@ -2474,7 +2474,7 @@
        "units": "باب",
        "html": "books/p-aldsatyr-walalanat-aldstwrya.html",
        "txt": "txt/11. القانون/القانون العام/الدساتير والإعلانات الدستورية.txt",
-       "bytes_txt": 56708
+       "bytes_txt": 56547
       },
       {
        "title": "تشريعات وقرارات — المغرب",
@@ -2483,7 +2483,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-almghrb.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — المغرب.txt",
-       "bytes_txt": 125514
+       "bytes_txt": 125321
       },
       {
        "title": "تشريعات وقرارات — اليمن",
@@ -2492,7 +2492,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-alymn.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — اليمن.txt",
-       "bytes_txt": 18435
+       "bytes_txt": 18432
       },
       {
        "title": "تشريعات وقرارات — تونس",
@@ -2501,7 +2501,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-twns.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — تونس.txt",
-       "bytes_txt": 111692
+       "bytes_txt": 111635
       },
       {
        "title": "تشريعات وقرارات — الإمارات",
@@ -2510,7 +2510,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-alamarat.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — الإمارات.txt",
-       "bytes_txt": 51952
+       "bytes_txt": 51899
       },
       {
        "title": "تشريعات وقرارات — البحرين",
@@ -2519,7 +2519,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-albhryn.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — البحرين.txt",
-       "bytes_txt": 110283
+       "bytes_txt": 110172
       },
       {
        "title": "تشريعات وقرارات — السودان",
@@ -2528,7 +2528,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-alswdan.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — السودان.txt",
-       "bytes_txt": 84126
+       "bytes_txt": 83945
       },
       {
        "title": "تشريعات وقرارات — عُمان",
@@ -2537,7 +2537,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-man.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — عُمان.txt",
-       "bytes_txt": 90938
+       "bytes_txt": 90731
       },
       {
        "title": "تشريعات وقرارات — ليبيا",
@@ -2546,7 +2546,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-lybya.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — ليبيا.txt",
-       "bytes_txt": 60878
+       "bytes_txt": 59875
       },
       {
        "title": "تشريعات وقرارات — فلسطين",
@@ -2555,7 +2555,7 @@
        "units": "باب",
        "html": "books/p-tshryat-wqrarat-flstyn.html",
        "txt": "txt/11. القانون/القانون العام/تشريعات وقرارات — فلسطين.txt",
-       "bytes_txt": 79435
+       "bytes_txt": 78924
       }
      ]
     }
@@ -2574,7 +2574,7 @@
        "units": "باب",
        "html": "books/p-ahsa.html",
        "txt": "txt/12. الرياضيات/الإحصاء والاحتمالات/إحصاء.txt",
-       "bytes_txt": 51985
+       "bytes_txt": 51633
       }
      ]
     },
@@ -2588,7 +2588,7 @@
        "units": "باب",
        "html": "books/p-thlyl-ryady.html",
        "txt": "txt/12. الرياضيات/التحليل الرياضي والتكامل/تحليل رياضي.txt",
-       "bytes_txt": 32543
+       "bytes_txt": 20438
       }
      ]
     },
@@ -2602,7 +2602,7 @@
        "units": "باب",
        "html": "books/p-jbr.html",
        "txt": "txt/12. الرياضيات/الجبر الرياضي/جبر.txt",
-       "bytes_txt": 9131
+       "bytes_txt": 8409
       },
       {
        "title": "الجبر الرياضي — مختارات",
@@ -2611,7 +2611,7 @@
        "units": "باب",
        "html": "books/p-aljbr-alryady-mkhtarat.html",
        "txt": "txt/12. الرياضيات/الجبر الرياضي/الجبر الرياضي — مختارات.txt",
-       "bytes_txt": 302226
+       "bytes_txt": 283244
       }
      ]
     },
@@ -2625,7 +2625,7 @@
        "units": "باب",
        "html": "books/p-ktb-alryadyat-alama.html",
        "txt": "txt/12. الرياضيات/كتب الرياضيات العامة/كتب الرياضيات العامة.txt",
-       "bytes_txt": 17155
+       "bytes_txt": 15391
       }
      ]
     }
@@ -2644,7 +2644,7 @@
        "units": "باب",
        "html": "books/p-albrmja.html",
        "txt": "txt/13. الهندسة وتكنولوجيا المعلومات/علم الحاسوب والبرمجيات/البرمجة.txt",
-       "bytes_txt": 11913
+       "bytes_txt": 10846
       },
       {
        "title": "برمجة سي ++",
@@ -2653,7 +2653,7 @@
        "units": "باب",
        "html": "books/p-brmja-sy.html",
        "txt": "txt/13. الهندسة وتكنولوجيا المعلومات/علم الحاسوب والبرمجيات/برمجة سي ++.txt",
-       "bytes_txt": 39279
+       "bytes_txt": 36571
       },
       {
        "title": "تصميم ألعاب الفيديو",
@@ -2662,7 +2662,7 @@
        "units": "باب",
        "html": "books/p-tsmym-alab-alfydyw.html",
        "txt": "txt/13. الهندسة وتكنولوجيا المعلومات/علم الحاسوب والبرمجيات/تصميم ألعاب الفيديو.txt",
-       "bytes_txt": 11459
+       "bytes_txt": 11469
       },
       {
        "title": "برمجة جامباس",
@@ -2671,7 +2671,7 @@
        "units": "باب",
        "html": "books/p-brmja-jambas.html",
        "txt": "txt/13. الهندسة وتكنولوجيا المعلومات/علم الحاسوب والبرمجيات/برمجة جامباس.txt",
-       "bytes_txt": 29580
+       "bytes_txt": 27577
       },
       {
        "title": "علم الحاسوب والبرمجيات — مختارات",
@@ -2680,7 +2680,7 @@
        "units": "باب",
        "html": "books/p-lm-alhaswb-walbrmjyat-mkhtarat.html",
        "txt": "txt/13. الهندسة وتكنولوجيا المعلومات/علم الحاسوب والبرمجيات/علم الحاسوب والبرمجيات — مختارات.txt",
-       "bytes_txt": 33726
+       "bytes_txt": 33599
       }
      ]
     },
@@ -2694,7 +2694,7 @@
        "units": "باب",
        "html": "books/p-nzam-malja-albyanat.html",
        "txt": "txt/13. الهندسة وتكنولوجيا المعلومات/المعلوماتية والحوسبة/نظام معالجة البيانات.txt",
-       "bytes_txt": 51518
+       "bytes_txt": 49268
       },
       {
        "title": "المعلوماتية والحوسبة — مختارات",
@@ -2703,7 +2703,7 @@
        "units": "باب",
        "html": "books/p-almlwmatya-walhwsba-mkhtarat.html",
        "txt": "txt/13. الهندسة وتكنولوجيا المعلومات/المعلوماتية والحوسبة/المعلوماتية والحوسبة — مختارات.txt",
-       "bytes_txt": 410645
+       "bytes_txt": 402346
       }
      ]
     }
@@ -3060,7 +3060,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/7. العلوم العربية/الغريب والمعاجم ولغة الفقه/الغريب والمعاجم ولغة الفقه.txt",
-       "bytes_txt": 1616805
+       "bytes_txt": 1616803
       }
      ]
     },
@@ -3135,7 +3135,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/الجوامع والمجلات ونحوها/الجوامع والمجلات ونحوها.txt",
-       "bytes_txt": 1427922
+       "bytes_txt": 1427920
       }
      ]
     },
@@ -3149,7 +3149,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/علوم اجتماعية/علوم اجتماعية.txt",
-       "bytes_txt": 497790
+       "bytes_txt": 497788
       }
      ]
     },
@@ -3232,7 +3232,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/كتب غير مصنفة/سيرة وتراجم.txt",
-       "bytes_txt": 1632528
+       "bytes_txt": 1632527
       },
       {
        "title": "عقيدة وسنة",
@@ -3241,7 +3241,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/كتب غير مصنفة/عقيدة وسنة.txt",
-       "bytes_txt": 5320192
+       "bytes_txt": 5320191
       },
       {
        "title": "فقه وأصوله — الجزء 1",
@@ -3286,7 +3286,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/كتب غير مصنفة/متفرقات — الجزء 1.txt",
-       "bytes_txt": 9317247
+       "bytes_txt": 9317207
       },
       {
        "title": "متفرقات — الجزء 2",
@@ -3295,7 +3295,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/كتب غير مصنفة/متفرقات — الجزء 2.txt",
-       "bytes_txt": 9200237
+       "bytes_txt": 9200221
       },
       {
        "title": "متفرقات — الجزء 3",
@@ -3313,7 +3313,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/كتب غير مصنفة/متفرقات — الجزء 4.txt",
-       "bytes_txt": 6586169
+       "bytes_txt": 6586168
       },
       {
        "title": "وثائق وبيانات سياسية",
@@ -3322,7 +3322,7 @@
        "units": "باب",
        "html": "",
        "txt": "txt/8. علوم أخرى/كتب غير مصنفة/وثائق وبيانات سياسية.txt",
-       "bytes_txt": 3730998
+       "bytes_txt": 3730997
       }
      ]
     }
