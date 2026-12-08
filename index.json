@@ -2216,38 +2216,6 @@
    "title": "متنوع",
    "subsections": [
     {
-     "name": "قصص",
-     "books": [
-      {
-       "title": "قصص أطفال متنوعة",
-       "author": "",
-       "chapters": 6,
-       "units": "باب",
-       "html": "books/p-qss-atfal-mtnwa.html",
-       "txt": "txt/14. متنوع/قصص/قصص أطفال متنوعة.txt",
-       "bytes_txt": 125188
-      },
-      {
-       "title": "قصص أدبية قصيرة",
-       "author": "",
-       "chapters": 5,
-       "units": "باب",
-       "html": "books/p-qss-adbya-qsyra.html",
-       "txt": "txt/14. متنوع/قصص/قصص أدبية قصيرة.txt",
-       "bytes_txt": 70551
-      },
-      {
-       "title": "الزير سالم",
-       "author": "",
-       "chapters": 1,
-       "units": "باب",
-       "html": "books/p-alzyr-salm.html",
-       "txt": "txt/14. متنوع/قصص/الزير سالم.txt",
-       "bytes_txt": 287547
-      }
-     ]
-    },
-    {
      "name": "سياسة",
      "books": [
       {
@@ -2271,34 +2239,6 @@
      ]
     },
     {
-     "name": "قصص الأطفال",
-     "books": [
-      {
-       "title": "قصص الأطفال — إضافات",
-       "author": "",
-       "chapters": 17,
-       "units": "باب",
-       "html": "",
-       "txt": "txt/14. متنوع/قصص الأطفال/قصص الأطفال — إضافات.txt",
-       "bytes_txt": 43448
-      }
-     ]
-    },
-    {
-     "name": "قصص بوليسية",
-     "books": [
-      {
-       "title": "قصص بوليسية — إضافات",
-       "author": "",
-       "chapters": 35,
-       "units": "باب",
-       "html": "",
-       "txt": "txt/14. متنوع/قصص بوليسية/قصص بوليسية — إضافات.txt",
-       "bytes_txt": 84416
-      }
-     ]
-    },
-    {
      "name": "مسرحيات",
      "books": [
       {
@@ -2309,20 +2249,6 @@
        "html": "",
        "txt": "txt/14. متنوع/مسرحيات/مسرحيات — إضافات.txt",
        "bytes_txt": 740
-      }
-     ]
-    },
-    {
-     "name": "روايات",
-     "books": [
-      {
-       "title": "روايات — إضافات — الدفعة 3",
-       "author": "",
-       "chapters": 2,
-       "units": "صفحة",
-       "html": "",
-       "txt": "txt/14. متنوع/روايات/روايات — إضافات — الدفعة 3.txt",
-       "bytes_txt": 4384
       }
      ]
     }
@@ -3942,6 +3868,85 @@
        "html": "",
        "txt": "txt/9. التاريخ/السيرة والشمائل/السيرة والشمائل — إضافات — الدفعة 2.txt",
        "bytes_txt": 385826
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "قصص وروايات",
+   "subsections": [
+    {
+     "name": "قصص",
+     "books": [
+      {
+       "title": "قصص أطفال متنوعة",
+       "author": "",
+       "chapters": 6,
+       "units": "باب",
+       "html": "books/p-qss-atfal-mtnwa.html",
+       "txt": "txt/14. متنوع/قصص/قصص أطفال متنوعة.txt",
+       "bytes_txt": 125188
+      },
+      {
+       "title": "قصص أدبية قصيرة",
+       "author": "",
+       "chapters": 5,
+       "units": "باب",
+       "html": "books/p-qss-adbya-qsyra.html",
+       "txt": "txt/14. متنوع/قصص/قصص أدبية قصيرة.txt",
+       "bytes_txt": 70551
+      },
+      {
+       "title": "الزير سالم",
+       "author": "",
+       "chapters": 1,
+       "units": "باب",
+       "html": "books/p-alzyr-salm.html",
+       "txt": "txt/14. متنوع/قصص/الزير سالم.txt",
+       "bytes_txt": 287547
+      }
+     ]
+    },
+    {
+     "name": "قصص الأطفال",
+     "books": [
+      {
+       "title": "قصص الأطفال — إضافات",
+       "author": "",
+       "chapters": 17,
+       "units": "باب",
+       "html": "",
+       "txt": "txt/14. متنوع/قصص الأطفال/قصص الأطفال — إضافات.txt",
+       "bytes_txt": 43448
+      }
+     ]
+    },
+    {
+     "name": "قصص بوليسية",
+     "books": [
+      {
+       "title": "قصص بوليسية — إضافات",
+       "author": "",
+       "chapters": 35,
+       "units": "باب",
+       "html": "",
+       "txt": "txt/14. متنوع/قصص بوليسية/قصص بوليسية — إضافات.txt",
+       "bytes_txt": 84416
+      }
+     ]
+    },
+    {
+     "name": "روايات",
+     "books": [
+      {
+       "title": "روايات — إضافات — الدفعة 3",
+       "author": "",
+       "chapters": 2,
+       "units": "صفحة",
+       "html": "",
+       "txt": "txt/14. متنوع/روايات/روايات — إضافات — الدفعة 3.txt",
+       "bytes_txt": 4384
       }
      ]
     }
