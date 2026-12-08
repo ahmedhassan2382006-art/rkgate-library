@@ -2209,6 +2209,21 @@
        "bytes_txt": 23328
       }
      ]
+    },
+    {
+     "name": "الشعراء",
+     "books": [
+      {
+       "title": "ديوان أبو نواس",
+       "author": "أبو نواس",
+       "chapters": 1176,
+       "units": "قصيدة",
+       "verses": 8836,
+       "html": null,
+       "txt": "txt/15-poetry/shuraa/abwnwas/dywan-abwnwas.txt",
+       "bytes_txt": 790273
+      }
+     ]
     }
    ]
   },
